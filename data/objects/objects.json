@@ -1,0 +1,1794 @@
+{
+  "obj_bed_farmhouse": {
+    "id": "obj_bed_farmhouse",
+    "name": "Oak Double Feather Bed",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest",
+      "intimate_sanctuary"
+    ],
+    "location_id": "room_farmhouse_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_pantry_farmhouse": {
+    "id": "obj_pantry_farmhouse",
+    "name": "Homestead Larder & Pantry Chest",
+    "capabilities": [
+      "pantry_storage",
+      "domestic_food_stores",
+      "family_gathering"
+    ],
+    "location_id": "room_farmhouse_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_hearth_farmhouse": {
+    "id": "obj_hearth_farmhouse",
+    "name": "Stone Kitchen Hearth & Oven",
+    "capabilities": [
+      "hearth_warmth",
+      "domestic_dining",
+      "family_gathering"
+    ],
+    "location_id": "room_farmhouse",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_table_farmhouse": {
+    "id": "obj_table_farmhouse",
+    "name": "Rustic Pine Dining Table",
+    "capabilities": [
+      "domestic_dining",
+      "leisure_seating",
+      "private_reflection"
+    ],
+    "location_id": "room_farmhouse",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.4,
+      "width_m": 1.0,
+      "height_m": 0.78,
+      "mass_kg": 65.0,
+      "max_surface_load_kg": 180.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "POLISHED_OAK_TIMBER"
+    },
+    "visual_appearance": {
+      "color_palette": "RICH_OAK_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bed_bakery": {
+    "id": "obj_bed_bakery",
+    "name": "Baker's Quarters Bed",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest",
+      "intimate_sanctuary"
+    ],
+    "location_id": "room_bakery_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_pantry_bakery": {
+    "id": "obj_pantry_bakery",
+    "name": "Bakery Pantry Cupboard",
+    "capabilities": [
+      "pantry_storage",
+      "domestic_food_stores"
+    ],
+    "location_id": "room_bakery_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_hearth_oven": {
+    "id": "obj_hearth_oven",
+    "name": "Brick Masonry Hearth Oven",
+    "capabilities": [
+      "oven",
+      "hearth",
+      "bakery",
+      "hearth_warmth"
+    ],
+    "location_id": "room_bakery",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bed_tavern": {
+    "id": "obj_bed_tavern",
+    "name": "Innkeeper's Loft Bed",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest",
+      "intimate_sanctuary"
+    ],
+    "location_id": "room_tavern_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_tavern_hearth": {
+    "id": "obj_tavern_hearth",
+    "name": "Roaring Taproom Hearth",
+    "capabilities": [
+      "hearth_warmth",
+      "family_gathering",
+      "domestic_dining"
+    ],
+    "location_id": "room_tavern",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_gaming_table": {
+    "id": "obj_gaming_table",
+    "name": "Tavern Dice & Card Table",
+    "capabilities": [
+      "dice_hazard",
+      "recreation_gaming",
+      "leisure_seating"
+    ],
+    "location_id": "room_tavern",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.4,
+      "width_m": 1.0,
+      "height_m": 0.78,
+      "mass_kg": 65.0,
+      "max_surface_load_kg": 180.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "POLISHED_OAK_TIMBER"
+    },
+    "visual_appearance": {
+      "color_palette": "RICH_OAK_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bed_rectory": {
+    "id": "obj_bed_rectory",
+    "name": "Simple Monastic Cot",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest",
+      "private_reflection"
+    ],
+    "location_id": "room_rectory_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_chapel_altar": {
+    "id": "obj_chapel_altar",
+    "name": "Altar of the Sacred Hearth",
+    "capabilities": [
+      "sanctuary",
+      "spiritual_confession",
+      "prayer"
+    ],
+    "location_id": "room_chapel",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bed_vance": {
+    "id": "obj_bed_vance",
+    "name": "Canopy Merchant Bed",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest",
+      "intimate_sanctuary"
+    ],
+    "location_id": "room_vance_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_pantry_vance": {
+    "id": "obj_pantry_vance",
+    "name": "Vance Household Pantry Stores",
+    "capabilities": [
+      "pantry_storage",
+      "domestic_food_stores"
+    ],
+    "location_id": "room_vance_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bed_smith": {
+    "id": "obj_bed_smith",
+    "name": "Smith's Quarters Bed",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest"
+    ],
+    "location_id": "room_smith_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_blacksmith_forge": {
+    "id": "obj_blacksmith_forge",
+    "name": "Iron Smelting Furnace & Forge",
+    "capabilities": [
+      "furnace",
+      "forge",
+      "blacksmith",
+      "hearth_warmth"
+    ],
+    "location_id": "room_blacksmith",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 450.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_blacksmith_anvil": {
+    "id": "obj_blacksmith_anvil",
+    "name": "Hardened Steel Anvil",
+    "capabilities": [
+      "anvil",
+      "forge",
+      "blacksmith"
+    ],
+    "location_id": "room_blacksmith",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bed_mill": {
+    "id": "obj_bed_mill",
+    "name": "Miller's Loft Bed",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest"
+    ],
+    "location_id": "room_mill_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_windmill_grindstone": {
+    "id": "obj_windmill_grindstone",
+    "name": "Heavy Rotary Millstones",
+    "capabilities": [
+      "mill",
+      "grindstone"
+    ],
+    "location_id": "room_windmill",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bed_carpenter": {
+    "id": "obj_bed_carpenter",
+    "name": "Carpenter's Loft Bed",
+    "capabilities": [
+      "sleep_comfort",
+      "private_rest"
+    ],
+    "location_id": "room_carpenter_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_sawmill_bench": {
+    "id": "obj_sawmill_bench",
+    "name": "Heavy Timber Workbench & Saw",
+    "capabilities": [
+      "sawmill",
+      "workbench",
+      "carpenter"
+    ],
+    "location_id": "room_carpenter",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bunks_guard": {
+    "id": "obj_bunks_guard",
+    "name": "Watch Barracks Double Bunks",
+    "capabilities": [
+      "sleep_comfort",
+      "group_quarters",
+      "private_rest"
+    ],
+    "location_id": "room_barracks_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bunks_cottage_north": {
+    "id": "obj_bunks_cottage_north",
+    "name": "Meadow Cottage Bunk Beds",
+    "capabilities": [
+      "sleep_comfort",
+      "group_quarters",
+      "private_rest",
+      "intimate_sanctuary"
+    ],
+    "location_id": "room_cottage_bedroom_north",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_pantry_cottage_north": {
+    "id": "obj_pantry_cottage_north",
+    "name": "North Meadow Cottage Pantry",
+    "capabilities": [
+      "pantry_storage",
+      "domestic_food_stores"
+    ],
+    "location_id": "room_cottage_bedroom_north",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_hearth_cottage_north": {
+    "id": "obj_hearth_cottage_north",
+    "name": "North Meadow Cottage Hearth",
+    "capabilities": [
+      "hearth_warmth",
+      "domestic_dining",
+      "family_gathering"
+    ],
+    "location_id": "room_cottage_north",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bunks_cottage_south": {
+    "id": "obj_bunks_cottage_south",
+    "name": "Brook Cottage Bunk Beds",
+    "capabilities": [
+      "sleep_comfort",
+      "group_quarters",
+      "private_rest",
+      "intimate_sanctuary"
+    ],
+    "location_id": "room_cottage_bedroom_south",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_pantry_cottage_south": {
+    "id": "obj_pantry_cottage_south",
+    "name": "South Brook Cottage Pantry",
+    "capabilities": [
+      "pantry_storage",
+      "domestic_food_stores"
+    ],
+    "location_id": "room_cottage_bedroom_south",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_hearth_cottage_south": {
+    "id": "obj_hearth_cottage_south",
+    "name": "South Brook Cottage Hearth",
+    "capabilities": [
+      "hearth_warmth",
+      "domestic_dining",
+      "family_gathering"
+    ],
+    "location_id": "room_cottage_south",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_notice_board_square": {
+    "id": "obj_notice_board_square",
+    "name": "Oakwood Village Notice Board",
+    "capabilities": [
+      "civic_notices",
+      "public_bulletin"
+    ],
+    "location_id": "room_village_square",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 0.4,
+      "height_m": 2.2,
+      "mass_kg": 40.0,
+      "max_surface_load_kg": 100.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "WEATHERED_PINE_AND_IRON"
+    },
+    "visual_appearance": {
+      "color_palette": "WEATHERED_GREY_PINE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bocce_lawn": {
+    "id": "obj_bocce_lawn",
+    "name": "Plaza Lawn Bowls Court",
+    "capabilities": [
+      "bocce_ball",
+      "recreation_gaming"
+    ],
+    "location_id": "room_village_square",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.4,
+      "width_m": 1.0,
+      "height_m": 0.78,
+      "mass_kg": 65.0,
+      "max_surface_load_kg": 180.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "POLISHED_OAK_TIMBER"
+    },
+    "visual_appearance": {
+      "color_palette": "RICH_OAK_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bunks_farmhouse_loft": {
+    "id": "obj_bunks_farmhouse_loft",
+    "name": "Farmhand Bunk Beds",
+    "capabilities": [
+      "sleep_comfort",
+      "group_quarters",
+      "private_rest"
+    ],
+    "location_id": "room_farmhouse_loft",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_hearth_lodgings_east": {
+    "id": "obj_hearth_lodgings_east",
+    "name": "East Commons Stone Hearth",
+    "capabilities": [
+      "hearth_warmth",
+      "domestic_dining",
+      "family_gathering"
+    ],
+    "location_id": "room_lodgings_east",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bunks_lodgings_east": {
+    "id": "obj_bunks_lodgings_east",
+    "name": "East Commons Bunk Beds",
+    "capabilities": [
+      "sleep_comfort",
+      "group_quarters",
+      "private_rest"
+    ],
+    "location_id": "room_lodgings_bedroom_east",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_pantry_lodgings_east": {
+    "id": "obj_pantry_lodgings_east",
+    "name": "East Commons Pantry Cupboard",
+    "capabilities": [
+      "pantry_storage",
+      "domestic_food_stores"
+    ],
+    "location_id": "room_lodgings_bedroom_east",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_hearth_lodgings_west": {
+    "id": "obj_hearth_lodgings_west",
+    "name": "West Commons Stone Hearth",
+    "capabilities": [
+      "hearth_warmth",
+      "domestic_dining",
+      "family_gathering"
+    ],
+    "location_id": "room_lodgings_west",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bunks_lodgings_west": {
+    "id": "obj_bunks_lodgings_west",
+    "name": "West Commons Bunk Beds",
+    "capabilities": [
+      "sleep_comfort",
+      "group_quarters",
+      "private_rest"
+    ],
+    "location_id": "room_lodgings_bedroom_west",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_pantry_lodgings_west": {
+    "id": "obj_pantry_lodgings_west",
+    "name": "West Commons Pantry Cupboard",
+    "capabilities": [
+      "pantry_storage",
+      "domestic_food_stores"
+    ],
+    "location_id": "room_lodgings_bedroom_west",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_square_fountain": {
+    "id": "obj_square_fountain",
+    "name": "Village Square Public Water Fountain & Basin",
+    "capabilities": [
+      "public_water_source",
+      "hydration_fountain",
+      "washing_basin"
+    ],
+    "location_id": "room_village_square",
+    "durability": 85.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_chapel_fountain": {
+    "id": "obj_chapel_fountain",
+    "name": "Sacred Chapel Basin & Well",
+    "capabilities": [
+      "public_water_source",
+      "hydration_fountain",
+      "sacred_cleansing"
+    ],
+    "location_id": "room_chapel",
+    "durability": 95.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_tavern_well": {
+    "id": "obj_tavern_well",
+    "name": "Tavern Courtyard Freshwater Well",
+    "capabilities": [
+      "public_water_source",
+      "hydration_fountain",
+      "refreshment"
+    ],
+    "location_id": "room_tavern",
+    "durability": 90.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  }
+}

@@ -1,0 +1,1660 @@
+{
+  "recipes": {
+    "harvest_wheat": {
+      "recipe_id": "harvest_wheat",
+      "name": "Harvest Wheat Sheaves",
+      "chain_id": "AGRARIAN_BAKING",
+      "worker_skill": "farming",
+      "required_capabilities": [
+        "farm",
+        "field",
+        "hearth",
+        "kitchen",
+        "village_square"
+      ],
+      "inputs": {},
+      "outputs": {
+        "raw_wheat": 3
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": true,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "mill_flour": {
+      "recipe_id": "mill_flour",
+      "name": "Grind Grain into Flour",
+      "chain_id": "AGRARIAN_BAKING",
+      "worker_skill": "farming",
+      "required_capabilities": [
+        "mill",
+        "grindstone",
+        "hearth",
+        "kitchen"
+      ],
+      "inputs": {
+        "raw_wheat": 1
+      },
+      "outputs": {
+        "flour": 2
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "bake_bread": {
+      "recipe_id": "bake_bread",
+      "name": "Bake Hearth Bread Loaves",
+      "chain_id": "AGRARIAN_BAKING",
+      "worker_skill": "baking",
+      "required_capabilities": [
+        "oven",
+        "hearth",
+        "bakery"
+      ],
+      "inputs": {
+        "flour": 1,
+        "firewood": 1
+      },
+      "outputs": {
+        "food_bread": 2
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "fell_timber": {
+      "recipe_id": "fell_timber",
+      "name": "Harvest Forest Timber",
+      "chain_id": "FORESTRY_AND_CARPENTRY",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "forest",
+        "timber",
+        "village_square",
+        "carpenter"
+      ],
+      "inputs": {},
+      "outputs": {
+        "raw_timber": 2
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": true,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "split_firewood": {
+      "recipe_id": "split_firewood",
+      "name": "Split Firewood Fuel",
+      "chain_id": "FORESTRY_AND_CARPENTRY",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "sawmill",
+        "workbench",
+        "carpenter",
+        "hearth"
+      ],
+      "inputs": {
+        "raw_timber": 1
+      },
+      "outputs": {
+        "firewood": 4
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "craft_furniture": {
+      "recipe_id": "craft_furniture",
+      "name": "Craft Domestic Furniture",
+      "chain_id": "FORESTRY_AND_CARPENTRY",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "workbench",
+        "sawmill",
+        "carpenter"
+      ],
+      "inputs": {
+        "raw_timber": 2
+      },
+      "outputs": {
+        "furniture": 1
+      },
+      "labor_ticks": 120,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "smelt_iron": {
+      "recipe_id": "smelt_iron",
+      "name": "Smelt Raw Ore into Iron Ingots",
+      "chain_id": "METALLURGY_AND_TOOLS",
+      "worker_skill": "smithing",
+      "required_capabilities": [
+        "furnace",
+        "forge",
+        "blacksmith"
+      ],
+      "inputs": {
+        "raw_iron_ore": 1
+      },
+      "outputs": {
+        "iron_ingot": 1
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "forge_tools": {
+      "recipe_id": "forge_tools",
+      "name": "Forge Artisan Iron Tools",
+      "chain_id": "METALLURGY_AND_TOOLS",
+      "worker_skill": "smithing",
+      "required_capabilities": [
+        "anvil",
+        "forge",
+        "blacksmith"
+      ],
+      "inputs": {
+        "iron_ingot": 1,
+        "raw_timber": 1
+      },
+      "outputs": {
+        "iron_tools": 1
+      },
+      "labor_ticks": 120,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "brew_ale": {
+      "recipe_id": "brew_ale",
+      "name": "Brew Spiced Tavern Ale",
+      "chain_id": "TAVERN_BREWING",
+      "worker_skill": "hospitality",
+      "required_capabilities": [
+        "brewery",
+        "still",
+        "kitchen",
+        "tavern"
+      ],
+      "inputs": {
+        "raw_wheat": 1
+      },
+      "outputs": {
+        "oakwood_ale": 2
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "mine_iron_ore": {
+      "recipe_id": "mine_iron_ore",
+      "name": "Extract Raw Iron Ore",
+      "chain_id": "METALLURGY_AND_TOOLS",
+      "worker_skill": "smithing",
+      "required_capabilities": [
+        "mine",
+        "quarry",
+        "blacksmith",
+        "laborer"
+      ],
+      "inputs": {},
+      "outputs": {
+        "raw_iron_ore": 2.0
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "tailor_woolen_garment": {
+      "recipe_id": "tailor_woolen_garment",
+      "name": "Tailor Fine Woolen Garment",
+      "chain_id": "TEXTILES_AND_CLOTHING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "workshop",
+        "tailor"
+      ],
+      "inputs": {
+        "wool_yarn_spool": 2.0,
+        "iron_nails": 1.0
+      },
+      "outputs": {
+        "woolen_cloak": 1
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "bind_leather_tome": {
+      "recipe_id": "bind_leather_tome",
+      "name": "Bind Leather Tome & Journal",
+      "chain_id": "SCHOLARSHIP_AND_SCRIBE",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "scriptorium",
+        "scribe",
+        "town_hall"
+      ],
+      "inputs": {
+        "cured_leather": 1.0,
+        "flour": 1.0
+      },
+      "outputs": {
+        "inscribed_tome": 1
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "carve_wooden_toy": {
+      "recipe_id": "carve_wooden_toy",
+      "name": "Carve Whittled Wooden Toy",
+      "chain_id": "FORESTRY_AND_CARPENTRY",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "carpenter",
+        "workshop"
+      ],
+      "inputs": {
+        "raw_timber": 1
+      },
+      "outputs": {
+        "whittled_toy": 2
+      },
+      "labor_ticks": 45,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "press_apple_cider": {
+      "recipe_id": "press_apple_cider",
+      "name": "Press Fresh Orchard Apple Cider",
+      "chain_id": "BREWING_AND_DISTILLATION",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "orchard",
+        "brewery",
+        "innkeeper"
+      ],
+      "inputs": {},
+      "outputs": {
+        "fresh_cider": 3
+      },
+      "labor_ticks": 45,
+      "weather_sensitive": true,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "bake_honey_pastry": {
+      "recipe_id": "bake_honey_pastry",
+      "name": "Bake Sweet Honey Glazed Pastry",
+      "chain_id": "CULINARY_AND_BAKING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "bakery",
+        "baker"
+      ],
+      "inputs": {
+        "flour": 1,
+        "firewood": 1
+      },
+      "outputs": {
+        "sweet_honey_pastry": 2
+      },
+      "labor_ticks": 45,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 25.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "description"
+      ]
+    },
+    "tend_backyard_garden": {
+      "recipe_id": "tend_backyard_garden",
+      "name": "Tend Backyard Cottage Garden Plot",
+      "chain_id": "COTTAGE_SUBSISTENCE",
+      "worker_skill": "farming",
+      "required_capabilities": [
+        "cottage",
+        "garden",
+        "home",
+        "hearth",
+        "village_square"
+      ],
+      "inputs": {},
+      "outputs": {
+        "garden_vegetables": 2
+      },
+      "labor_ticks": 45,
+      "weather_sensitive": true,
+      "base_yield_multiplier": 1.0,
+      "quality_tier": "TIER_1_BASIC",
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "bake_coarse_barley_bread": {
+      "recipe_id": "bake_coarse_barley_bread",
+      "name": "Bake Coarse Barley Bread",
+      "chain_id": "AGRARIAN_BAKING",
+      "worker_skill": "baking",
+      "required_capabilities": [
+        "oven",
+        "hearth",
+        "bakery",
+        "kitchen"
+      ],
+      "inputs": {
+        "raw_wheat": 1
+      },
+      "outputs": {
+        "coarse_barley_bread": 3
+      },
+      "labor_ticks": 45,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "quality_tier": "TIER_1_BASIC",
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "cook_rustic_pottage": {
+      "recipe_id": "cook_rustic_pottage",
+      "name": "Simmer Rustic Vegetable Pottage",
+      "chain_id": "COTTAGE_SUBSISTENCE",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "hearth",
+        "kitchen",
+        "cottage",
+        "tavern"
+      ],
+      "inputs": {
+        "garden_vegetables": 1
+      },
+      "outputs": {
+        "rustic_pottage": 3
+      },
+      "labor_ticks": 30,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "quality_tier": "TIER_1_BASIC",
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "brew_small_beer": {
+      "recipe_id": "brew_small_beer",
+      "name": "Brew Small Table Beer",
+      "chain_id": "TAVERN_BREWING",
+      "worker_skill": "hospitality",
+      "required_capabilities": [
+        "cauldron",
+        "tavern",
+        "brewery",
+        "kitchen"
+      ],
+      "inputs": {
+        "raw_wheat": 1
+      },
+      "outputs": {
+        "small_table_beer": 4
+      },
+      "labor_ticks": 45,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "quality_tier": "TIER_1_BASIC",
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "bake_fine_pastry": {
+      "recipe_id": "bake_fine_pastry",
+      "name": "Bake Fine White Pastry Loaves",
+      "chain_id": "AGRARIAN_BAKING",
+      "worker_skill": "baking",
+      "required_capabilities": [
+        "oven",
+        "hearth",
+        "bakery"
+      ],
+      "inputs": {
+        "flour": 2,
+        "firewood": 1
+      },
+      "outputs": {
+        "fine_pastry_loaf": 2
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "quality_tier": "TIER_3_LUXURY",
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "brew_spiced_mead": {
+      "recipe_id": "brew_spiced_mead",
+      "name": "Brew Spiced Honey Mead",
+      "chain_id": "TAVERN_BREWING",
+      "worker_skill": "hospitality",
+      "required_capabilities": [
+        "cauldron",
+        "tavern",
+        "brewery"
+      ],
+      "inputs": {
+        "oakwood_ale": 2,
+        "firewood": 1
+      },
+      "outputs": {
+        "spiced_mead_cask": 2
+      },
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "quality_tier": "TIER_3_LUXURY",
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "craft_iron_nails": {
+      "recipe_id": "craft_iron_nails",
+      "name": "Forge Iron Construction Nails",
+      "workbench_type": "obj_blacksmith_forge",
+      "skill_requirement": "smithing",
+      "required_skill_level": 25.0,
+      "craft_duration_ticks": 60,
+      "inputs": {
+        "iron_ingot": 1.0
+      },
+      "outputs": {
+        "iron_nails": 10.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "tan_leather_hide": {
+      "recipe_id": "tan_leather_hide",
+      "name": "Tan Raw Animal Hide into Cured Leather",
+      "workbench_type": "obj_tanner_vat",
+      "skill_requirement": "crafting",
+      "required_skill_level": 20.0,
+      "craft_duration_ticks": 120,
+      "inputs": {
+        "raw_animal_hide": 1.0,
+        "firewood": 1.0
+      },
+      "outputs": {
+        "cured_leather": 2.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "weave_linen_cloth": {
+      "recipe_id": "weave_linen_cloth",
+      "name": "Weave Flax Fiber into Linen Cloth Bolt",
+      "workbench_type": "obj_loom_bench",
+      "skill_requirement": "crafting",
+      "required_skill_level": 25.0,
+      "craft_duration_ticks": 180,
+      "inputs": {
+        "raw_flax_fiber": 2.0
+      },
+      "outputs": {
+        "linen_cloth_bolt": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "harvest_flax_crop": {
+      "recipe_id": "harvest_flax_crop",
+      "name": "Cultivate and Harvest Flax Fiber",
+      "workbench_type": null,
+      "skill_requirement": "farming",
+      "required_skill_level": 15.0,
+      "craft_duration_ticks": 120,
+      "inputs": {},
+      "outputs": {
+        "raw_flax_fiber": 3.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "hunt_and_trap_game": {
+      "recipe_id": "hunt_and_trap_game",
+      "name": "Hunt Wilderness Game and Harvest Pelts",
+      "workbench_type": null,
+      "skill_requirement": "crafting",
+      "required_skill_level": 15.0,
+      "craft_duration_ticks": 180,
+      "inputs": {},
+      "outputs": {
+        "raw_animal_hide": 2.0,
+        "raw_meat_cut": 2.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "shear_sheep_wool": {
+      "recipe_id": "shear_sheep_wool",
+      "name": "Shear Livestock Sheep Fleece",
+      "workbench_type": null,
+      "skill_requirement": "farming",
+      "required_skill_level": 15.0,
+      "craft_duration_ticks": 120,
+      "inputs": {},
+      "outputs": {
+        "raw_wool_fleece": 3.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "quarry_building_stone": {
+      "recipe_id": "quarry_building_stone",
+      "name": "Quarry Masonry Building Stone",
+      "workbench_type": null,
+      "skill_requirement": "crafting",
+      "required_skill_level": 20.0,
+      "craft_duration_ticks": 240,
+      "inputs": {},
+      "outputs": {
+        "masonry_building_stone": 3.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "mine_mithril_vein": {
+      "recipe_id": "mine_mithril_vein",
+      "name": "Extract Deep Subterranean Mithril Ore",
+      "workbench_type": null,
+      "skill_requirement": "smithing",
+      "required_skill_level": 40.0,
+      "craft_duration_ticks": 360,
+      "inputs": {},
+      "outputs": {
+        "rare_mithril_ore": 1.0,
+        "raw_iron_ore": 2.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "gather_river_clay": {
+      "recipe_id": "gather_river_clay",
+      "name": "Gather Riverbank Clay Deposit",
+      "workbench_type": null,
+      "skill_requirement": "crafting",
+      "required_skill_level": 10.0,
+      "craft_duration_ticks": 120,
+      "inputs": {},
+      "outputs": {
+        "raw_river_clay": 4.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "spin_wool_yarn": {
+      "recipe_id": "spin_wool_yarn",
+      "name": "Spin Raw Wool Fleece into Yarn Spools",
+      "workbench_type": "obj_loom_bench",
+      "skill_requirement": "crafting",
+      "required_skill_level": 20.0,
+      "craft_duration_ticks": 120,
+      "inputs": {
+        "raw_wool_fleece": 2.0
+      },
+      "outputs": {
+        "wool_yarn_spool": 2.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "distill_bootleg_hooch": {
+      "recipe_id": "distill_bootleg_hooch",
+      "name": "Distill Moonshine Corn Hooch",
+      "workbench_type": "obj_tanner_vat",
+      "skill_requirement": "crafting",
+      "required_skill_level": 20.0,
+      "craft_duration_ticks": 180,
+      "inputs": {
+        "raw_wheat": 1.0,
+        "firewood": 1.0
+      },
+      "outputs": {
+        "bootleg_hooch_jug": 2.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "mill_bootleg_flour": {
+      "recipe_id": "mill_bootleg_flour",
+      "name": "Mill Alley Bootleg Grain Flour",
+      "workbench_type": "obj_windmill_grindstone",
+      "skill_requirement": "scavenging",
+      "required_skill_level": 15.0,
+      "craft_duration_ticks": 120,
+      "inputs": {
+        "raw_wheat": 1.0
+      },
+      "outputs": {
+        "bootleg_flour_sack": 3.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "poach_wilderness_game": {
+      "recipe_id": "poach_wilderness_game",
+      "name": "Poach Wilderness Forest Game",
+      "workbench_type": null,
+      "skill_requirement": "scavenging",
+      "required_skill_level": 20.0,
+      "craft_duration_ticks": 180,
+      "inputs": {},
+      "outputs": {
+        "poached_venison_cut": 3.0,
+        "raw_animal_hide": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "prepare_cellar_massage_oils": {
+      "recipe_id": "prepare_cellar_massage_oils",
+      "name": "Prepare Cellar Bathhouse Aromatic Oils",
+      "workbench_type": null,
+      "skill_requirement": "crafting",
+      "required_skill_level": 15.0,
+      "craft_duration_ticks": 120,
+      "inputs": {
+        "raw_flax_fiber": 1.0
+      },
+      "outputs": {
+        "cheap_cellar_massage": 2.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "brew_contraband_tincture": {
+      "recipe_id": "brew_contraband_tincture",
+      "name": "Brew Clandestine Narcotic Tincture",
+      "workbench_type": null,
+      "skill_requirement": "crafting",
+      "required_skill_level": 35.0,
+      "craft_duration_ticks": 240,
+      "inputs": {
+        "dried_elderberry_pack": 1.0,
+        "oakwood_ale": 1.0
+      },
+      "outputs": {
+        "contraband_poison_tincture": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "forage_and_dry_elderberries": {
+      "recipe_id": "forage_and_dry_elderberries",
+      "name": "Forage and Dry Medicinal Elderberries",
+      "workbench_type": null,
+      "skill_requirement": "farming",
+      "required_skill_level": 10.0,
+      "craft_duration_ticks": 120,
+      "inputs": {},
+      "outputs": {
+        "dried_elderberry_pack": 4.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "weave_smuggled_silk": {
+      "recipe_id": "weave_smuggled_silk",
+      "name": "Weave Untaxed Smuggled Silk Bolt",
+      "workbench_type": "obj_loom_bench",
+      "skill_requirement": "crafting",
+      "required_skill_level": 40.0,
+      "craft_duration_ticks": 240,
+      "inputs": {
+        "linen_cloth_bolt": 1.0,
+        "raw_flax_fiber": 1.0
+      },
+      "outputs": {
+        "smuggled_silk_bolt": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "paint_masterpiece_canvas": {
+      "recipe_id": "paint_masterpiece_canvas",
+      "name": "Paint Masterpiece Oil Canvas Art",
+      "workbench_type": "obj_sawmill_bench",
+      "skill_requirement": "crafting",
+      "required_skill_level": 60.0,
+      "craft_duration_ticks": 360,
+      "inputs": {
+        "linen_cloth_bolt": 1.0,
+        "raw_timber": 1.0,
+        "iron_nails": 2.0
+      },
+      "outputs": {
+        "masterpiece_canvas_art": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "prepare_luxury_salon_chambers": {
+      "recipe_id": "prepare_luxury_salon_chambers",
+      "name": "Prepare Luxury Courtesan Salon Chambers",
+      "workbench_type": null,
+      "skill_requirement": "hospitality",
+      "required_skill_level": 50.0,
+      "craft_duration_ticks": 180,
+      "inputs": {
+        "spiced_mead_cask": 1.0,
+        "linen_cloth_bolt": 1.0
+      },
+      "outputs": {
+        "luxury_salon_token": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "prepare_high_stakes_table": {
+      "recipe_id": "prepare_high_stakes_table",
+      "name": "Prepare High-Stakes VIP Gaming Table",
+      "workbench_type": "obj_gaming_table",
+      "skill_requirement": "hospitality",
+      "required_skill_level": 45.0,
+      "craft_duration_ticks": 180,
+      "inputs": {
+        "oakwood_ale": 2.0,
+        "furniture": 1.0
+      },
+      "outputs": {
+        "high_stakes_vip_ticket": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "script_cathedral_endowment": {
+      "recipe_id": "script_cathedral_endowment",
+      "name": "Script Cathedral Endowment Certificate",
+      "workbench_type": "obj_notice_board_square",
+      "skill_requirement": "bargaining",
+      "required_skill_level": 55.0,
+      "craft_duration_ticks": 240,
+      "inputs": {
+        "inscribed_tome": 1.0
+      },
+      "outputs": {
+        "cathedral_endowment_certificate": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "draft_illicit_debt_contract": {
+      "recipe_id": "draft_illicit_debt_contract",
+      "name": "Draft Illicit Debt Contract Note",
+      "workbench_type": null,
+      "skill_requirement": "bargaining",
+      "required_skill_level": 30.0,
+      "craft_duration_ticks": 120,
+      "inputs": {
+        "raw_timber": 1.0
+      },
+      "outputs": {
+        "illicit_debt_contract": 2.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "issue_pawned_asset_ticket": {
+      "recipe_id": "issue_pawned_asset_ticket",
+      "name": "Issue Pawned Asset Claim Ticket",
+      "workbench_type": null,
+      "skill_requirement": "bargaining",
+      "required_skill_level": 15.0,
+      "craft_duration_ticks": 60,
+      "inputs": {
+        "iron_tools": 1.0
+      },
+      "outputs": {
+        "pawned_asset_ticket": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    },
+    "issue_commercial_credit_note": {
+      "recipe_id": "issue_commercial_credit_note",
+      "name": "Issue Chartered Commercial Credit Note",
+      "workbench_type": "obj_notice_board_square",
+      "skill_requirement": "bargaining",
+      "required_skill_level": 50.0,
+      "craft_duration_ticks": 120,
+      "inputs": {
+        "inscribed_tome": 1.0
+      },
+      "outputs": {
+        "commercial_credit_note": 1.0
+      },
+      "chain_id": "GENERAL_CRAFTING",
+      "worker_skill": "crafting",
+      "required_capabilities": [
+        "kitchen",
+        "hearth"
+      ],
+      "labor_ticks": 60,
+      "weather_sensitive": false,
+      "base_yield_multiplier": 1.0,
+      "multi_stage_chain": {
+        "supports_deferred_execution": true,
+        "condition_gate": {
+          "min_energy": 20.0,
+          "max_stress": 85.0
+        }
+      },
+      "description": "Canonical reference template for economic recipes.",
+      "missing_template_fields": [
+        "chain_id",
+        "worker_skill",
+        "required_capabilities",
+        "labor_ticks",
+        "weather_sensitive",
+        "base_yield_multiplier",
+        "multi_stage_chain",
+        "description"
+      ]
+    }
+  },
+  "byproduct_recovery_rules": {
+    "spent_grain_to_livestock": {
+      "efficiency": 0.85
+    },
+    "timber_offcut_to_firewood": {
+      "conversion_ratio": 0.5
+    }
+  }
+}

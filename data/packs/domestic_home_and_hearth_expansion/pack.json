@@ -1,0 +1,27 @@
+{
+  "id": "domestic_home_and_hearth_expansion",
+  "name": "Domestic Home & Hearth Expansion Pack",
+  "version": "1.0.0",
+  "author": "Dynamic Content System",
+  "description": "Declarative expansion focusing on NPC home life, hearthside cooking, domestic privacy, bedroom sanctuaries, home maintenance, and family heritage items.",
+  "dependencies": [],
+  "features_supported": [
+    "MULTI_PART_TASK_CHAINS",
+    "PRIORITIZED_INTENT_QUEUE",
+    "ALLOSTATIC_ADAPTATION",
+    "SPONTANEOUS_SOCIAL_CIRCLES",
+    "MULTI_PATH_COERCION_RESOLUTIONS"
+  ],
+  "pack_id": "pack_default_reference",
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  },
+  "missing_template_fields": [
+    "pack_id",
+    "entities"
+  ]
+}

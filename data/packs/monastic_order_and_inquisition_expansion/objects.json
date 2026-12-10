@@ -1,0 +1,47 @@
+{
+  "obj_chapel_shrine_reliquary": {
+    "id": "obj_chapel_shrine_reliquary",
+    "name": "Chapel Pilgrimage Shrine & Reliquary Pedestal",
+    "capabilities": [
+      "spiritual_pilgrimage",
+      "relic_veneration",
+      "alms_donation"
+    ],
+    "location_id": "room_chapel",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  }
+}

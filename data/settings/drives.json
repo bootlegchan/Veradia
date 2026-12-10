@@ -1,0 +1,145 @@
+{
+  "decision_temperature": 12.0,
+  "drives": {
+    "satisfy_hunger": {
+      "linear_weight": 0.4,
+      "scale_divisor": 28.0,
+      "power_exponent": 2.2,
+      "power_multiplier": 9.0,
+      "occ_goal_desirability": 0.8,
+      "occ_moral_praiseworthiness": 0.2,
+      "pad_impulse_vector": [
+        0.4,
+        -0.2,
+        0.2
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "rest": {
+      "linear_weight": 0.25,
+      "scale_divisor": 22.0,
+      "power_exponent": 2.3,
+      "power_multiplier": 6.0,
+      "occ_goal_desirability": 0.8,
+      "occ_moral_praiseworthiness": 0.2,
+      "pad_impulse_vector": [
+        0.4,
+        -0.2,
+        0.2
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "work_production": {
+      "conscientiousness_weight": 26.0,
+      "ambition_weight": 16.0,
+      "base_potential": 12.0,
+      "min_stamina_factor": 0.15,
+      "occ_goal_desirability": 0.8,
+      "occ_moral_praiseworthiness": 0.6,
+      "pad_impulse_vector": [
+        0.3,
+        0.2,
+        0.3
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "socialize": {
+      "extraversion_weight": 22.0,
+      "social_deficit_weight": 0.35,
+      "energy_threshold": 15.0,
+      "energy_range": 85.0,
+      "min_social_stamina": 0.15,
+      "occ_goal_desirability": 0.5,
+      "occ_moral_praiseworthiness": 0.2,
+      "pad_impulse_vector": [
+        0.4,
+        -0.2,
+        0.2
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "communal_dining": {
+      "base_potential": 14.0,
+      "social_deficit_weight": 0.2,
+      "hunger_weight": 0.2,
+      "occ_goal_desirability": 0.5,
+      "occ_moral_praiseworthiness": 0.6,
+      "pad_impulse_vector": [
+        0.4,
+        -0.2,
+        0.2
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "piety_seeking": {
+      "piety_weight": 28.0,
+      "guilt_weight": 0.3,
+      "base_potential": 8.0,
+      "occ_goal_desirability": 0.9,
+      "occ_moral_praiseworthiness": 0.9,
+      "pad_impulse_vector": [
+        0.5,
+        -0.3,
+        0.1
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "artisan_ambition": {
+      "openness_weight": 24.0,
+      "craft_mastery_weight": 0.4,
+      "base_potential": 10.0,
+      "occ_goal_desirability": 0.85,
+      "occ_moral_praiseworthiness": 0.7,
+      "pad_impulse_vector": [
+        0.4,
+        0.3,
+        0.4
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "vice_satisfaction": {
+      "crime_propensity_weight": 30.0,
+      "stress_weight": 0.35,
+      "base_potential": 6.0,
+      "occ_goal_desirability": 0.3,
+      "occ_moral_praiseworthiness": 0.1,
+      "pad_impulse_vector": [
+        0.2,
+        0.5,
+        0.2
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "political_alignment": {
+      "extraversion_weight": 20.0,
+      "conscientiousness_weight": 18.0,
+      "base_potential": 8.0,
+      "occ_goal_desirability": 0.7,
+      "occ_moral_praiseworthiness": 0.5,
+      "pad_impulse_vector": [
+        0.3,
+        0.4,
+        0.5
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    },
+    "investigate_suspicion": {
+      "suspicion_weight": 35.0,
+      "vigilance_weight": 25.0,
+      "base_potential": 5.0,
+      "occ_goal_desirability": 0.8,
+      "occ_moral_praiseworthiness": 0.8,
+      "pad_impulse_vector": [
+        0.3,
+        0.6,
+        0.4
+      ],
+      "moral_praiseworthiness_weight": 1.0
+    }
+  },
+  "stress_scaling": {
+    "enabled": true,
+    "high_stress_threshold": 75.0,
+    "stress_temperature_max": 25.0
+  }
+}

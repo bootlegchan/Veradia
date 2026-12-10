@@ -1,0 +1,408 @@
+{
+  "item_pious_woolen_habit_gown": {
+    "id": "item_pious_woolen_habit_gown",
+    "name": "Pious Woolen Habit Gown",
+    "category": "CLOTHING",
+    "base_value": 12.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 15.0,
+      "visibility_layer": "OUTERWEAR",
+      "attire_style": "MODEST",
+      "modesty_rating": 95.0,
+      "provocative_rating": 0.0,
+      "sensory_profile": "Heavy un-dyed gray wool woven with simple cotton hem",
+      "tactile_texture": "Coarse, warm, & humble",
+      "odor_profile": "Cedar, wool grease, & chapel incense",
+      "lore_provenance": "Crafted by chapel seamstresses to promote humility, modesty, & devotion",
+      "social_taboo_rating": 0.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 50.0,
+      "width_cm": 40.0,
+      "height_cm": 6.0,
+      "mass_kg": 1.8,
+      "volume_cm3": 3000.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "TAILORED_VELVET_AND_LINEN",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "CRIMSON_AND_PIOUS_GREY",
+      "visual_finish": "FINE_WOVEN_FABRIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_modest_linen_cottage_dress": {
+    "id": "item_modest_linen_cottage_dress",
+    "name": "Modest Linen Cottage Dress",
+    "category": "CLOTHING",
+    "base_value": 10.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 10.0,
+      "visibility_layer": "OUTERWEAR",
+      "attire_style": "MODEST",
+      "modesty_rating": 85.0,
+      "provocative_rating": 5.0,
+      "sensory_profile": "High-collared cream linen dress with long buttoned sleeves",
+      "tactile_texture": "Soft, clean linen weave",
+      "odor_profile": "Fresh lavender & sun-dried cotton",
+      "lore_provenance": "Traditional village attire favored by respectable cottage households",
+      "social_taboo_rating": 0.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 50.0,
+      "width_cm": 40.0,
+      "height_cm": 6.0,
+      "mass_kg": 1.8,
+      "volume_cm3": 3000.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "TAILORED_VELVET_AND_LINEN",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "CRIMSON_AND_PIOUS_GREY",
+      "visual_finish": "FINE_WOVEN_FABRIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_provocative_velvet_bodice": {
+    "id": "item_provocative_velvet_bodice",
+    "name": "Slashed Velvet Bodice Doublet",
+    "category": "CLOTHING",
+    "base_value": 25.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 45.0,
+      "visibility_layer": "OUTERWEAR",
+      "attire_style": "PROVOCATIVE",
+      "modesty_rating": 15.0,
+      "provocative_rating": 85.0,
+      "sensory_profile": "Slashed crimson velvet bodice revealing lace Undergarment layers with silver lacing",
+      "tactile_texture": "Plush velvet with tight corset boning",
+      "odor_profile": "Heady musk & jasmine perfume",
+      "lore_provenance": "Provocative courtly fashion imported for masquerade galas and tavern seduction",
+      "social_taboo_rating": 35.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_plunging_scarlet_gala_dress": {
+    "id": "item_plunging_scarlet_gala_dress",
+    "name": "Plunging Scarlet Silk Gala Dress",
+    "category": "CLOTHING",
+    "base_value": 30.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 50.0,
+      "visibility_layer": "OUTERWEAR",
+      "attire_style": "PROVOCATIVE",
+      "modesty_rating": 10.0,
+      "provocative_rating": 90.0,
+      "sensory_profile": "Flowing scarlet silk with a plunging neckline and sheer sleeve accents",
+      "tactile_texture": "Satin smooth & lightweight drape",
+      "odor_profile": "Ambergris, rose oil, & spiced wine",
+      "lore_provenance": "Bold fashionable gown tailored to command attention and spark romantic passion",
+      "social_taboo_rating": 40.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 50.0,
+      "width_cm": 40.0,
+      "height_cm": 6.0,
+      "mass_kg": 1.8,
+      "volume_cm3": 3000.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "TAILORED_VELVET_AND_LINEN",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "CRIMSON_AND_PIOUS_GREY",
+      "visual_finish": "FINE_WOVEN_FABRIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_fine_satin_chemise": {
+    "id": "item_fine_satin_chemise",
+    "name": "Fine Satin Chemise Undergarment",
+    "category": "CLOTHING",
+    "base_value": 16.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 20.0,
+      "visibility_layer": "UNDERGARMENT",
+      "attire_style": "UNDERWEAR",
+      "modesty_rating": 20.0,
+      "provocative_rating": 75.0,
+      "sensory_profile": "Delicate ivory satin under-chemise worn beneath outer gowns",
+      "tactile_texture": "Ultra-soft satin gliding over skin",
+      "odor_profile": "Rosewater & sweet almond",
+      "lore_provenance": "Intimate undergarment layer worn next to the skin; hidden from public view",
+      "social_taboo_rating": 30.0,
+      "secrecy_tier": "PRIVATE"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_embroidered_linen_drawers": {
+    "id": "item_embroidered_linen_drawers",
+    "name": "Embroidered Linen Intimate Drawers",
+    "category": "CLOTHING",
+    "base_value": 12.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 15.0,
+      "visibility_layer": "UNDERGARMENT",
+      "attire_style": "UNDERWEAR",
+      "modesty_rating": 30.0,
+      "provocative_rating": 60.0,
+      "sensory_profile": "Fine white linen drawers embroidered with floral lace trim",
+      "tactile_texture": "Breathable, lightweight cotton-linen",
+      "odor_profile": "Clean lavender powder",
+      "lore_provenance": "Private undergarment layer for personal comfort and intimate seclusion",
+      "social_taboo_rating": 25.0,
+      "secrecy_tier": "PRIVATE"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_silk_lace_underskirt": {
+    "id": "item_silk_lace_underskirt",
+    "name": "Silk Lace Boudoir Underskirt",
+    "category": "CLOTHING",
+    "base_value": 20.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 25.0,
+      "visibility_layer": "UNDERGARMENT",
+      "attire_style": "UNDERWEAR",
+      "modesty_rating": 15.0,
+      "provocative_rating": 80.0,
+      "sensory_profile": "Sheer lace underskirt layered beneath ball gowns and corsets",
+      "tactile_texture": "Filigree lace texture with satin waistband",
+      "odor_profile": "Musk & iris blossom",
+      "lore_provenance": "Exclusive boudoir undergarment seen only during private dressings or intimate trysts",
+      "social_taboo_rating": 35.0,
+      "secrecy_tier": "PRIVATE"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

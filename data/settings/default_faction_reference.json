@@ -1,0 +1,11 @@
+{
+  "id": "faction_default_reference",
+  "name": "Default Reference Faction",
+  "faction_type": "CIVIC",
+  "leader_id": null,
+  "member_ids": [],
+  "treasury_gold": 250.0,
+  "influence": 50.0,
+  "alignment": "NEUTRAL_PRAGMATIST",
+  "description": "Canonical reference template for faction entities."
+}

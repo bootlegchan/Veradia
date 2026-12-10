@@ -1,0 +1,29 @@
+{
+  "judicial_statutes": {
+    "offenses": {
+      "PETTY_SHOPLIFTING": {
+        "offense_id": "PETTY_SHOPLIFTING",
+        "name": "Petty Market Theft",
+        "severity_tier": "MISDEMEANOR",
+        "statutory_fine_gold": 10.0,
+        "penal_servitude_duration_ticks": 2880,
+        "reputation_demerit": 15.0
+      },
+      "BLACKMAIL_EXTORTION": {
+        "offense_id": "BLACKMAIL_EXTORTION",
+        "name": "Coercive Extortion & Blackmail",
+        "severity_tier": "FELONY",
+        "statutory_fine_gold": 35.0,
+        "penal_servitude_duration_ticks": 8640,
+        "reputation_demerit": 40.0
+      }
+    },
+    "court_procedures": {
+      "magistrate_judgment_threshold": 65.0,
+      "witness_testimony_credibility_weight": 0.75,
+      "clue_evidence_weight": 0.9
+    },
+    "restitution_mode": "CLOSED_LOOP_VICTIM_TREASURY_TRANSFER",
+    "fiat_generation_allowed": false
+  }
+}

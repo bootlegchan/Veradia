@@ -1,0 +1,70 @@
+{
+  "phenotypes": {
+    "TOWERING_RUGGED": {
+      "id": "TOWERING_RUGGED",
+      "name": "Towering & Weather-Beaten",
+      "build": "TOWERING_BROAD",
+      "skin_tone": "WEATHERED_SUN_TANNED",
+      "facial_features": "Heavy jawline, bushy brow, deep forehead furrows",
+      "distinctive_marks": ["Scarred left cheekbone", "Calloused rough hands"],
+      "sensory_presence": "Imposing stature with heavy footsteps",
+      "perceived_prestige_bonus": 10.0,
+      "intimidation_bonus": 20.0
+    },
+    "SLENDER_WIRY": {
+      "id": "SLENDER_WIRY",
+      "name": "Slender & Nimble",
+      "build": "SLENDER_WIRY",
+      "skin_tone": "PALE_IVORY",
+      "facial_features": "Sharp cheekbones, keen narrow eyes, thin lips",
+      "distinctive_marks": ["Fine ink tattoo on wrist"],
+      "sensory_presence": "Silent, fluid gait",
+      "perceived_prestige_bonus": 5.0,
+      "subterfuge_bonus": 15.0
+    },
+    "STOCKY_BRAWNY": {
+      "id": "STOCKY_BRAWNY",
+      "name": "Stocky & Brawny",
+      "build": "STOCKY_HEAVY",
+      "skin_tone": "RUDDY_BRONZE",
+      "facial_features": "Broad nose, thick neck, square stubbled chin",
+      "distinctive_marks": ["Forge burn scar on forearm"],
+      "sensory_presence": "Solid, grounded posture",
+      "perceived_prestige_bonus": 8.0,
+      "craftsmanship_bonus": 15.0
+    },
+    "GAUNT_WITHDRAWN": {
+      "id": "GAUNT_WITHDRAWN",
+      "name": "Gaunt & Haggard (Extreme Destitution/Vice)",
+      "build": "EMACIATED_GAUNT",
+      "skin_tone": "SALLOW_PALLID",
+      "facial_features": "Sunken dark-ringed eyes, hollow cheeks, chapped lips",
+      "distinctive_marks": ["Convict brand on collarbone", "Bruised knuckles"],
+      "sensory_presence": "Restless, trembling, guarded posture",
+      "perceived_prestige_bonus": -25.0,
+      "vice_association_penalty": 30.0
+    },
+    "GAUDY_SCANDALOUS": {
+      "id": "GAUDY_SCANDALOUS",
+      "name": "Gaudy & Transgressive (Vice / Underworld)",
+      "build": "VOLUPTUOUS_FLAMBOYANT",
+      "skin_tone": "FLUSHED_ROSY",
+      "facial_features": "Heavy painted rouge, kohl-rimmed eyes, smirking lips",
+      "distinctive_marks": ["Clandestine vice tattoo on shoulder", "Gold-capped tooth"],
+      "sensory_presence": "Perfumed, suggestive swagger with metallic jingling",
+      "perceived_prestige_bonus": -10.0,
+      "vice_association_penalty": 40.0
+    },
+    "REFINED_PATRICIAN": {
+      "id": "REFINED_PATRICIAN",
+      "name": "Refined & Aristocratic",
+      "build": "TALL_SLENDER",
+      "skin_tone": "SMOOTH_ALABASTER",
+      "facial_features": "Aquiline nose, well-groomed beard/hair, clear gaze",
+      "distinctive_marks": ["Signet ring indentation on index finger"],
+      "sensory_presence": "Upright, poised, measured posture",
+      "perceived_prestige_bonus": 25.0,
+      "trustworthiness_bonus": 15.0
+    }
+  }
+}

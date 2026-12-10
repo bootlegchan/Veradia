@@ -1,0 +1,40 @@
+{
+  "attractors": {
+    "hearth_warmth": {
+      "name": "Ambient Hearth Warmth",
+      "category": "THERMAL",
+      "target_archetypes": ["HEARTH", "KITCHEN", "COTTAGE", "FARMHOUSE", "TAVERN"],
+      "emitted_field": "warmth",
+      "radius_m": 12.0,
+      "utility_boost": 15.0,
+      "matching_drives": ["rest", "communal_dining", "satisfy_hunger"]
+    },
+    "bakery_aroma": {
+      "name": "Fresh Baked Bread Aroma",
+      "category": "SENSORY",
+      "target_archetypes": ["BAKERY", "OVEN", "MARKET_PLAZA"],
+      "emitted_field": "baked_aroma",
+      "radius_m": 25.0,
+      "utility_boost": 20.0,
+      "matching_drives": ["satisfy_hunger", "communal_dining"]
+    },
+    "tavern_music": {
+      "name": "Tavern Bard Music & Banter",
+      "category": "SOCIAL",
+      "target_archetypes": ["TAVERN", "MARKET_PLAZA", "PUB"],
+      "emitted_field": "music_and_banter",
+      "radius_m": 30.0,
+      "utility_boost": 18.0,
+      "matching_drives": ["socialize", "communal_dining", "vice_satisfaction"]
+    },
+    "secluded_shadows": {
+      "name": "Secluded Alley Shadows",
+      "category": "CLANDESTINE",
+      "target_archetypes": ["ALLEY", "CELLAR", "VICE_DEN", "DUNGEON"],
+      "emitted_field": "shadows",
+      "radius_m": 15.0,
+      "utility_boost": 25.0,
+      "matching_drives": ["vice_satisfaction", "political_alignment"]
+    }
+  }
+}

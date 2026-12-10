@@ -1,0 +1,48 @@
+{
+  "guilds_and_cartels": {
+    "merchant_guild_assembly": {
+      "guild_id": "merchant_guild_assembly",
+      "name": "Oakwood Merchant Guild & Trade Cartel",
+      "eligible_occupations": [
+        "baker",
+        "brewer",
+        "courtesan_salon_proprietress",
+        "guild_apothecary",
+        "guild_draper",
+        "high_stakes_saloneer",
+        "innkeeper",
+        "master_antiquarian",
+        "merchant",
+        "merchant_bill_broker",
+        "miller",
+        "pawn_broker"
+      ],
+      "monthly_dues_gold": 5.0,
+      "price_floor_authority": true,
+      "apprentice_limit_per_master": 2,
+      "cartel_price_floors": {
+        "food_bread": 1.25,
+        "oakwood_ale": 1.5,
+        "flour": 0.85
+      },
+      "anti_competitive_penalty_gold": 15.0
+    },
+    "artisan_craft_conclave": {
+      "guild_id": "artisan_craft_conclave",
+      "name": "Conclave of Master Artisans & Smiths",
+      "eligible_occupations": [
+        "carpenter",
+        "cobbled_rag_tailor",
+        "guild_draper",
+        "mason",
+        "master_antiquarian",
+        "smith",
+        "underground_masseuse",
+        "weaver"
+      ],
+      "monthly_dues_gold": 4.0,
+      "quality_standard_baseline": 70.0,
+      "minimum_assistant_wage_gold": 3.5
+    }
+  }
+}

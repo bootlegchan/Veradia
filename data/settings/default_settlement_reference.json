@@ -1,0 +1,11 @@
+{
+  "id": "settlement_default_reference",
+  "name": "Default Reference Settlement",
+  "population": 50,
+  "treasury_gold": 500.0,
+  "buildings": [],
+  "factions": [],
+  "governance_type": "TOWN_COUNCIL",
+  "tax_rate": 0.05,
+  "description": "Canonical reference template for settlement nodes."
+}

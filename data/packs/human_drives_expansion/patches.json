@@ -1,0 +1,177 @@
+{
+  "npcs": {
+    "npc_silas": {
+      "personality": {
+        "openness": 0.85,
+        "conscientiousness": 0.35,
+        "extraversion": 0.85,
+        "agreeableness": 0.5,
+        "neuroticism": 0.3
+      },
+      "mental_attributes": {
+        "composure": 70.0,
+        "volatility": 0.35,
+        "emotional_half_life_ticks": 1200,
+        "ambition": 0.5
+      },
+      "social_profile": {
+        "moral_values": {
+          "loyalty": 0.4,
+          "honor": 0.35,
+          "ambition": 0.5,
+          "piety": 0.15
+        },
+        "crime_propensity": 0.5
+      },
+      "cognition": {
+        "thinking_profile": "BALANCED_COMMONER",
+        "assigned_life_goal": "PHILOSOPHER_POET"
+      }
+    },
+    "npc_tobias": {
+      "personality": {
+        "openness": 0.55,
+        "conscientiousness": 0.2,
+        "extraversion": 0.7,
+        "agreeableness": 0.15,
+        "neuroticism": 0.3
+      },
+      "mental_attributes": {
+        "composure": 60.0,
+        "volatility": 0.7,
+        "emotional_half_life_ticks": 1800,
+        "ambition": 0.8
+      },
+      "social_profile": {
+        "moral_values": {
+          "loyalty": 0.25,
+          "honor": 0.15,
+          "ambition": 0.8,
+          "piety": 0.05
+        },
+        "reputation_facets": {
+          "trustworthiness": 20.0,
+          "temperament": 30.0
+        },
+        "crime_propensity": 0.85
+      },
+      "cognition": {
+        "thinking_profile": "INTUITIVE_IMPULSIVE",
+        "assigned_life_goal": "OUTLAW_KINGPIN"
+      }
+    },
+    "npc_beatrice": {
+      "personality": {
+        "openness": 0.75,
+        "conscientiousness": 0.85,
+        "extraversion": 0.65,
+        "agreeableness": 0.25,
+        "neuroticism": 0.2
+      },
+      "mental_attributes": {
+        "composure": 85.0,
+        "volatility": 0.15,
+        "emotional_half_life_ticks": 1200,
+        "ambition": 0.9,
+        "shrewdness": 0.9
+      },
+      "social_profile": {
+        "moral_values": {
+          "loyalty": 0.35,
+          "honor": 0.2,
+          "ambition": 0.9,
+          "piety": 0.2
+        },
+        "crime_propensity": 0.55
+      },
+      "cognition": {
+        "thinking_profile": "SCHOLAR_ANALYTICAL",
+        "assigned_life_goal": "DYNASTIC_MERCHANT"
+      }
+    },
+    "npc_devon": {
+      "personality": {
+        "openness": 0.6,
+        "conscientiousness": 0.65,
+        "extraversion": 0.9,
+        "agreeableness": 0.25,
+        "neuroticism": 0.6
+      },
+      "mental_attributes": {
+        "composure": 40.0,
+        "volatility": 0.65,
+        "emotional_half_life_ticks": 2160,
+        "ambition": 0.95
+      },
+      "social_profile": {
+        "moral_values": {
+          "loyalty": 0.4,
+          "honor": 0.35,
+          "ambition": 0.95,
+          "piety": 0.3
+        },
+        "crime_propensity": 0.35
+      },
+      "cognition": {
+        "thinking_profile": "SCHOLAR_ANALYTICAL",
+        "assigned_life_goal": "CIVIC_PATRICIAN"
+      }
+    },
+    "npc_bram_brewer": {
+      "personality": {
+        "openness": 0.65,
+        "conscientiousness": 0.25,
+        "extraversion": 0.8,
+        "agreeableness": 0.55,
+        "neuroticism": 0.35
+      },
+      "mental_attributes": {
+        "composure": 55.0,
+        "volatility": 0.45,
+        "emotional_half_life_ticks": 1440,
+        "ambition": 0.6
+      },
+      "social_profile": {
+        "moral_values": {
+          "loyalty": 0.5,
+          "honor": 0.4,
+          "ambition": 0.6,
+          "piety": 0.2
+        },
+        "crime_propensity": 0.4
+      },
+      "cognition": {
+        "thinking_profile": "FOCUSED_CRAFTSMAN",
+        "assigned_life_goal": "EPICUREAN_SYBARITE"
+      }
+    },
+    "npc_elena_apothecary": {
+      "personality": {
+        "openness": 0.85,
+        "conscientiousness": 0.85,
+        "extraversion": 0.4,
+        "agreeableness": 0.75,
+        "neuroticism": 0.2
+      },
+      "mental_attributes": {
+        "composure": 80.0,
+        "volatility": 0.15,
+        "emotional_half_life_ticks": 900,
+        "ambition": 0.65
+      },
+      "social_profile": {
+        "moral_values": {
+          "loyalty": 0.8,
+          "honor": 0.85,
+          "ambition": 0.65,
+          "piety": 0.75
+        },
+        "crime_propensity": 0.05
+      },
+      "cognition": {
+        "thinking_profile": "SCHOLAR_ANALYTICAL",
+        "assigned_life_goal": "MASTER_ARTISAN"
+      }
+    }
+  }
+}

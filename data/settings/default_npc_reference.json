@@ -1,0 +1,106 @@
+{
+  "npc_id": "npc_default_reference",
+  "name": "Default Reference Citizen",
+  "occupation": "Commoner",
+  "location_id": "loc_market_square",
+  "home_location_id": "loc_cottage_01",
+  "work_location_id": "loc_workshop_01",
+  "gender": "MALE",
+  "age_ticks": 36000,
+  "wealth": 50.0,
+  "moral_erosion": 10.0,
+  "origin_id": "AGRARIAN_CROFTER",
+  "ethical_framework": "UTILITARIAN_PRAGMATIST",
+  "phenotype_id": "STOCKY_BRAWNY",
+  "attire_style_id": "COARSE_PAUPER_RAGS",
+  "attire_cleanliness": 60.0,
+  "somatic_expression_id": "PRISTINE_SERENE",
+  "olfactory_scent_id": "scent_damp_soil",
+  "faction_id": "faction_townsfolk",
+  "civic_role": "VOTING_CITIZEN",
+  "needs": {
+    "hunger": 20.0,
+    "energy": 90.0,
+    "social": 50.0
+  },
+  "decay_rates": {
+    "hunger": 0.05,
+    "energy": -0.07,
+    "social": -0.05
+  },
+  "attributes": {
+    "strength": 10.0,
+    "intelligence": 10.0,
+    "stamina": 10.0
+  },
+  "personality": {
+    "openness": 0.5,
+    "conscientiousness": 0.5,
+    "extraversion": 0.5,
+    "agreeableness": 0.5,
+    "neuroticism": 0.5
+  },
+  "skills": {
+    "farming": 50.0,
+    "crafting": 30.0,
+    "trading": 20.0
+  },
+  "physical_attributes": {
+    "constitution": 50.0,
+    "work_rate": 55.0,
+    "agility": 50.0,
+    "pain_tolerance": 45.0,
+    "recovery_rate": 50.0
+  },
+  "mental_attributes": {
+    "composure": 50.0,
+    "ambition": 50.0,
+    "leadership": 40.0,
+    "adaptability": 50.0,
+    "loyalty": 60.0,
+    "shrewdness": 45.0
+  },
+  "social_profile": {
+    "moral_values": {
+      "loyalty": 0.7,
+      "honor": 0.8,
+      "ambition": 0.5
+    },
+    "reputation_facets": {
+      "trustworthiness": 75.0,
+      "temperament": 50.0
+    },
+    "social_class": "COMMONER",
+    "background": "Local citizen with deep roots."
+  },
+  "feelings": {
+    "fear": 0.0,
+    "joy": 50.0,
+    "anger": 0.0,
+    "guilt": 0.0,
+    "shame": 0.0,
+    "affection": 20.0,
+    "stress": 10.0,
+    "contentment": 60.0,
+    "loneliness": 10.0
+  },
+  "vices": {
+    "alcohol_dependence": 0.0,
+    "gambling_drive": 0.0,
+    "crime_propensity": 0.0,
+    "vice_indulgence": 0.0
+  },
+  "cognition": {
+    "decision_quality": "Rational",
+    "laziness": 0.2
+  },
+  "capabilities": [
+    "walk",
+    "speak",
+    "trade",
+    "craft",
+    "rest"
+  ],
+  "work_stains": [],
+  "inventory": []
+}

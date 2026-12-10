@@ -1,0 +1,54 @@
+{
+  "settings/romance_and_bonds": {
+    "intimacy_channels": {
+      "coercive": {
+        "partner_stress_spike": 25.0,
+        "partner_resentment_spike": 30.0,
+        "partner_grief_spike": 20.0,
+        "actor_guilt_spike": 15.0
+      },
+      "transactional": {
+        "patronage_gold_transfer": 3.5,
+        "partner_hunger_relief": -25.0,
+        "partner_depersonalization_tag": "TAG_DEPERSONALIZED"
+      },
+      "somatic_comfort": {
+        "stress_relief": -35.0,
+        "grief_relief": -30.0,
+        "tenderness_boost": 25.0
+      }
+    },
+    "elastic_privacy_and_exhibitionism": {
+      "voyeur_dynamics": {
+        "voyeurism_threshold": 20.0,
+        "titillation_gain": 25.0,
+        "contentment_gain": 15.0,
+        "scandal_suppression_factor": 0.5
+      },
+      "prudish_dynamics": {
+        "indignation_gain": 25.0,
+        "stress_gain": 15.0,
+        "scandal_intensity_multiplier": 1.25
+      }
+    }
+  },
+  "settings/civic_governance": {
+    "corruption_dynamics": {
+      "enabled": true,
+      "initial_corruption_index": 0.05,
+      "tax_skimming_max_ratio": 0.25,
+      "judicial_bribe_threshold_multiplier": 0.1,
+      "guard_protection_bribe_gold": 10.0,
+      "vote_buying_price_per_citizen_gold": 5.0,
+      "moral_friction_corruption_discount_weight": 0.65
+    }
+  },
+  "settings/courtroom_lawsuits_config": {
+    "double_jeopardy": {
+      "min_new_evidence_score": 20.0,
+      "past_acquittal_fee_multiplier": 0.5,
+      "acquittal_threshold_scaling": 0.4,
+      "conviction_threshold_discount": 0.25
+    }
+  }
+}

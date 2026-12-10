@@ -1,0 +1,131 @@
+{
+  "herbal_elixir": {
+    "id": "herbal_elixir",
+    "name": "Restorative Herbal Elixir",
+    "base_value": 12.0,
+    "category": "CONSUMABLE",
+    "physical_spec": {
+      "length_cm": 10.0,
+      "width_cm": 8.0,
+      "height_cm": 15.0,
+      "mass_kg": 0.35,
+      "volume_cm3": 400.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "DISTILLED_HERBAL_EXTRACT",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "DEEP_EMERALD_GREEN",
+      "visual_finish": "GLASS_APOTHECARY_VIAL"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "dried_elderberry": {
+    "id": "dried_elderberry",
+    "name": "Dried Elderberry & Chamomile",
+    "base_value": 4.5,
+    "category": "RAW_MATERIAL",
+    "physical_spec": {
+      "length_cm": 10.0,
+      "width_cm": 8.0,
+      "height_cm": 15.0,
+      "mass_kg": 0.35,
+      "volume_cm3": 400.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "DISTILLED_HERBAL_EXTRACT",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "DEEP_EMERALD_GREEN",
+      "visual_finish": "GLASS_APOTHECARY_VIAL"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "healing_salve": {
+    "id": "healing_salve",
+    "name": "Soothe-Bark Healing Salve",
+    "base_value": 15.0,
+    "category": "PROCESSED",
+    "physical_spec": {
+      "length_cm": 10.0,
+      "width_cm": 8.0,
+      "height_cm": 15.0,
+      "mass_kg": 0.35,
+      "volume_cm3": 400.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "DISTILLED_HERBAL_EXTRACT",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "DEEP_EMERALD_GREEN",
+      "visual_finish": "GLASS_APOTHECARY_VIAL"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

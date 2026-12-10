@@ -1,0 +1,47 @@
+{
+  "obj_town_hall_ballot_box": {
+    "id": "obj_town_hall_ballot_box",
+    "name": "Town Hall Brass-Bound Oak Ballot Box",
+    "capabilities": [
+      "civic_voting_station",
+      "election_ballot_casting",
+      "council_assembly"
+    ],
+    "location_id": "room_town_hall",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 0.4,
+      "height_m": 2.2,
+      "mass_kg": 40.0,
+      "max_surface_load_kg": 100.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "WEATHERED_PINE_AND_IRON"
+    },
+    "visual_appearance": {
+      "color_palette": "WEATHERED_GREY_PINE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  }
+}

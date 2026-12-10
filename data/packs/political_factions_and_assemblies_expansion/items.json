@@ -1,0 +1,112 @@
+{
+  "item_factional_ballot_scroll": {
+    "id": "item_factional_ballot_scroll",
+    "name": "Official Civic Election Ballot Scroll",
+    "category": "BOOK",
+    "base_value": 3.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 10.0,
+      "is_election_ballot": true,
+      "sensory_profile": "Sealed election ballot stamped with town magistrate crest",
+      "tactile_texture": "Stiff parchment scroll",
+      "odor_profile": "Official sealing wax",
+      "lore_provenance": "Cast by eligible citizens during democratic Mayoral election cycles",
+      "social_taboo_rating": 0.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 30.0,
+      "width_cm": 22.0,
+      "height_cm": 4.0,
+      "mass_kg": 1.2,
+      "volume_cm3": 1500.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "BOUND_PARCHMENT_AND_LEATHER",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RICH_BURGUNDY_AND_GOLD",
+      "visual_finish": "EMBOSSED_LEATHER"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_guild_strike_manifesto": {
+    "id": "item_guild_strike_manifesto",
+    "name": "Artisan Guild Labor Strike Manifesto",
+    "category": "BOOK",
+    "base_value": 8.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 15.0,
+      "is_strike_manifesto": true,
+      "sensory_profile": "Hand-copied manifesto listing artisan grievances and wage demands",
+      "tactile_texture": "Rough paper sheet",
+      "odor_profile": "Printer ink & lamp oil",
+      "lore_provenance": "Circulated by guild stewards during populist labor strikes to rally working trades",
+      "social_taboo_rating": 15.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

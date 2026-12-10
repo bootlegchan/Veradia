@@ -1,0 +1,237 @@
+{
+  "whittled_toy": {
+    "item_def_id": "whittled_toy",
+    "name": "Hand-Carved Whittled Toy",
+    "category": "CRAFT_GOODS",
+    "base_value_gold": 0.8,
+    "shelf_life_ticks": 86400,
+    "base_value": 0.8,
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "id": "item_default_reference",
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "fresh_cider": {
+    "item_def_id": "fresh_cider",
+    "name": "Fresh Pressed Cider",
+    "category": "BEVERAGE",
+    "base_value_gold": 0.6,
+    "shelf_life_ticks": 43200,
+    "base_value": 0.6,
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "id": "item_default_reference",
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "sweet_honey_pastry": {
+    "item_def_id": "sweet_honey_pastry",
+    "name": "Sweet Honey Glazed Pastry",
+    "category": "FOOD",
+    "base_value_gold": 1.1,
+    "shelf_life_ticks": 21600,
+    "base_value": 1.1,
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "id": "item_default_reference",
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "aged_brandy": {
+    "item_def_id": "aged_brandy",
+    "name": "Distilled Aged Brandy",
+    "category": "BEVERAGE",
+    "base_value_gold": 2.5,
+    "shelf_life_ticks": 172800,
+    "base_value": 2.5,
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "id": "item_default_reference",
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "iron_lantern": {
+    "item_def_id": "iron_lantern",
+    "name": "Forged Iron Lantern",
+    "category": "HARDWARE",
+    "base_value_gold": 3.0,
+    "shelf_life_ticks": 172800,
+    "base_value": 3.0,
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "id": "item_default_reference",
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

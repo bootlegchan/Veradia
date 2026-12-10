@@ -1,0 +1,25 @@
+{
+  "architectural_blueprints": {
+    "blueprints": {
+      "RESIDENTIAL_COTTAGE": {
+        "blueprint_id": "RESIDENTIAL_COTTAGE",
+        "name": "Standard Timber Cottage",
+        "required_timber": 30.0,
+        "required_tools": 5.0,
+        "required_masonry_stone": 10.0,
+        "labor_cost_gold": 40.0,
+        "construction_duration_ticks": 10080,
+        "occupant_capacity": 4
+      },
+      "GRAIN_SILO_EXTENSION": {
+        "blueprint_id": "GRAIN_SILO_EXTENSION",
+        "name": "Windmill Grain Silo Wing",
+        "required_timber": 25.0,
+        "required_masonry_stone": 20.0,
+        "labor_cost_gold": 60.0,
+        "construction_duration_ticks": 14400,
+        "storage_capacity_boost": 100.0
+      }
+    }
+  }
+}

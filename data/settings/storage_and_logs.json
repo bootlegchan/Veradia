@@ -1,0 +1,29 @@
+{
+  "storage_and_logs": {
+    "log_dir": "data/logs",
+    "default_hot_limit": 500,
+    "default_flush_batch": 100,
+    "domains": {
+      "information_items": {
+        "hot_limit": 300,
+        "flush_batch": 100,
+        "filename": "information_items.jsonl"
+      },
+      "commodity_production": {
+        "hot_limit": 400,
+        "flush_batch": 100,
+        "filename": "commodity_production.jsonl"
+      },
+      "domain_events": {
+        "hot_limit": 1000,
+        "flush_batch": 250,
+        "filename": "domain_events.jsonl"
+      },
+      "courtroom_docket": {
+        "hot_limit": 200,
+        "flush_batch": 50,
+        "filename": "courtroom_docket.jsonl"
+      }
+    }
+  }
+}

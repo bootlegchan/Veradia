@@ -1,0 +1,101 @@
+{
+  "recreation_games": {
+    "games": {
+      "game_clandestine_high_stakes_hazard": {
+        "game_id": "game_clandestine_high_stakes_hazard",
+        "name": "Clandestine Cellar High-Stakes Hazard",
+        "category": "HAZARD_DICE",
+        "preferred_rooms": [
+          "room_tavern",
+          "room_tavern_bedroom"
+        ],
+        "primary_attribute": "shrewdness",
+        "secondary_attribute": "composure",
+        "base_wager_gold": 3.5,
+        "min_wealth_to_play_gold": 5.0,
+        "winner_contentment_gain": 25.0,
+        "winner_pride_gain": 30.0,
+        "loser_stress_gain": 8.0,
+        "spectator_contentment_boost": 10.0,
+        "spectator_stress_relief": -5.0
+      }
+    }
+  },
+  "social_clubs": {
+    "social_clubs": {
+      "club_underground_hazard_syndicate": {
+        "club_id": "club_underground_hazard_syndicate",
+        "name": "The Syndicate of the Clandestine Hazard Table",
+        "description": "An underground, oath-bound sodality of high-stakes gamblers, cardsharps, and moneylenders meeting in tavern cellars.",
+        "category": "SECRET_SOCIETY",
+        "membership_policy": "GATED",
+        "is_secret": true,
+        "secrecy_oath": true,
+        "guest_policy": "INVITATION_ONLY",
+        "required_trial_sessions": 2,
+        "meeting_room_keywords": [
+          "tavern",
+          "cellar",
+          "loft"
+        ],
+        "preferred_meeting_start_hour": 21.0,
+        "preferred_meeting_end_hour": 3.0,
+        "eligible_occupations": [
+          "merchant",
+          "artisan",
+          "taverner",
+          "laborer",
+          "unemployed"
+        ],
+        "min_extraversion": 0.35,
+        "peer_bonding_multiplier": 1.5,
+        "morale_contentment_boost": 20.0,
+        "stress_relief_bonus": -15.0,
+        "reputation_focus": "cunning",
+        "state_requirements": {
+          "min_energy": 15.0,
+          "max_stress": 85.0,
+          "min_taste_alignment": 0.0
+        },
+        "member_ids": []
+      }
+    }
+  },
+  "action_reactions": {
+    "action_reactions": {
+      "ILLEGAL_DICE_DEN_UNMASKED": {
+        "rules": [
+          {
+            "rule_id": "hazard_den_honorable_disapproval",
+            "condition": "observer.moral_honor >= 0.55",
+            "reaction_type": "MORAL_INDIGNATION",
+            "feelings_delta": {
+              "indignation": 20.0,
+              "resentment": 15.0
+            },
+            "memory_tags": [
+              "UNMASKED_SECRET_IDENTITY",
+              "EXPOSED_HYPOCRITE"
+            ],
+            "biographical_summary_template": "Recognized esteemed pillar {actor_name} at an underground high-stakes hazard den in {location_id}! Expressed severe moral indignation!",
+            "executed_action": "FILE_COURTROOM_LAWSUIT"
+          },
+          {
+            "rule_id": "hazard_den_shrewd_extortion",
+            "condition": "observer.moral_honor < 0.55",
+            "reaction_type": "CALCULATED_LITIGATION",
+            "feelings_delta": {
+              "pride": 15.0,
+              "contentment": 10.0
+            },
+            "memory_tags": [
+              "UNMASKED_SECRET_IDENTITY"
+            ],
+            "biographical_summary_template": "Unmasked {actor_name} at the clandestine hazard table in {location_id}! Gained secret promissory debt leverage!",
+            "executed_action": "EXECUTE_BLACKMAIL_EXTORTION"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "factions": {
+    "faction_agrarian_yeomanry": {
+      "faction_id": "faction_agrarian_yeomanry",
+      "name": "The Agrarian Yeomanry",
+      "agenda": "AGRARIAN_PROTECTIONISM",
+      "leader_role": "farmer",
+      "eligible_occupations": [
+        "bootleg_grain_fence",
+        "farmer",
+        "laborer",
+        "miller",
+        "moonshine_distiller",
+        "peasant",
+        "street_herbalist",
+        "wild_game_poacher",
+        "woodcutter"
+      ],
+      "favored_decrees": [
+        "GRAIN_PRICE_FLOOR",
+        "INFRASTRUCTURE_REPAIR_MANDATE"
+      ],
+      "opposed_decrees": [
+        "BREAD_PRICE_CEILING",
+        "NOCTURNAL_CURFEW",
+        "SUMPTUARY_SPENDING_CAP"
+      ],
+      "strike_threshold": 45.0,
+      "base_influence": 35.0
+    },
+    "faction_craftsmen_guild": {
+      "faction_id": "faction_craftsmen_guild",
+      "name": "Guild of Artisans & Merchants",
+      "agenda": "COMMERCIAL_EXPANSION",
+      "leader_role": "blacksmith",
+      "eligible_occupations": [
+        "apiarist",
+        "baker",
+        "blacksmith",
+        "carpenter",
+        "cobbled_rag_tailor",
+        "guild_apothecary",
+        "guild_draper",
+        "innkeeper",
+        "master_antiquarian",
+        "merchant",
+        "pawn_broker",
+        "smith",
+        "underground_masseuse"
+      ],
+      "favored_decrees": [
+        "INFRASTRUCTURE_REPAIR_MANDATE",
+        "COMMERCIAL_FREE_TRADE"
+      ],
+      "opposed_decrees": [
+        "SUMPTUARY_SPENDING_CAP",
+        "BREAD_PRICE_CEILING"
+      ],
+      "strike_threshold": 50.0,
+      "base_influence": 40.0
+    },
+    "faction_sacred_hearth": {
+      "faction_id": "faction_sacred_hearth",
+      "name": "Concord of the Sacred Hearth",
+      "agenda": "MORAL_ORTHODOXY_AND_RELIEF",
+      "leader_role": "priest",
+      "eligible_occupations": [
+        "clerk",
+        "commoner",
+        "guild_apothecary",
+        "merchant_bill_broker",
+        "notary",
+        "priest",
+        "street_herbalist",
+        "sumptuary_indulgence_broker"
+      ],
+      "favored_decrees": [
+        "NOCTURNAL_CURFEW",
+        "SUMPTUARY_SPENDING_CAP",
+        "INFRASTRUCTURE_REPAIR_MANDATE"
+      ],
+      "opposed_decrees": [],
+      "strike_threshold": 55.0,
+      "base_influence": 30.0
+    },
+    "faction_mercantile_cartel": {
+      "faction_id": "faction_mercantile_cartel",
+      "name": "Merchant Guild & Commercial Syndicate",
+      "platform": "PRO_COMMERCE_PRICE_FLOORS",
+      "description": "Advocates for merchant cartel price floors, low market stall tariffs, and commercial enterprise deregulation.",
+      "influence_weight": 35.0,
+      "key_demographics": [
+        "baker",
+        "brewer",
+        "courtesan_salon_proprietress",
+        "guild_apothecary",
+        "guild_draper",
+        "high_stakes_saloneer",
+        "innkeeper",
+        "master_antiquarian",
+        "merchant",
+        "merchant_bill_broker",
+        "pawn_broker"
+      ],
+      "eligible_occupations": [
+        "courtesan_salon_proprietress",
+        "guild_apothecary",
+        "guild_draper",
+        "high_stakes_saloneer",
+        "master_antiquarian",
+        "merchant_bill_broker",
+        "pawn_broker"
+      ]
+    },
+    "faction_populist_labor_union": {
+      "faction_id": "faction_populist_labor_union",
+      "name": "Populist Commoners & Labor Solidarity League",
+      "platform": "ANTI_CARTEL_PUBLIC_WORKS",
+      "description": "Demands mandatory minimum wages for day laborers, public grain subsidies, and municipal infrastructure contracts.",
+      "influence_weight": 40.0,
+      "key_demographics": [
+        "apprentice",
+        "black_market_alchemist",
+        "bootleg_grain_fence",
+        "clandestine_loan_shark",
+        "cobbled_rag_tailor",
+        "commoner",
+        "contraband_silk_fence",
+        "laborer",
+        "moonshine_distiller",
+        "scavenger",
+        "street_herbalist",
+        "underground_masseuse",
+        "wild_game_poacher"
+      ],
+      "is_active_at_start": false,
+      "organic_formation_trigger": {
+        "poverty_laborer_ratio_threshold": 0.35,
+        "average_laborer_wealth_max": 5.0,
+        "laborer_grievance_threshold": 40.0
+      },
+      "eligible_occupations": [
+        "black_market_alchemist",
+        "bootleg_grain_fence",
+        "clandestine_loan_shark",
+        "cobbled_rag_tailor",
+        "contraband_silk_fence",
+        "moonshine_distiller",
+        "street_herbalist",
+        "underground_masseuse",
+        "wild_game_poacher"
+      ]
+    }
+  },
+  "political_dynamics": {
+    "daily_grievance_decay": 0.5,
+    "strike_resolution_buffer": 10.0,
+    "council_assembly_interval_ticks": 4320,
+    "emergency_council_grievance_threshold": 40.0
+  }
+}

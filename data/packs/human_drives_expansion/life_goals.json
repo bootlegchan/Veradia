@@ -1,0 +1,28 @@
+{
+  "life_goals": {
+    "SCHOLARLY_SAGE": {
+      "goal_id": "SCHOLARLY_SAGE",
+      "name": "Scholarly Sage & Epistemic Custodian",
+      "goal_type": "ACHIEVEMENT",
+      "description": "Devote life to vocational research, trade secret inheritance, and unearthing historical lore.",
+      "target_study_hours": 100.0,
+      "utility_modifiers": {
+        "work_production": 1.15,
+        "epistemic_curiosity": 1.3
+      },
+      "fulfillment_points_on_completion": 35.0
+    },
+    "PHILOSOPHER_POET": {
+      "goal_id": "PHILOSOPHER_POET",
+      "name": "Philosopher-Poet & Cultural Synthesist",
+      "goal_type": "ACHIEVEMENT",
+      "description": "Compose literary works, explore ludic play, and achieve profound aesthetic alignment.",
+      "target_ludic_contests": 30,
+      "utility_modifiers": {
+        "socialize": 1.2,
+        "ludic_play": 1.25
+      },
+      "fulfillment_points_on_completion": 30.0
+    }
+  }
+}

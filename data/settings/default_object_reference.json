@@ -1,0 +1,16 @@
+{
+  "id": "obj_default_reference",
+  "name": "Default Reference Object",
+  "type": "CONTAINER",
+  "location_id": "room_village_square",
+  "durability": 100.0,
+  "capacity": 50.0,
+  "contained_items": [],
+  "is_locked": false,
+  "description": "Canonical reference template for world objects.",
+  "interaction_capabilities": [
+    "INSPECT",
+    "OPEN",
+    "STORE"
+  ]
+}

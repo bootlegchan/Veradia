@@ -1,0 +1,56 @@
+{
+  "pipeline": {
+    "subsystems": [
+      {
+        "id": "subsystem_environment_and_weather",
+        "name": "Environment and Weather Subsystem",
+        "module": "src.subsystems.environment_and_weather",
+        "class": "EnvironmentAndWeatherSubsystem",
+        "tick_stage": "PRE_TICK_ENVIRONMENT",
+        "execution_priority": 5,
+        "tick_frequency": 1,
+        "is_enabled": true
+      },
+      {
+        "id": "subsystem_cognitive",
+        "name": "Cognitive Subsystem",
+        "module": "src.subsystems.cognitive",
+        "class": "CognitiveAgentSubsystem",
+        "tick_stage": "COGNITIVE_DECISION",
+        "execution_priority": 10,
+        "tick_frequency": 1,
+        "is_enabled": true
+      },
+      {
+        "id": "subsystem_commodity_production",
+        "name": "Commodity Production Subsystem",
+        "module": "src.subsystems.commodity_production",
+        "class": "CommodityProductionSubsystem",
+        "tick_stage": "ECONOMIC_PRODUCTION",
+        "execution_priority": 15,
+        "tick_frequency": 1,
+        "is_enabled": true
+      },
+      {
+        "id": "subsystem_politics_and_justice",
+        "name": "Politics, Factions, and Justice Subsystem",
+        "module": "src.subsystems.politics_and_justice",
+        "class": "PoliticsAndJusticeSubsystem",
+        "tick_stage": "POST_TICK_MAINTENANCE",
+        "execution_priority": 25,
+        "tick_frequency": 1440,
+        "is_enabled": true
+      },
+      {
+        "id": "subsystem_information_and_communication",
+        "name": "Unified Information and Communication Subsystem",
+        "module": "src.subsystems.information_and_communication",
+        "class": "UnifiedInformationSubsystem",
+        "tick_stage": "ACTION_EXECUTION",
+        "execution_priority": 30,
+        "tick_frequency": 60,
+        "is_enabled": true
+      }
+    ]
+  }
+}

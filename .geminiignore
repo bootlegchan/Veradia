@@ -1,0 +1,11 @@
+.godot/
+*.import
+*.png
+*.jpg
+*.wav
+*.ogg
+*.glb
+*.gltf
+_python_source/data/
+_python_source/docs/
+_python_source/__pycache__/

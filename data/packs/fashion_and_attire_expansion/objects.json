@@ -1,0 +1,92 @@
+{
+  "obj_fashion_tailor_mannequin": {
+    "id": "obj_fashion_tailor_mannequin",
+    "name": "Carved Oak Fashion Display Mannequin",
+    "capabilities": [
+      "fashion_display",
+      "attire_fitting",
+      "tailor_showcase"
+    ],
+    "location_id": "room_shop",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_boudoir_dressing_armoire": {
+    "id": "obj_boudoir_dressing_armoire",
+    "name": "Cedar Boudoir Dressing Armoire",
+    "capabilities": [
+      "attire_fitting",
+      "undergarment_storage",
+      "private_dressing"
+    ],
+    "location_id": "room_tavern_bedroom",
+    "durability": 95.0,
+    "physical_spec": {
+      "length_m": 1.2,
+      "width_m": 0.8,
+      "height_m": 2.0,
+      "mass_kg": 90.0,
+      "max_surface_load_kg": 300.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "IRON_BOUND_OAK_CHEST"
+    },
+    "visual_appearance": {
+      "color_palette": "DARK_WALNUT_AND_FORGED_IRON",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  }
+}

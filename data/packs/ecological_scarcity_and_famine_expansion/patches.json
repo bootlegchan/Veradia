@@ -1,0 +1,40 @@
+{
+  "decrees": {
+    "decrees": {
+      "GRAIN_PRICE_CEILING": {
+        "decree_id": "GRAIN_PRICE_CEILING",
+        "name": "Municipal Grain Price Ceiling Ordinance",
+        "description": "Mandates maximum retail flour prices to protect destitute citizens from famine inflation.",
+        "duration_ticks": 10080,
+        "minimum_council_vote": 0.5,
+        "effects": {
+          "price_cap_ratio": 0.7,
+          "farmer_grievance_delta": 15.0
+        }
+      },
+      "EMERGENCY_SOUP_RATIONING": {
+        "decree_id": "EMERGENCY_SOUP_RATIONING",
+        "name": "Parish Emergency Soup Kitchen Mandate",
+        "description": "Authorizes daily parish soup distributions funded closed-loop from municipal treasury reserves.",
+        "duration_ticks": 10080,
+        "minimum_council_vote": 0.5,
+        "effects": {
+          "daily_relief_gold": 5.0,
+          "hunger_mitigation_rate": 0.4
+        }
+      }
+    }
+  },
+  "dilemmas": {
+    "transgressions": {
+      "BREAD_RIOTING": {
+        "transgression_id": "BREAD_RIOTING",
+        "name": "Food Scarcity Bread Rioting",
+        "base_guilt": 20.0,
+        "base_stress": 35.0,
+        "moral_erosion_delta": 3.0,
+        "trustworthiness_penalty": 25.0
+      }
+    }
+  }
+}

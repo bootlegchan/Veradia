@@ -1,0 +1,123 @@
+{
+  "kinematics": {
+    "movement_modes": {
+      "WALKING": {
+        "mode_id": "WALKING",
+        "name": "Standard Walking Pace",
+        "velocity_multiplier": 1.0,
+        "energy_drain_per_tick": 0.05,
+        "base_speed_mps": 1.4
+      },
+      "RUNNING": {
+        "mode_id": "RUNNING",
+        "name": "Rapid Running Sprint",
+        "velocity_multiplier": 2.5,
+        "energy_drain_per_tick": 0.2,
+        "base_speed_mps": 3.5
+      },
+      "MOUNTED_VEHICLE": {
+        "mode_id": "MOUNTED_VEHICLE",
+        "name": "Mounted Mount / Carriage / Vehicle",
+        "velocity_multiplier": 5.0,
+        "energy_drain_per_tick": 0.02,
+        "base_speed_mps": 7.0
+      },
+      "TRANSIT_TUBE": {
+        "mode_id": "TRANSIT_TUBE",
+        "name": "High-Speed Transit Tube / Rail Conveyance",
+        "velocity_multiplier": 12.0,
+        "energy_drain_per_tick": 0.0,
+        "base_speed_mps": 16.8
+      }
+    },
+    "congestion_scaling": {
+      "standard_room_capacity": 4,
+      "congestion_penalty_per_excess_occupant": 0.15,
+      "max_congestion_drag": 0.8,
+      "min_velocity_floor": 0.2
+    },
+    "conveyances": {
+      "enable_nested_conveyance_transit": true,
+      "default_boarding_time_ticks": 2
+    },
+    "line_of_sight": {
+      "max_range_m": 50.0,
+      "fov_angle_deg": 120.0
+    },
+    "room_categories": {
+      "private_rooms": [
+        "bedroom",
+        "loft",
+        "cellar",
+        "den",
+        "secluded",
+        "private",
+        "chamber",
+        "cottage",
+        "quarters",
+        "chambers",
+        "hayloft",
+        "cottage_bedroom"
+      ],
+      "public_rooms": [
+        "square",
+        "plaza",
+        "quay",
+        "street",
+        "road",
+        "field",
+        "garden",
+        "market",
+        "circulation",
+        "bridge",
+        "mill",
+        "town_hall"
+      ],
+      "sacred_sanctuaries": [
+        "chapel",
+        "church",
+        "monastery",
+        "sanctuary",
+        "shrine"
+      ],
+      "workspaces": [
+        "farm",
+        "field",
+        "blacksmith",
+        "mill",
+        "quay",
+        "mine",
+        "workshop",
+        "wood",
+        "bakery",
+        "chandler",
+        "shop",
+        "carpenter",
+        "windmill"
+      ],
+      "recreational_halls": [
+        "tavern",
+        "inn",
+        "feast",
+        "hall",
+        "taproom"
+      ],
+      "nocturnal_stealth": [
+        "vault",
+        "cellar",
+        "depths",
+        "alley",
+        "den",
+        "shadow",
+        "dungeon"
+      ],
+      "secluded_outdoor": [
+        "meadow",
+        "orchard",
+        "woods",
+        "brook",
+        "garden"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "culture_and_overton": {
+    "persuasion_weights": {
+      "speaker_authority_weight": 25.0,
+      "relationship_trust_weight": 30.0,
+      "trait_resonance_weight": 25.0,
+      "repetition_reinforcement_weight": 20.0,
+      "cognitive_friction_decay_rate": 0.25,
+      "max_single_event_persuasion": 0.12
+    },
+    "nurture_drift_dynamics": {
+      "exponential_moving_average_alpha": 0.05,
+      "nurture_shift_scale": 0.25,
+      "min_adoption_threshold_for_nurture_shift": 0.15
+    },
+    "overton_window_dynamics": {
+      "mainstream_consensus_threshold": 0.7,
+      "dominant_culture_threshold": 0.85,
+      "scandal_shame_discount_multiplier": 0.65,
+      "guilt_discount_multiplier": 0.6,
+      "moral_resistance_discount_multiplier": 0.7
+    },
+    "oration_settings": {
+      "broadcast_range_hops": 2,
+      "oration_duration_ticks": 60,
+      "clergy_authority_bonus": 30.0,
+      "mayor_authority_bonus": 25.0,
+      "patrician_authority_bonus": 15.0,
+      "oration_cooldown_ticks": 2880
+    },
+    "overton_scandal_mitigation_ratio": 0.45
+  }
+}

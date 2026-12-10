@@ -1,0 +1,20 @@
+{
+  "transgressions": {
+    "BLACK_MARKET_TRADE": {
+      "transgression_id": "BLACK_MARKET_TRADE",
+      "name": "Illicit Black Market Smuggling",
+      "base_guilt": 20.0,
+      "base_stress": 15.0,
+      "moral_erosion_delta": 2.5,
+      "trustworthiness_penalty": 25.0
+    },
+    "DEFAMATION_LIBEL": {
+      "transgression_id": "DEFAMATION_LIBEL",
+      "name": "Malicious Defamation & Rumor Spread",
+      "base_guilt": 18.0,
+      "base_stress": 14.0,
+      "moral_erosion_delta": 2.0,
+      "trustworthiness_penalty": 20.0
+    }
+  }
+}

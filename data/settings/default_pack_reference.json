@@ -1,0 +1,15 @@
+{
+  "pack_id": "pack_default_reference",
+  "name": "Default Reference Pack",
+  "version": "1.0.0",
+  "author": "System",
+  "description": "Canonical reference template for content packs.",
+  "dependencies": [],
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  }
+}

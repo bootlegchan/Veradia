@@ -1,0 +1,11 @@
+{
+  "id": "scenario_default_reference",
+  "name": "Default Reference Scenario",
+  "settlement_id": "oakwood",
+  "start_tick": 0,
+  "duration_ticks": 14400,
+  "initial_npcs": [],
+  "initial_factions": [],
+  "enabled_packs": [],
+  "description": "Canonical reference template for simulation scenarios."
+}

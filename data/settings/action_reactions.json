@@ -1,0 +1,434 @@
+{
+  "action_reactions": {
+    "MASKED_HYPOCRISY_EXPOSED": {
+      "rules": [
+        {
+          "rule_id": "masked_hypocrisy_honorable",
+          "condition": "observer.moral_honor >= 0.55",
+          "reaction_type": "MORAL_INDIGNATION",
+          "feelings_delta": {
+            "indignation": 25.0,
+            "resentment": 15.0
+          },
+          "memory_tags": [
+            "EXPOSED_HYPOCRITE",
+            "UNMASKED_SECRET_IDENTITY"
+          ],
+          "biographical_summary_template": "LITMUS TEST: Recognized esteemed pillar {actor_name} under a masquerade mask at a secret vice gathering! Expressed severe moral disapproval!",
+          "executed_action": "FILE_COURTROOM_LAWSUIT",
+          "pad_impact": [
+            -0.625,
+            0.625,
+            -0.5
+          ],
+          "somatic_marker_impact": [
+            -0.5,
+            0.5,
+            -0.4
+          ]
+        },
+        {
+          "rule_id": "masked_hypocrisy_shrewd",
+          "condition": "observer.moral_honor < 0.55",
+          "reaction_type": "CALCULATED_LITIGATION",
+          "feelings_delta": {
+            "pride": 15.0,
+            "contentment": 10.0
+          },
+          "memory_tags": [
+            "EXPOSED_HYPOCRITE",
+            "UNMASKED_SECRET_IDENTITY"
+          ],
+          "biographical_summary_template": "LITMUS TEST: Recognized {actor_name} under a masquerade mask at a secret vice gathering! Gained secret leverage and calculated blackmail extortion!",
+          "executed_action": "EXECUTE_BLACKMAIL_EXTORTION",
+          "pad_impact": [
+            0.425,
+            0.15,
+            0.3
+          ],
+          "somatic_marker_impact": [
+            0.34,
+            0.12,
+            0.24
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "PROVOCATIVE_ATTIRE_PERCEIVED": {
+      "rules": [
+        {
+          "rule_id": "provocative_attire_honorable",
+          "condition": "observer.moral_honor >= 0.55",
+          "reaction_type": "MORAL_INDIGNATION",
+          "feelings_delta": {
+            "indignation": 12.0
+          },
+          "biographical_summary_template": "Expressed moral disapproval at {actor_name}'s scandalously provocative attire in {location_id}.",
+          "pad_impact": [
+            -0.3,
+            0.3,
+            -0.24
+          ],
+          "somatic_marker_impact": [
+            -0.24,
+            0.24,
+            -0.192
+          ]
+        },
+        {
+          "rule_id": "provocative_attire_secular",
+          "condition": "observer.moral_honor < 0.55",
+          "reaction_type": "VOYEURISTIC_AMUSEMENT",
+          "feelings_delta": {
+            "passion": 15.0
+          },
+          "biographical_summary_template": "Admired {actor_name}'s striking fashion and alluring attire in {location_id}.",
+          "pad_impact": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "somatic_marker_impact": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "MODEST_ATTIRE_PERCEIVED": {
+      "rules": [
+        {
+          "rule_id": "modest_attire_honorable",
+          "condition": "observer.moral_honor >= 0.55",
+          "reaction_type": "VOYEURISTIC_AMUSEMENT",
+          "feelings_delta": {
+            "contentment": 8.0
+          },
+          "biographical_summary_template": "Respectfully approved of {actor_name}'s modest and virtuous attire in {location_id}.",
+          "pad_impact": [
+            0.16,
+            0.0,
+            0.0
+          ],
+          "somatic_marker_impact": [
+            0.128,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "REPAIR_WORK_EVALUATED": {
+      "rules": [
+        {
+          "rule_id": "repair_masterwork",
+          "condition": "details.performance.tier == 'MASTERWORK' and (observer.conscientiousness >= 0.55 or observer.moral_honor >= 0.55)",
+          "reaction_type": "VOYEURISTIC_AMUSEMENT",
+          "feelings_delta": {
+            "contentment": 6.0,
+            "pride": 4.0
+          },
+          "biographical_summary_template": "Admirably observed Master {actor_name}'s flawless masterwork repair work in {location_id}.",
+          "pad_impact": [
+            0.18,
+            0.04,
+            0.08
+          ],
+          "somatic_marker_impact": [
+            0.144,
+            0.032,
+            0.064
+          ]
+        },
+        {
+          "rule_id": "repair_botched",
+          "condition": "details.performance.tier == 'NOVICE_PATCHWORK' and (observer.conscientiousness >= 0.60 or observer.moral_honor >= 0.60)",
+          "reaction_type": "MORAL_INDIGNATION",
+          "feelings_delta": {
+            "indignation": 8.0,
+            "contentment": -4.0
+          },
+          "biographical_summary_template": "Expressed sharp moral disapproval at Novice {actor_name}'s shoddy, botched repair work in {location_id}.",
+          "pad_impact": [
+            -0.28,
+            0.2,
+            -0.16
+          ],
+          "somatic_marker_impact": [
+            -0.224,
+            0.16,
+            -0.128
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "PUBLIC_WORKS_COMMISSIONED": {
+      "rules": [
+        {
+          "rule_id": "public_works_civic",
+          "condition": "observer.conscientiousness >= 0.50 or observer.moral_honor >= 0.50",
+          "reaction_type": "VOYEURISTIC_AMUSEMENT",
+          "feelings_delta": {
+            "contentment": 8.0,
+            "status_satisfaction": 5.0
+          },
+          "biographical_summary_template": "Applauded official {actor_name}'s civic investment in public infrastructure in {location_id}.",
+          "pad_impact": [
+            0.16,
+            0.0,
+            0.0
+          ],
+          "somatic_marker_impact": [
+            0.128,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "RECREATION_CONTEST_CONCLUDED": {
+      "rules": [
+        {
+          "rule_id": "recreation_winner_cheered",
+          "condition": "details.winner_id == actor.id and observer.extraversion >= 0.55",
+          "reaction_type": "VOYEURISTIC_AMUSEMENT",
+          "feelings_delta": {
+            "contentment": 5.0
+          },
+          "biographical_summary_template": "Cheered enthusiastically as {actor_name} claimed victory in recreation contest in {location_id}.",
+          "pad_impact": [
+            0.1,
+            0.0,
+            0.0
+          ],
+          "somatic_marker_impact": [
+            0.08,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "CONTRABAND_PURCHASE": {
+      "rules": [
+        {
+          "rule_id": "contraband_disapproval",
+          "condition": "observer.moral_honor >= 0.60",
+          "reaction_type": "MORAL_INDIGNATION",
+          "feelings_delta": {
+            "indignation": 15.0,
+            "resentment": 10.0
+          },
+          "biographical_summary_template": "Observed {actor_name}'s lawbreaking conduct in {location_id} with severe moral disapproval!",
+          "pad_impact": [
+            -0.375,
+            0.375,
+            -0.3
+          ],
+          "somatic_marker_impact": [
+            -0.3,
+            0.3,
+            -0.24
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "PETTY_THEFT": {
+      "rules": [
+        {
+          "rule_id": "theft_disapproval",
+          "condition": "observer.moral_honor >= 0.60",
+          "reaction_type": "MORAL_INDIGNATION",
+          "feelings_delta": {
+            "indignation": 15.0,
+            "resentment": 10.0
+          },
+          "biographical_summary_template": "Observed {actor_name}'s lawbreaking conduct in {location_id} with severe moral disapproval!",
+          "pad_impact": [
+            -0.375,
+            0.375,
+            -0.3
+          ],
+          "somatic_marker_impact": [
+            -0.3,
+            0.3,
+            -0.24
+          ]
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "COERCIVE_MANIPULATION_EXECUTED": {
+      "rules": [
+        {
+          "rule_id": "coercion_victim_dread",
+          "condition": "observer.id == details.target_id",
+          "reaction_type": "RESENTFUL_DREAD",
+          "feelings_delta": {
+            "stress": 25.0,
+            "resentment": 35.0
+          },
+          "pad_impact": [
+            -0.85,
+            0.7,
+            -0.9
+          ],
+          "somatic_marker_impact": [
+            -0.85,
+            0.7,
+            -0.9
+          ],
+          "memory_tags": [
+            "COERCED_BY_LEVERAGE",
+            "VICTIM_OF_EXTORTION"
+          ],
+          "biographical_summary_template": "Submitted to {actor_name}'s coercive demand under threat of public scandal."
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "BREAKING_POINT_CONFESSION": {
+      "rules": [
+        {
+          "rule_id": "confession_public_exposure",
+          "condition": "true",
+          "reaction_type": "PUBLIC_SCANDAL_REVEALED",
+          "feelings_delta": {
+            "indignation": 30.0,
+            "contentment": -15.0
+          },
+          "pad_impact": [
+            -0.6,
+            0.8,
+            -0.4
+          ],
+          "somatic_marker_impact": [
+            -0.6,
+            0.8,
+            -0.4
+          ],
+          "memory_tags": [
+            "PUBLIC_CONFESSION_EXPOSURE"
+          ],
+          "biographical_summary_template": "{actor_name} publicly confessed to past secrets at Town Hall to strip coercive leverage."
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "SPONTANEOUS_SOCIAL_CIRCLE_HELD": {
+      "rules": [
+        {
+          "rule_id": "spontaneous_social_circle_bonding",
+          "condition": "true",
+          "reaction_type": "INFORMAL_FELLOWSHIP_BONDING",
+          "feelings_delta": {
+            "contentment": 12.0,
+            "stress": -8.0
+          },
+          "pad_impact": [
+            0.25,
+            -0.15,
+            0.15
+          ],
+          "somatic_marker_impact": [
+            0.2,
+            -0.1,
+            0.1
+          ],
+          "memory_tags": [
+            "SPONTANEOUS_SOCIAL_CIRCLE",
+            "INFORMAL_BANTER"
+          ],
+          "biographical_summary_template": "Joined spontaneous ad-hoc social circle with {actor_name} and companions at {location_id}."
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    },
+    "CLERGY_SANCTUARY_GRANTED": {
+      "rules": [
+        {
+          "rule_id": "sanctuary_spiritual_absolution",
+          "condition": "true",
+          "reaction_type": "SPIRITUAL_SANCTUARY_ABSOLUTION",
+          "feelings_delta": {
+            "stress": -40.0,
+            "contentment": 20.0,
+            "guilt": -30.0
+          },
+          "pad_impact": [
+            0.45,
+            -0.6,
+            0.3
+          ],
+          "somatic_marker_impact": [
+            0.5,
+            -0.5,
+            0.4
+          ],
+          "memory_tags": [
+            "CLERGY_SANCTUARY_ABSOLUTION",
+            "HOLY_SEAL_CONFESSION"
+          ],
+          "biographical_summary_template": "Sought spiritual sanctuary in Church Sanctuary, confessing under holy seal to nullify leverage."
+        }
+      ],
+      "sensory_channels": [
+        "VISUAL",
+        "ACOUSTIC",
+        "OLFACTORY"
+      ]
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "courtroom_lawsuits_config": {
+    "courtroom_lawsuits_config": {
+      "lawsuit_types": {
+        "SLANDER_AND_DEFAMATION": {
+          "required_filing_fee_gold": 5.0,
+          "evidence_threshold": 35.0,
+          "guilty_fine_gold": 25.0,
+          "pillory_hours": 12,
+          "victim_pride_restoration": 20.0
+        },
+        "BREACH_OF_DOWRY_CONTRACT": {
+          "required_filing_fee_gold": 10.0,
+          "evidence_threshold": 50.0,
+          "guilty_restitution_gold": 40.0,
+          "pillory_hours": 0,
+          "victim_pride_restoration": 30.0
+        },
+        "BLACKMAIL_EXTORTION_EXPOSURE": {
+          "required_filing_fee_gold": 8.0,
+          "evidence_threshold": 40.0,
+          "guilty_fine_gold": 35.0,
+          "pillory_hours": 24,
+          "victim_pride_restoration": 25.0
+        }
+      }
+    }
+  },
+  "decrees": {
+    "decrees": {
+      "NOCTURNAL_CURFEW": {
+        "decree_id": "NOCTURNAL_CURFEW",
+        "name": "Municipal Nocturnal Street Curfew",
+        "description": "Citizens must remain within indoor domestic quarters between 22:00 and 05:00 unless holding watchman or emergency labor vouchers.",
+        "duration_ticks": 10080,
+        "minimum_council_vote": 0.5,
+        "effects": {
+          "watch_vigilance_bonus": 20.0,
+          "crime_suppression_ratio": 0.35,
+          "loitering_fine_gold": 2.0
+        }
+      },
+      "MORAL_DECENCY_MANDATE": {
+        "decree_id": "MORAL_DECENCY_MANDATE",
+        "name": "Public Decency & Anti-Vice Mandate",
+        "description": "Increases Night Watch tavern inspections and imposes heavy fines on scandalous public trysts.",
+        "duration_ticks": 10080,
+        "minimum_council_vote": 0.5,
+        "effects": {
+          "watch_vigilance_bonus": 30.0,
+          "scandal_fine_gold": 5.0
+        }
+      }
+    }
+  },
+  "dilemmas": {
+    "transgressions": {
+      "BLACKMAIL_EXTORTION": {
+        "transgression_id": "BLACKMAIL_EXTORTION",
+        "name": "Extortion & Blackmail Demands",
+        "base_guilt": 30.0,
+        "base_stress": 25.0,
+        "moral_erosion_delta": 5.0,
+        "trustworthiness_penalty": 35.0
+      },
+      "HYPOCRITICAL_VICE_PARTICIPATION": {
+        "transgression_id": "HYPOCRITICAL_VICE_PARTICIPATION",
+        "name": "Hypocritical Vice Participation Under Mask",
+        "base_guilt": 40.0,
+        "base_stress": 35.0,
+        "moral_erosion_delta": 6.0,
+        "trustworthiness_penalty": 50.0
+      }
+    }
+  }
+}

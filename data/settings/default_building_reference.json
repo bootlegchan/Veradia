@@ -1,0 +1,11 @@
+{
+  "id": "bld_default_reference",
+  "name": "Default Reference Building",
+  "settlement_id": "oakwood",
+  "building_type": "RESIDENTIAL",
+  "condition": 100.0,
+  "rooms": [],
+  "owner_id": null,
+  "valuation": 500.0,
+  "description": "Canonical reference template for physical buildings."
+}

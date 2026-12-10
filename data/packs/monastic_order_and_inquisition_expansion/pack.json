@@ -1,0 +1,27 @@
+{
+  "id": "monastic_order_and_inquisition_expansion",
+  "name": "Monastic Order & Heresy Inquisition Expansion",
+  "version": "1.0.0",
+  "author": "Dynamic Content System",
+  "description": "Declarative expansion modeling pilgrimage shrines, parish alms chests, ecclesiastical inquisitions against secret vice societies, and penance pilgrimages.",
+  "dependencies": [],
+  "features_supported": [
+    "MULTI_PART_TASK_CHAINS",
+    "PRIORITIZED_INTENT_QUEUE",
+    "ALLOSTATIC_ADAPTATION",
+    "SPONTANEOUS_SOCIAL_CIRCLES",
+    "MULTI_PATH_COERCION_RESOLUTIONS"
+  ],
+  "pack_id": "pack_default_reference",
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  },
+  "missing_template_fields": [
+    "pack_id",
+    "entities"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "simulation": {
+    "start_time_iso": "2026-01-01T06:00:00Z",
+    "ticks_per_minute": 1,
+    "seed": 42
+  },
+  "npc_default_initialization": {
+    "default_occupation": "Commoner",
+    "default_wealth": 50.0,
+    "default_moral_erosion": 10.0,
+    "default_origin_id": "AGRARIAN_CROFTER",
+    "default_ethical_framework": "UTILITARIAN_PRAGMATIST",
+    "default_phenotype_id": "STOCKY_BRAWNY",
+    "default_attire_style_id": "COARSE_PAUPER_RAGS",
+    "default_attire_cleanliness": 60.0,
+    "default_somatic_expression_id": "PRISTINE_SERENE",
+    "default_olfactory_scent_id": "scent_damp_soil"
+  }
+}

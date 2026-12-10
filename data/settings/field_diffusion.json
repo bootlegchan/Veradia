@@ -1,0 +1,65 @@
+{
+  "field_diffusion": {
+    "environmental_fields": {
+      "smoke": {
+        "field_id": "smoke",
+        "name": "Combustion Smoke & Particulates",
+        "diffusion_rate": 0.25,
+        "dissipation_rate": 0.1,
+        "edge_occlusion_attenuation": 0.5,
+        "hazard_threshold": 40.0,
+        "reaction_drive": "rest"
+      },
+      "heat": {
+        "field_id": "heat",
+        "name": "Thermal Heat Field",
+        "diffusion_rate": 0.2,
+        "dissipation_rate": 0.08,
+        "edge_occlusion_attenuation": 0.3,
+        "hazard_threshold": 50.0,
+        "reaction_drive": "communal_dining"
+      },
+      "gas": {
+        "field_id": "gas",
+        "name": "Chemical / Toxic Vapour Gas",
+        "diffusion_rate": 0.35,
+        "dissipation_rate": 0.12,
+        "edge_occlusion_attenuation": 0.6,
+        "hazard_threshold": 25.0,
+        "reaction_drive": "rest"
+      },
+      "fluid_spill": {
+        "field_id": "fluid_spill",
+        "name": "Surface Liquid / Chemical Spill",
+        "diffusion_rate": 0.15,
+        "dissipation_rate": 0.05,
+        "edge_occlusion_attenuation": 0.8,
+        "hazard_threshold": 30.0,
+        "reaction_drive": "work_production"
+      },
+      "radiation": {
+        "field_id": "radiation",
+        "name": "Acoustic / Energy Radiation Field",
+        "diffusion_rate": 0.4,
+        "dissipation_rate": 0.15,
+        "edge_occlusion_attenuation": 0.4,
+        "hazard_threshold": 35.0,
+        "reaction_drive": "rest"
+      },
+      "scent": {
+        "field_id": "scent",
+        "name": "Olfactory Airborne Scent Trail",
+        "diffusion_rate": 0.3,
+        "dissipation_rate": 0.15,
+        "edge_occlusion_attenuation": 0.2,
+        "hazard_threshold": 60.0,
+        "reaction_drive": "satisfy_hunger"
+      }
+    },
+    "propagation_rules": {
+      "max_propagation_hops": 3,
+      "min_field_intensity_cutoff": 0.5,
+      "default_edge_occlusion_attenuation": 0.5
+    }
+  }
+}

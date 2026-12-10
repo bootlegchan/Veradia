@@ -1,0 +1,190 @@
+{
+  "official_rules": [
+    {
+      "rule_id": "tavern_hospitality_rush",
+      "category": "COMMERCIAL_ASSISTANCE",
+      "title": "Urgent: Tavern Server & Taproom Assistant",
+      "description": "High patron volume requires temporary table service and ale pouring.",
+      "patron_threshold": 4,
+      "max_active_servers": 1,
+      "reward_gold": 6.5,
+      "wage_multiplier": 1.4,
+      "required_skill": "hospitality",
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "nocturnal_watch_deficit",
+      "category": "CIVIC_WATCH_PATROL",
+      "title": "Municipal Decree: Deputy Night Watch Patrol",
+      "description": "Nocturnal street patrol and lantern maintenance to safeguard sleeping citizens.",
+      "start_hour": 21.0,
+      "end_hour": 5.0,
+      "min_active_guards": 2,
+      "reward_gold": 8.0,
+      "wage_multiplier": 1.5,
+      "required_skill": "brawling",
+      "min_skill_level": 15.0,
+      "duration_ticks": 300
+    },
+    {
+      "rule_id": "public_infrastructure_repair",
+      "category": "INFRASTRUCTURE_REPAIR",
+      "title": "Public Works: Masonry & Carpentry Repair",
+      "description": "Structural wear requires skilled timber bracing and mortar patching.",
+      "integrity_threshold": 75.0,
+      "reward_gold": 7.5,
+      "wage_multiplier": 1.3,
+      "required_skill": "crafting",
+      "min_skill_level": 15.0,
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "agricultural_grain_milling_surge",
+      "category": "AGRICULTURAL_HARVEST",
+      "title": "Harvest Hand: Urgent Grain Milling & Field Labor",
+      "description": "Low flour stocks require extra hands at the windmill and harvest fields.",
+      "stock_threshold": 5,
+      "reward_gold": 6.0,
+      "wage_multiplier": 1.25,
+      "required_skill": "farming",
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "apothecary_herbal_supply",
+      "category": "SUPPLY_CHAIN_REQUISITION",
+      "title": "Apothecary Requisition: Medicinal Herb & Poultice Supply",
+      "description": "Gather and deliver elderberries and curative herbs to the town apothecary.",
+      "reward_gold": 6.5,
+      "wage_multiplier": 1.3,
+      "required_skill": "farming",
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "fine_tailoring_drapery",
+      "category": "COMMERCIAL_ASSISTANCE",
+      "title": "Civic Requisition: Official Robes & Fine Drapery Stitching",
+      "description": "Assist guild draper in stitching official robes and merchant doublets.",
+      "reward_gold": 7.0,
+      "wage_multiplier": 1.35,
+      "required_skill": "crafting",
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "banking_bill_audit",
+      "category": "CIVIC_WATCH_PATROL",
+      "title": "Chartered Bank: Commercial Credit & Ledger Audit",
+      "description": "Audit merchant credit notes and verify town hall treasury balances.",
+      "reward_gold": 8.5,
+      "wage_multiplier": 1.5,
+      "required_skill": "bargaining",
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "poverty_safety_net_public_works",
+      "category": "INFRASTRUCTURE_REPAIR",
+      "title": "Civic Public Works: Street & Public Plaza Beautification",
+      "description": "Town Hall emergency public works contract for low-wealth citizens.",
+      "poverty_exemption_trigger_gold": 5.0,
+      "reward_gold": 12.0,
+      "wage_multiplier": 1.2,
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "emergency_resource_stockpiling",
+      "category": "SUPPLY_CHAIN_REQUISITION",
+      "title": "Municipal Requisition: Emergency Commodity Stockpiling",
+      "description": "Town Hall purchase contract for essential emergency reserves (grain, flour, bread, firewood, tools).",
+      "reward_gold": 10.0,
+      "duration_ticks": 240
+    },
+    {
+      "rule_id": "guard_reserve_cadre_training",
+      "category": "CIVIC_WATCH_PATROL",
+      "title": "Civic Guard Reserve Cadre & Security Training",
+      "description": "Paid municipal security training program for low-wealth commoners to qualify as deputy watchmen.",
+      "reward_gold": 8.0,
+      "trainee_max_wealth_gold": 10.0,
+      "brawling_skill_gain": 15.0,
+      "duration_ticks": 240
+    }
+  ],
+  "illicit_rules": [
+    {
+      "rule_id": "contraband_smuggling_run",
+      "category": "CONTRABAND_SMUGGLING",
+      "title": "Cryptic Chalk Mark: Clandestine Keg Run",
+      "description": "Move an uninspected cargo crate from cellar stores to the river landing under cover of darkness.",
+      "reward_gold": 16.0,
+      "wage_multiplier": 2.0,
+      "required_skill": "subterfuge",
+      "min_skill_level": 10.0,
+      "risk_tier": 2,
+      "duration_ticks": 180
+    },
+    {
+      "rule_id": "debt_collection_intimidation",
+      "category": "DEBT_ENFORCEMENT_MUSCLE",
+      "title": "Discreet Whisper: Debt Collection & Heavy Intimidation",
+      "description": "Deliver a severe physical warning to delinquent debtor and reclaim overdue gold.",
+      "reward_gold": 18.5,
+      "wage_multiplier": 2.2,
+      "required_skill": "brawling",
+      "min_skill_level": 20.0,
+      "risk_tier": 2,
+      "duration_ticks": 180
+    },
+    {
+      "rule_id": "burglary_lookout",
+      "category": "BURGLARY_LOOKOUT",
+      "title": "Tavern Corner Whisper: Night Lookout for Shop Entry",
+      "description": "Keep watch for town guards while the lockbox is quietly pried open.",
+      "merchant_wealth_threshold": 60.0,
+      "start_hour": 22.0,
+      "reward_gold": 15.0,
+      "wage_multiplier": 2.0,
+      "required_skill": "subterfuge",
+      "min_skill_level": 15.0,
+      "risk_tier": 2,
+      "duration_ticks": 180
+    },
+    {
+      "rule_id": "black_market_alchemy_run",
+      "category": "CONTRABAND_SMUGGLING",
+      "title": "Shadow Chalk Mark: Clandestine Tincture Drop",
+      "description": "Deliver a sealed phial of narcotic tincture to a back-alley buyer under cover of darkness.",
+      "reward_gold": 15.0,
+      "wage_multiplier": 2.0,
+      "required_skill": "subterfuge",
+      "risk_tier": 2,
+      "duration_ticks": 180
+    },
+    {
+      "rule_id": "bootleg_moonshine_run",
+      "category": "ILLICIT_DISTILLATION",
+      "title": "Back-Alley Whisper: Moonshine Hooch Transport",
+      "description": "Transport a corn whiskey jug from the forest still to the vice den drop point.",
+      "reward_gold": 12.0,
+      "wage_multiplier": 1.8,
+      "required_skill": "subterfuge",
+      "risk_tier": 1,
+      "duration_ticks": 180
+    },
+    {
+      "rule_id": "poached_game_fencing",
+      "category": "FENCE_RUNNER",
+      "title": "Forest Border Drop: Poached Venison Delivery",
+      "description": "Smuggle a fresh poached venison cut past town watch posts for alley butcher sale.",
+      "reward_gold": 14.0,
+      "wage_multiplier": 1.9,
+      "required_skill": "scavenging",
+      "risk_tier": 1,
+      "duration_ticks": 180
+    }
+  ],
+  "subcontracting_and_sharecropping": {
+    "enabled": true,
+    "piece_rate_subcontract_fee_gold": 1.5,
+    "sharecrop_harvest_split_ratio": 0.7,
+    "min_master_farmer_wealth_gold": 15.0
+  }
+}

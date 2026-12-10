@@ -1,0 +1,29 @@
+{
+  "id": "scenario_ironreach_frontier",
+  "name": "Ironreach Coastal Outpost Scenario",
+  "settlements": [
+    "settlements/ironreach.json"
+  ],
+  "npcs": [
+    "npcs/ironreach_npcs.json"
+  ],
+  "items": [
+    "items/items.json"
+  ],
+  "settlement_id": "oakwood",
+  "start_tick": 0,
+  "duration_ticks": 14400,
+  "initial_npcs": [],
+  "initial_factions": [],
+  "enabled_packs": [],
+  "description": "Canonical reference template for simulation scenarios.",
+  "missing_template_fields": [
+    "settlement_id",
+    "start_tick",
+    "duration_ticks",
+    "initial_npcs",
+    "initial_factions",
+    "enabled_packs",
+    "description"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "npc_corin_apiarist": {
+    "id": "npc_corin_apiarist",
+    "name": "Corin Honey-Hand",
+    "occupation": "Apiarist",
+    "home_location_id": "room_farmhouse_bedroom",
+    "work_location_id": "room_farmhouse",
+    "location_id": "room_village_square",
+    "wealth": 50.0,
+    "personality": {
+      "openness": 0.7,
+      "conscientiousness": 0.7,
+      "extraversion": 0.5,
+      "agreeableness": 0.8,
+      "neuroticism": 0.3
+    },
+    "physical_profile": {
+      "height_m": 1.75,
+      "shoulder_width_m": 0.46,
+      "weight_kg": 75.0,
+      "physical_strength": 55.0,
+      "eye_level_m": 1.63,
+      "body_temp_celsius": 37.0,
+      "grooming_level": 65.0,
+      "complexion": "WEATHERED_FAIR",
+      "hair_color": "CHESTNUT_BROWN",
+      "eye_color": "HAZEL",
+      "attire_color_scheme": "EARTHEN_BROWN_LINEN_AND_WOOL"
+    },
+    "affective_profile": {
+      "initial_pad_mood": [
+        0.29,
+        0.2,
+        0.29
+      ],
+      "baseline_pad_anchor": [
+        0.29,
+        0.2,
+        0.29
+      ],
+      "appraisal_sensitivity": {
+        "goal_incongruence_weight": 1.18,
+        "moral_praiseworthiness_weight": 1.32,
+        "emotional_reactivity": 0.94
+      }
+    },
+    "cognition": {
+      "thinking_profile": "BALANCED_COMMONER",
+      "working_memory_capacity": 4,
+      "focus_depth": 1.0,
+      "distractibility": 0.45,
+      "deliberation_bandwidth": 1.0,
+      "emotional_reactivity": 1.0,
+      "intent_queue_policy": "PRIORITIZED_UNIQUE_DEDUPLICATED",
+      "supports_multi_part_chains": true,
+      "decision_quality": "Rational",
+      "laziness": 0.2
+    },
+    "social_profile": {
+      "moral_values": {
+        "loyalty": 0.7,
+        "honor": 0.8,
+        "ambition": 0.5,
+        "piety": 0.6
+      },
+      "reputation_facets": {
+        "trustworthiness": 75.0,
+        "temperament": 50.0
+      },
+      "social_class": "COMMONER",
+      "background": "Corin Honey-Hand is an active apiarist residing in Oakwood with established community ties."
+    },
+    "inventory": [
+      {
+        "item_def_id": "iron_scythe_and_basket",
+        "durability": 100.0
+      },
+      {
+        "item_def_id": "coarse_linen_pouch",
+        "durability": 100.0
+      }
+    ],
+    "gender": "MALE",
+    "age_ticks": 471355,
+    "economic_role": "UNSKILLED_LABOR",
+    "skill_tier": "JOURNEYMAN",
+    "origin_id": "AGRARIAN_CROFTER",
+    "ethical_framework": "UTILITARIAN_PRAGMATIST",
+    "phenotype_id": "STOCKY_BRAWNY",
+    "attire_style_id": "COARSE_PAUPER_RAGS",
+    "attire_cleanliness": 60.0,
+    "somatic_expression_id": "WEATHERED_STERN",
+    "olfactory_scent_id": "scent_damp_soil",
+    "mental_attributes": {
+      "composure": 50.0,
+      "ambition": 50.0,
+      "leadership": 40.0,
+      "adaptability": 50.0,
+      "loyalty": 60.0,
+      "shrewdness": 45.0
+    },
+    "physical_attributes": {
+      "constitution": 50.0,
+      "work_rate": 55.0,
+      "agility": 50.0,
+      "pain_tolerance": 45.0,
+      "recovery_rate": 50.0
+    },
+    "needs": {
+      "hunger": 20.0,
+      "energy": 90.0,
+      "social": 50.0
+    },
+    "decay_rates": {
+      "hunger": 0.05,
+      "energy": -0.07,
+      "social": -0.05
+    },
+    "feelings": {
+      "stress": 10.0,
+      "contentment": 60.0,
+      "passion": 15.0,
+      "tenderness": 25.0,
+      "loneliness": 0.0,
+      "guilt": 0.0,
+      "grief": 0.0,
+      "resentment": 0.0,
+      "fear": 0.0,
+      "joy": 50.0,
+      "anger": 0.0,
+      "shame": 0.0,
+      "affection": 20.0
+    },
+    "vices": {
+      "alcohol_dependence": 0.0,
+      "gambling_drive": 0.0,
+      "crime_propensity": 0.0,
+      "vice_indulgence": 0.0
+    },
+    "capabilities": [],
+    "skills": {
+      "crafting": 20.0,
+      "farming": 50.0,
+      "trading": 20.0
+    },
+    "npc_id": "npc_default_reference",
+    "moral_erosion": 10.0,
+    "faction_id": "faction_townsfolk",
+    "civic_role": "VOTING_CITIZEN",
+    "attributes": {
+      "strength": 10.0,
+      "intelligence": 10.0,
+      "stamina": 10.0
+    },
+    "work_stains": [],
+    "missing_template_fields": [
+      "npc_id",
+      "moral_erosion",
+      "faction_id",
+      "civic_role",
+      "attributes",
+      "skills.farming",
+      "skills.trading",
+      "feelings.fear",
+      "feelings.joy",
+      "feelings.anger",
+      "feelings.shame",
+      "feelings.affection",
+      "cognition.decision_quality",
+      "cognition.laziness",
+      "work_stains"
+    ]
+  }
+}

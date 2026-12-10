@@ -1,0 +1,23 @@
+{
+  "recipe_id": "recipe_default_reference",
+  "name": "Default Reference Recipe",
+  "chain_id": "GENERAL_CRAFTING",
+  "worker_skill": "crafting",
+  "required_capabilities": [
+    "kitchen",
+    "hearth"
+  ],
+  "inputs": {},
+  "outputs": {},
+  "labor_ticks": 60,
+  "weather_sensitive": false,
+  "base_yield_multiplier": 1.0,
+  "multi_stage_chain": {
+    "supports_deferred_execution": true,
+    "condition_gate": {
+      "min_energy": 20.0,
+      "max_stress": 85.0
+    }
+  },
+  "description": "Canonical reference template for economic recipes."
+}

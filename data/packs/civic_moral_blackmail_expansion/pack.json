@@ -1,0 +1,27 @@
+{
+  "id": "civic_moral_blackmail_expansion",
+  "name": "Civic, Moral & Blackmail Expansion Pack",
+  "version": "1.0.0",
+  "author": "Dynamic Content System",
+  "description": "Declarative expansion integrating courtroom lawsuits, slander litigation, blackmail extortion leverage, nocturnal curfew decrees, and moral dilemma transgressions following secret society exposures.",
+  "dependencies": [],
+  "features_supported": [
+    "MULTI_PART_TASK_CHAINS",
+    "PRIORITIZED_INTENT_QUEUE",
+    "ALLOSTATIC_ADAPTATION",
+    "SPONTANEOUS_SOCIAL_CIRCLES",
+    "MULTI_PATH_COERCION_RESOLUTIONS"
+  ],
+  "pack_id": "pack_default_reference",
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  },
+  "missing_template_fields": [
+    "pack_id",
+    "entities"
+  ]
+}

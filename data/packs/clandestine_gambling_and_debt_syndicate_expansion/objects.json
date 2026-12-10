@@ -1,0 +1,47 @@
+{
+  "obj_tavern_cellar_hazard_table": {
+    "id": "obj_tavern_cellar_hazard_table",
+    "name": "Tavern Cellar Oak Hazard & Dice Table",
+    "capabilities": [
+      "clandestine_gambling_den",
+      "high_stakes_recreation",
+      "secret_gathering"
+    ],
+    "location_id": "room_tavern",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.4,
+      "width_m": 1.0,
+      "height_m": 0.78,
+      "mass_kg": 65.0,
+      "max_surface_load_kg": 180.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "POLISHED_OAK_TIMBER"
+    },
+    "visual_appearance": {
+      "color_palette": "RICH_OAK_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  }
+}

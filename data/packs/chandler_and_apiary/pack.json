@@ -1,0 +1,29 @@
+{
+  "id": "chandler_and_apiary",
+  "name": "Chandler & Apiary Guild",
+  "version": "1.0.0",
+  "dependencies": [],
+  "features_supported": [
+    "MULTI_PART_TASK_CHAINS",
+    "PRIORITIZED_INTENT_QUEUE",
+    "ALLOSTATIC_ADAPTATION",
+    "SPONTANEOUS_SOCIAL_CIRCLES",
+    "MULTI_PATH_COERCION_RESOLUTIONS"
+  ],
+  "pack_id": "pack_default_reference",
+  "author": "System",
+  "description": "Canonical reference template for content packs.",
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  },
+  "missing_template_fields": [
+    "pack_id",
+    "author",
+    "description",
+    "entities"
+  ]
+}

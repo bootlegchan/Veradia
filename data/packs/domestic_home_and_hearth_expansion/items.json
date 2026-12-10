@@ -1,0 +1,112 @@
+{
+  "item_hearthside_cast_iron_pot": {
+    "id": "item_hearthside_cast_iron_pot",
+    "name": "Cast Iron Hearth Cooking Pot",
+    "category": "LUXURY",
+    "base_value": 12.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 10.0,
+      "is_home_appliance": true,
+      "sensory_profile": "Heavy cast-iron pot seasoned with lard for hearthside cooking",
+      "tactile_texture": "Rough black cast iron",
+      "odor_profile": "Woodsmoke & seasoned lard",
+      "lore_provenance": "A cherished domestic hearthware item passed down through family generations",
+      "social_taboo_rating": 0.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_carved_family_heirloom_chest": {
+    "id": "item_carved_family_heirloom_chest",
+    "name": "Carved Oak Family Heirloom Chest",
+    "category": "LUXURY",
+    "base_value": 35.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 25.0,
+      "is_heirloom": true,
+      "sensory_profile": "Intricately carved oak storage chest with brass lock",
+      "tactile_texture": "Polished beeswax-rubbed oak",
+      "odor_profile": "Beeswax & dried lavender",
+      "lore_provenance": "Kept in domestic bedchambers to safeguard family gold, deeds, and bridal linens",
+      "social_taboo_rating": 0.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

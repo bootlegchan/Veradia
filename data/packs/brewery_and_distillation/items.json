@@ -1,0 +1,131 @@
+{
+  "spiced_honey_mead": {
+    "id": "spiced_honey_mead",
+    "name": "Oak-Aged Spiced Mead",
+    "base_value": 14.0,
+    "category": "CONSUMABLE",
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "malted_barley": {
+    "id": "malted_barley",
+    "name": "Malted Barley Sheaves",
+    "base_value": 3.5,
+    "category": "RAW_MATERIAL",
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "distilled_spirits": {
+    "id": "distilled_spirits",
+    "name": "Cask-Strength Distilled Spirits",
+    "base_value": 22.0,
+    "category": "PROCESSED",
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

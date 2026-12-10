@@ -1,0 +1,113 @@
+{
+  "item_blackmail_cipher_dossier": {
+    "id": "item_blackmail_cipher_dossier",
+    "name": "Sealed Blackmail Cipher Dossier",
+    "category": "BOOK",
+    "base_value": 35.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 20.0,
+      "is_evidence_dossier": true,
+      "extortion_leverage_value": 50.0,
+      "sensory_profile": "Clandestine parchment dossier sealed in dark green wax with secret unmasking notes",
+      "tactile_texture": "Crisp parchment tied with oiled linen cord",
+      "odor_profile": "Candle soot & oak gall ink",
+      "lore_provenance": "Compiled by shrewd observers containing irrefutable proof of a respected pillar\u2019s secret vice indulgences",
+      "social_taboo_rating": 45.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_courtroom_summons_scroll": {
+    "id": "item_courtroom_summons_scroll",
+    "name": "Municipal Courtroom Summons Scroll",
+    "category": "BOOK",
+    "base_value": 10.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 15.0,
+      "is_legal_summons": true,
+      "sensory_profile": "Official municipal vellum stamped with town magistrate seal",
+      "tactile_texture": "Heavy stiff parchment with wax seal",
+      "odor_profile": "Beeswax & official ink",
+      "lore_provenance": "Issued by Town Court summoning accused hypocrites to answer formal slander or infidelity lawsuits",
+      "social_taboo_rating": 10.0,
+      "secrecy_tier": "PUBLIC"
+    },
+    "physical_spec": {
+      "length_cm": 30.0,
+      "width_cm": 22.0,
+      "height_cm": 4.0,
+      "mass_kg": 1.2,
+      "volume_cm3": 1500.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "BOUND_PARCHMENT_AND_LEATHER",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RICH_BURGUNDY_AND_GOLD",
+      "visual_finish": "EMBOSSED_LEATHER"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "decrees": {
+    "decrees": {
+      "MUNICIPAL_STRIKE_BAN_ORDINANCE": {
+        "decree_id": "MUNICIPAL_STRIKE_BAN_ORDINANCE",
+        "name": "Municipal Guild Strike Suppression Ordinance",
+        "description": "Outlaws unauthorized guild strikes and imposes fines on strike instigators to protect municipal trade.",
+        "duration_ticks": 10080,
+        "minimum_council_vote": 0.6,
+        "effects": {
+          "strike_penalty_gold": 5.0,
+          "artisan_grievance_delta": 20.0
+        }
+      }
+    }
+  }
+}

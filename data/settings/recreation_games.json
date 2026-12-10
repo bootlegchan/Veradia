@@ -1,0 +1,268 @@
+{
+  "games": {
+    "dice_hazard": {
+      "game_id": "dice_hazard",
+      "name": "Tavern Dice Hazard",
+      "category": "GAMBLING_DICE",
+      "preferred_rooms": [
+        "tavern"
+      ],
+      "primary_attribute": "shrewdness",
+      "secondary_attribute": "composure",
+      "base_wager_gold": 0.3,
+      "min_wealth_to_play_gold": 2.0,
+      "skill_influence_weight": 0.5,
+      "luck_weight": 0.5,
+      "winner_contentment_gain": 12.0,
+      "winner_pride_gain": 10.0,
+      "loser_stress_gain": 4.0,
+      "spectator_contentment_boost": 4.0,
+      "spectator_stress_relief": -3.0
+    },
+    "arm_wrestling": {
+      "game_id": "arm_wrestling",
+      "name": "Brawn & Bench Arm-Wrestling",
+      "category": "PHYSICAL_CONTEST",
+      "preferred_rooms": [
+        "tavern",
+        "workshop",
+        "square"
+      ],
+      "primary_attribute": "strength",
+      "secondary_attribute": "constitution",
+      "base_wager_gold": 0.25,
+      "min_wealth_to_play_gold": 1.5,
+      "skill_influence_weight": 0.75,
+      "luck_weight": 0.25,
+      "winner_contentment_gain": 15.0,
+      "winner_pride_gain": 18.0,
+      "loser_stress_gain": 6.0,
+      "spectator_contentment_boost": 5.0,
+      "spectator_stress_relief": -4.0
+    },
+    "bocce_ball": {
+      "game_id": "bocce_ball",
+      "name": "Village Square Lawn Bowls",
+      "category": "OUTDOOR_SPORT",
+      "preferred_rooms": [
+        "square",
+        "plaza",
+        "field"
+      ],
+      "primary_attribute": "agility",
+      "secondary_attribute": "adaptability",
+      "base_wager_gold": 0.2,
+      "min_wealth_to_play_gold": 1.0,
+      "skill_influence_weight": 0.65,
+      "luck_weight": 0.35,
+      "winner_contentment_gain": 10.0,
+      "winner_pride_gain": 8.0,
+      "loser_stress_gain": 2.0,
+      "spectator_contentment_boost": 4.0,
+      "spectator_stress_relief": -3.0
+    },
+    "tavern_chess": {
+      "game_id": "tavern_chess",
+      "name": "Grandmaster's Hearthside Chess",
+      "category": "INTELLECTUAL_MATCH",
+      "preferred_rooms": [
+        "tavern",
+        "hall",
+        "rectory"
+      ],
+      "primary_attribute": "intelligence",
+      "secondary_attribute": "shrewdness",
+      "base_wager_gold": 0.35,
+      "min_wealth_to_play_gold": 3.0,
+      "skill_influence_weight": 0.85,
+      "luck_weight": 0.15,
+      "winner_contentment_gain": 14.0,
+      "winner_pride_gain": 15.0,
+      "loser_stress_gain": 3.0,
+      "spectator_contentment_boost": 3.0,
+      "spectator_stress_relief": -2.0
+    },
+    "skittles_bowling": {
+      "game_id": "skittles_bowling",
+      "name": "Alley & Square Skittles Bowling",
+      "category": "OUTDOOR_SPORT",
+      "preferred_rooms": [
+        "square",
+        "plaza",
+        "field",
+        "alley",
+        "tavern"
+      ],
+      "primary_attribute": "agility",
+      "secondary_attribute": "strength",
+      "base_wager_gold": 0.2,
+      "min_wealth_to_play_gold": 1.0,
+      "skill_influence_weight": 0.7,
+      "luck_weight": 0.3,
+      "winner_contentment_gain": 14.0,
+      "winner_pride_gain": 12.0,
+      "loser_stress_gain": 3.0,
+      "spectator_contentment_boost": 5.0,
+      "spectator_stress_relief": -4.0
+    },
+    "card_hazard": {
+      "game_id": "card_hazard",
+      "name": "Tavern Three-Card Hazard",
+      "category": "GAMBLING_DICE",
+      "preferred_rooms": [
+        "tavern",
+        "inn",
+        "alley",
+        "shadow"
+      ],
+      "primary_attribute": "shrewdness",
+      "secondary_attribute": "adaptability",
+      "base_wager_gold": 0.5,
+      "min_wealth_to_play_gold": 2.5,
+      "skill_influence_weight": 0.55,
+      "luck_weight": 0.45,
+      "winner_contentment_gain": 16.0,
+      "winner_pride_gain": 14.0,
+      "loser_stress_gain": 5.0,
+      "spectator_contentment_boost": 4.0,
+      "spectator_stress_relief": -3.0
+    },
+    "lute_minstrelsy": {
+      "game_id": "lute_minstrelsy",
+      "name": "Minstrelsy & Lute Song Contest",
+      "category": "ARTISTIC_PERFORMANCE",
+      "preferred_rooms": [
+        "tavern",
+        "square",
+        "plaza",
+        "hall"
+      ],
+      "primary_attribute": "adaptability",
+      "secondary_attribute": "composure",
+      "base_wager_gold": 0.15,
+      "min_wealth_to_play_gold": 0.5,
+      "skill_influence_weight": 0.8,
+      "luck_weight": 0.2,
+      "winner_contentment_gain": 18.0,
+      "winner_pride_gain": 16.0,
+      "loser_stress_gain": 2.0,
+      "spectator_contentment_boost": 8.0,
+      "spectator_stress_relief": -6.0
+    },
+    "philosophical_debate": {
+      "game_id": "philosophical_debate",
+      "name": "Scholarly Philosophical Debate",
+      "category": "INTELLECTUAL_MATCH",
+      "preferred_rooms": [
+        "chapel",
+        "hall",
+        "town_hall",
+        "shop",
+        "rectory"
+      ],
+      "primary_attribute": "intelligence",
+      "secondary_attribute": "composure",
+      "base_wager_gold": 0.1,
+      "min_wealth_to_play_gold": 0.5,
+      "skill_influence_weight": 0.9,
+      "luck_weight": 0.1,
+      "winner_contentment_gain": 15.0,
+      "winner_pride_gain": 15.0,
+      "loser_stress_gain": 2.0,
+      "spectator_contentment_boost": 5.0,
+      "spectator_stress_relief": -4.0
+    },
+    "archery_contest": {
+      "game_id": "archery_contest",
+      "name": "Plaza Marksmanship Archery Contest",
+      "category": "OUTDOOR_SPORT",
+      "preferred_rooms": [
+        "square",
+        "plaza",
+        "field"
+      ],
+      "primary_attribute": "agility",
+      "secondary_attribute": "strength",
+      "base_wager_gold": 1.0,
+      "min_wealth_to_play_gold": 3.0,
+      "skill_influence_weight": 0.8,
+      "luck_weight": 0.2,
+      "winner_contentment_gain": 18.0,
+      "winner_pride_gain": 16.0,
+      "loser_stress_gain": 4.0,
+      "spectator_contentment_boost": 6.0,
+      "spectator_stress_relief": -5.0
+    },
+    "choir_polyphony": {
+      "game_id": "choir_polyphony",
+      "name": "Sacred Chapel Choral Singing",
+      "category": "ARTISTIC_PERFORMANCE",
+      "preferred_rooms": [
+        "chapel",
+        "sanctuary",
+        "hall",
+        "rectory"
+      ],
+      "primary_attribute": "composure",
+      "secondary_attribute": "intelligence",
+      "base_wager_gold": 0.2,
+      "min_wealth_to_play_gold": 0.5,
+      "skill_influence_weight": 0.85,
+      "luck_weight": 0.15,
+      "winner_contentment_gain": 20.0,
+      "winner_pride_gain": 15.0,
+      "loser_stress_gain": 1.0,
+      "spectator_contentment_boost": 8.0,
+      "spectator_stress_relief": -8.0
+    },
+    "hearth_storytelling": {
+      "game_id": "hearth_storytelling",
+      "name": "Tavern Hearthside Storytelling & Lore",
+      "category": "COMMUNAL_LORE",
+      "preferred_rooms": [
+        "tavern",
+        "inn",
+        "loft",
+        "hall"
+      ],
+      "primary_attribute": "adaptability",
+      "secondary_attribute": "intelligence",
+      "base_wager_gold": 0.25,
+      "min_wealth_to_play_gold": 0.5,
+      "skill_influence_weight": 0.75,
+      "luck_weight": 0.25,
+      "winner_contentment_gain": 16.0,
+      "winner_pride_gain": 14.0,
+      "loser_stress_gain": 2.0,
+      "spectator_contentment_boost": 7.0,
+      "spectator_stress_relief": -6.0
+    },
+    "draughts_checkers": {
+      "game_id": "draughts_checkers",
+      "name": "Tabletop Draughts & Checkers",
+      "category": "INTELLECTUAL_MATCH",
+      "preferred_rooms": [
+        "tavern",
+        "loft",
+        "bedroom",
+        "quarters"
+      ],
+      "primary_attribute": "shrewdness",
+      "secondary_attribute": "composure",
+      "base_wager_gold": 0.3,
+      "min_wealth_to_play_gold": 1.0,
+      "skill_influence_weight": 0.7,
+      "luck_weight": 0.3,
+      "winner_contentment_gain": 14.0,
+      "winner_pride_gain": 12.0,
+      "loser_stress_gain": 3.0,
+      "spectator_contentment_boost": 4.0,
+      "spectator_stress_relief": -3.0
+    }
+  },
+  "recreation_dynamics": {
+    "attribute_scale_divisor": 15.0,
+    "max_wagers_per_evening": 4,
+    "cheating_detection_base_chance": 0.12
+  }
+}

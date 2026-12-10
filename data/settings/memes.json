@@ -1,0 +1,93 @@
+{
+  "memes": {
+    "MEME_LIBERAL_SEXUALITY": {
+      "meme_id": "MEME_LIBERAL_SEXUALITY",
+      "name": "Expressive Intimacy & Sexual Liberation",
+      "domain": "SEXUALITY",
+      "description": "Preaches that romantic passion and physical intimacy are natural expressions of joy, rejecting rigid shame and puritanical taboos.",
+      "target_nurture_shifts": {
+        "taboo_sexuality_friction": -0.35,
+        "intimacy_openness": 0.30,
+        "scandal_shame_sensitivity": -0.40,
+        "piety_sensitivity": -0.15
+      },
+      "trait_affinities": {
+        "openness": 0.40,
+        "extraversion": 0.25,
+        "conscientiousness": -0.30,
+        "neuroticism": -0.20
+      },
+      "competing_meme_ids": ["MEME_ASCETIC_CHASTITY"]
+    },
+    "MEME_ASCETIC_CHASTITY": {
+      "meme_id": "MEME_ASCETIC_CHASTITY",
+      "name": "Ascetic Chastity & Moral Restraint",
+      "domain": "SEXUALITY",
+      "description": "Teaches that bodily desires must be disciplined through prayer and modesty, condemning worldly temptations and extramarital lust.",
+      "target_nurture_shifts": {
+        "taboo_sexuality_friction": 0.40,
+        "intimacy_openness": -0.25,
+        "scandal_shame_sensitivity": 0.35,
+        "piety_sensitivity": 0.30
+      },
+      "trait_affinities": {
+        "conscientiousness": 0.35,
+        "agreeableness": 0.20,
+        "openness": -0.30,
+        "extraversion": -0.15
+      },
+      "competing_meme_ids": ["MEME_LIBERAL_SEXUALITY"]
+    },
+    "MEME_DEVOUT_MONASTICISM": {
+      "meme_id": "MEME_DEVOUT_MONASTICISM",
+      "name": "Parish Devotion & Spiritual Alms",
+      "domain": "FAITH",
+      "description": "Exhorts citizens to give generously to parish tithes, seek absolution at chapel altars, and revere sacred clergy.",
+      "target_nurture_shifts": {
+        "piety_sensitivity": 0.45,
+        "alms_generosity": 0.35,
+        "guilt_sensitivity": 0.25
+      },
+      "trait_affinities": {
+        "agreeableness": 0.30,
+        "conscientiousness": 0.25,
+        "neuroticism": 0.15
+      },
+      "competing_meme_ids": ["MEME_PAGAN_NATURALISM"]
+    },
+    "MEME_POPULIST_EGALITARIANISM": {
+      "meme_id": "MEME_POPULIST_EGALITARIANISM",
+      "name": "Commoner Solidarity & Anti-Cartel Populism",
+      "domain": "GOVERNANCE",
+      "description": "Rallies day laborers and commoners against merchant price-fixing, demanding fair assistant wages and mutual aid.",
+      "target_nurture_shifts": {
+        "populist_solidarity": 0.40,
+        "cartel_resistance": 0.35,
+        "civic_deference": -0.25
+      },
+      "trait_affinities": {
+        "extraversion": 0.30,
+        "openness": 0.25,
+        "agreeableness": 0.20
+      },
+      "competing_meme_ids": ["MEME_MERCANTILE_CAPITALISM"]
+    },
+    "MEME_MERCANTILE_CAPITALISM": {
+      "meme_id": "MEME_MERCANTILE_CAPITALISM",
+      "name": "Commercial Enterprise & Wealth Accumulation",
+      "domain": "ECONOMICS",
+      "description": "Promotes workshop expansion, merchant profit reinvestment, and contractual micro-credit as the foundation of settlement prosperity.",
+      "target_nurture_shifts": {
+        "commercial_ambition": 0.40,
+        "investment_drive": 0.35,
+        "alms_generosity": -0.15
+      },
+      "trait_affinities": {
+        "conscientiousness": 0.35,
+        "openness": 0.20,
+        "agreeableness": -0.20
+      },
+      "competing_meme_ids": ["MEME_POPULIST_EGALITARIANISM"]
+    }
+  }
+}

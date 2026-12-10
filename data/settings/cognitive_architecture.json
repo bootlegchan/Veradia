@@ -1,0 +1,133 @@
+{
+  "cognitive_architecture": {
+    "version": "1.0.0",
+    "somatic_markers": {
+      "moving_average_weight_new": 0.4,
+      "moving_average_weight_old": 0.6,
+      "pleasure_utility_multiplier": 20.0,
+      "dominance_utility_multiplier": 15.0,
+      "anxiety_arousal_penalty": 10.0,
+      "decay_half_life_days": 14
+    },
+    "epistemic_horizons": {
+      "max_uninformed_travel_hops": 2,
+      "notice_memory_expiry_ticks": 2880,
+      "rumor_credibility_decay_per_hop": 0.15,
+      "strict_subjective_filtering_enabled": true
+    },
+    "attentional_mindspace": {
+      "max_working_memory_slots": 4,
+      "min_salience_threshold": 0.12,
+      "salience_decay_per_tick": 0.005,
+      "crisis_thought_utility_boost": 25.0
+    },
+    "habituation_and_variety": {
+      "habituation_penalty_per_repetition": 0.15,
+      "max_habituation_penalty": 0.6,
+      "habituation_recovery_rate_per_tick": 0.02,
+      "variety_seeking_extraversion_weight": 0.35
+    },
+    "means_end_volition": {
+      "max_plan_tree_depth": 4,
+      "subgoal_sustenance_threshold_gold": 3.0,
+      "subgoal_lodging_threshold_energy": 25.0,
+      "plan_pivot_friction_threshold_days": 3
+    },
+    "perceptual_attention": {
+      "max_visual_scan_cap": 4
+    }
+  },
+  "thought_domains": {
+    "food_keywords": [
+      "food",
+      "bread",
+      "hunger",
+      "meal",
+      "cider",
+      "apple",
+      "stew",
+      "meat",
+      "pastry",
+      "ration"
+    ],
+    "rest_keywords": [
+      "rest",
+      "sleep",
+      "fatigue"
+    ],
+    "work_keywords": [
+      "work",
+      "craft",
+      "production",
+      "order",
+      "farming",
+      "harvest",
+      "smithing",
+      "baking",
+      "milling"
+    ],
+    "romance_keywords": [
+      "love",
+      "romance",
+      "crush",
+      "intimacy",
+      "tryst",
+      "scandal",
+      "infidelity",
+      "secret",
+      "clandestine"
+    ],
+    "emotion_keys": [
+      "grief",
+      "jealousy",
+      "guilt",
+      "resentment",
+      "stress",
+      "contentment",
+      "loneliness",
+      "pride",
+      "passion",
+      "tenderness"
+    ],
+    "item_conditions_dirty": [
+      "dirty",
+      "filthy",
+      "broken",
+      "ruined",
+      "contaminated",
+      "stagnant"
+    ],
+    "item_conditions_clean": [
+      "repaired",
+      "cleaned",
+      "fresh",
+      "restored",
+      "pristine"
+    ],
+    "action_overrides": {
+      "fatigue_overrides": [
+        "SLEEP_REST",
+        "COLLAPSE_FATIGUE"
+      ],
+      "transgressive_tags": [
+        "UNMASKED_SECRET_IDENTITY",
+        "EXPOSED_HYPOCRITE",
+        "OBSERVED_TRYST",
+        "COMMITTED_TRANSGRESSION"
+      ],
+      "scandal_keywords": [
+        "scandal",
+        "tryst",
+        "infidelity",
+        "secret",
+        "clandestine",
+        "gossip"
+      ],
+      "somatic_symptoms": [
+        "FRANTIC_WITHDRAWAL_TREMORS",
+        "NERVOUS_GUILTY_EYEDART",
+        "FLUSHED_INTOXICATED_GAIT"
+      ]
+    }
+  }
+}

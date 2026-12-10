@@ -1,0 +1,359 @@
+{
+  "social_clubs": {
+    "social_clubs": {
+      "club_velvet_masquerade_society": {
+        "club_id": "club_velvet_masquerade_society",
+        "name": "The Order of the Velvet Masquerade",
+        "description": "Clandestine underground society devoted to sensory indulgence, exotic aphrodisiacs, & uninhibited intimacy.",
+        "category": "SECRET_VICE_SOCIETY",
+        "membership_policy": "SECRET",
+        "is_secret": true,
+        "secrecy_oath": true,
+        "guest_policy": "INVITE_ONLY",
+        "required_trial_sessions": 1,
+        "meeting_room_keywords": [
+          "tavern",
+          "bedroom",
+          "cellar"
+        ],
+        "preferred_meeting_start_hour": 20.0,
+        "preferred_meeting_end_hour": 4.0,
+        "eligible_occupations": [],
+        "min_extraversion": 0.0,
+        "peer_bonding_multiplier": 1.6,
+        "morale_contentment_boost": 18.0,
+        "stress_relief_bonus": -15.0,
+        "reputation_focus": "subterfuge",
+        "state_requirements": {
+          "min_energy": 10.0,
+          "max_stress": 90.0,
+          "min_crime_propensity": 0.0,
+          "min_taste_alignment": 0.0
+        },
+        "member_ids": []
+      },
+      "club_circle_of_clandestine_devotion": {
+        "club_id": "club_circle_of_clandestine_devotion",
+        "name": "The Circle of Clandestine Devotion",
+        "description": "Gated sodality for committed lovers and devoted partners pledged to solemn vows of mutual fealty, intimacy, & private sanctuary.",
+        "category": "DEVOTIONAL_INTIMACY_SOCIETY",
+        "membership_policy": "GATED",
+        "is_secret": true,
+        "secrecy_oath": false,
+        "guest_policy": "FORBIDDEN",
+        "required_trial_sessions": 2,
+        "meeting_room_keywords": [
+          "bedroom",
+          "chapel",
+          "cottage"
+        ],
+        "preferred_meeting_start_hour": 19.0,
+        "preferred_meeting_end_hour": 2.0,
+        "eligible_occupations": [],
+        "min_extraversion": 0.0,
+        "peer_bonding_multiplier": 1.8,
+        "morale_contentment_boost": 25.0,
+        "stress_relief_bonus": -20.0,
+        "reputation_focus": "piety",
+        "state_requirements": {
+          "min_energy": 15.0,
+          "max_stress": 80.0,
+          "min_taste_alignment": 0.0
+        },
+        "member_ids": []
+      },
+      "club_anointed_sensory_salon": {
+        "club_id": "club_anointed_sensory_salon",
+        "name": "The Anointed Sensory Salon",
+        "description": "Secret guild of perfume alchemists, massage artisans, & sensory indulgence enthusiasts.",
+        "category": "SENSORY_SALON",
+        "membership_policy": "SECRET",
+        "is_secret": true,
+        "secrecy_oath": true,
+        "guest_policy": "ALLOWED",
+        "required_trial_sessions": 1,
+        "meeting_room_keywords": [
+          "shop",
+          "bedroom",
+          "tavern"
+        ],
+        "preferred_meeting_start_hour": 18.0,
+        "preferred_meeting_end_hour": 1.0,
+        "eligible_occupations": [],
+        "min_extraversion": 0.0,
+        "peer_bonding_multiplier": 1.5,
+        "morale_contentment_boost": 20.0,
+        "stress_relief_bonus": -18.0,
+        "reputation_focus": "craftsmanship",
+        "state_requirements": {
+          "min_energy": 15.0,
+          "max_stress": 85.0,
+          "min_taste_alignment": 0.0
+        },
+        "member_ids": []
+      },
+      "club_troubadour_seduction_sodality": {
+        "club_id": "club_troubadour_seduction_sodality",
+        "name": "The Troubadours of Courtly Love & Erotic Verse",
+        "description": "Fraternal society of minstrels, poets, and lovers devoted to courtly seduction, serenades, and romantic verse.",
+        "category": "COURTLY_LOVE_SOCIETY",
+        "membership_policy": "OPEN",
+        "is_secret": false,
+        "secrecy_oath": false,
+        "guest_policy": "ALLOWED",
+        "required_trial_sessions": 1,
+        "meeting_room_keywords": [
+          "tavern",
+          "square",
+          "hall"
+        ],
+        "preferred_meeting_start_hour": 17.0,
+        "preferred_meeting_end_hour": 23.0,
+        "eligible_occupations": [],
+        "min_extraversion": 0.2,
+        "peer_bonding_multiplier": 1.4,
+        "morale_contentment_boost": 16.0,
+        "stress_relief_bonus": -12.0,
+        "reputation_focus": "recreation",
+        "state_requirements": {
+          "min_energy": 15.0,
+          "max_stress": 85.0,
+          "min_taste_alignment": 0.0
+        },
+        "member_ids": []
+      }
+    }
+  },
+  "recreation_games": {
+    "games": {
+      "game_velvet_masquerade_tryst": {
+        "game_id": "game_velvet_masquerade_tryst",
+        "name": "Velvet Masquerade Clandestine Tryst",
+        "category": "EXTREME_INTIMACY",
+        "preferred_rooms": [
+          "tavern",
+          "bedroom",
+          "farmhouse"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "shrewdness",
+        "base_wager_gold": 1.5,
+        "min_wealth_to_play_gold": 2.0,
+        "winner_contentment_gain": 22.0,
+        "winner_pride_gain": 20.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 8.0,
+        "spectator_stress_relief": -6.0
+      },
+      "game_extreme_devotion_rite": {
+        "game_id": "game_extreme_devotion_rite",
+        "name": "Obsidian Rite of Intimate Devotion",
+        "category": "EXTREME_INTIMACY",
+        "preferred_rooms": [
+          "tavern",
+          "bedroom",
+          "chapel"
+        ],
+        "primary_attribute": "shrewdness",
+        "secondary_attribute": "dexterity",
+        "base_wager_gold": 2.0,
+        "min_wealth_to_play_gold": 3.0,
+        "winner_contentment_gain": 30.0,
+        "winner_pride_gain": 25.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 10.0,
+        "spectator_stress_relief": -8.0
+      },
+      "game_sensory_deprivation_binding": {
+        "game_id": "game_sensory_deprivation_binding",
+        "name": "Velvet Binding & Sensory Deprivation Salon",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "bedroom",
+          "tavern",
+          "loft"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "dexterity",
+        "base_wager_gold": 1.75,
+        "min_wealth_to_play_gold": 2.5,
+        "winner_contentment_gain": 25.0,
+        "winner_pride_gain": 18.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 6.0,
+        "spectator_stress_relief": -5.0
+      },
+      "game_dominance_submission_pledge": {
+        "game_id": "game_dominance_submission_pledge",
+        "name": "Clandestine Pact of Fealty & Submission",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "bedroom",
+          "cellar",
+          "manor"
+        ],
+        "primary_attribute": "shrewdness",
+        "secondary_attribute": "composure",
+        "base_wager_gold": 2.5,
+        "min_wealth_to_play_gold": 4.0,
+        "winner_contentment_gain": 32.0,
+        "winner_pride_gain": 28.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 9.0,
+        "spectator_stress_relief": -7.0
+      },
+      "game_exotic_body_anointing": {
+        "game_id": "game_exotic_body_anointing",
+        "name": "Aromatic Oils & Body Anointing Ritual",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "bedroom",
+          "shop",
+          "tavern"
+        ],
+        "primary_attribute": "dexterity",
+        "secondary_attribute": "shrewdness",
+        "base_wager_gold": 1.25,
+        "min_wealth_to_play_gold": 2.0,
+        "winner_contentment_gain": 20.0,
+        "winner_pride_gain": 15.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 7.0,
+        "spectator_stress_relief": -8.0
+      },
+      "game_sacred_intimate_vulnerability": {
+        "game_id": "game_sacred_intimate_vulnerability",
+        "name": "Midnight Whispers & Unfiltered Vulnerability",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "bedroom",
+          "cottage",
+          "chapel"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "shrewdness",
+        "base_wager_gold": 1.0,
+        "min_wealth_to_play_gold": 1.5,
+        "winner_contentment_gain": 28.0,
+        "winner_pride_gain": 22.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 5.0,
+        "spectator_stress_relief": -5.0
+      },
+      "game_erotic_minstrelsy_seduction": {
+        "game_id": "game_erotic_minstrelsy_seduction",
+        "name": "Intimate Courtly Seduction & Erotic Verse",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "tavern",
+          "bedroom",
+          "square"
+        ],
+        "primary_attribute": "dexterity",
+        "secondary_attribute": "composure",
+        "base_wager_gold": 1.2,
+        "min_wealth_to_play_gold": 1.8,
+        "winner_contentment_gain": 24.0,
+        "winner_pride_gain": 25.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 12.0,
+        "spectator_stress_relief": -10.0
+      },
+      "game_masquerade_voyeuristic_exhibition": {
+        "game_id": "game_masquerade_voyeuristic_exhibition",
+        "name": "Clandestine Exhibitionist Circle",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "tavern",
+          "square",
+          "bedroom"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "dexterity",
+        "base_wager_gold": 2.2,
+        "min_wealth_to_play_gold": 3.5,
+        "winner_contentment_gain": 35.0,
+        "winner_pride_gain": 30.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 15.0,
+        "spectator_stress_relief": -12.0
+      },
+      "game_solemn_vow_exchange": {
+        "game_id": "game_solemn_vow_exchange",
+        "name": "Solemn Exchange of Lovers' Vows & Keepsakes",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "chapel",
+          "bedroom",
+          "cottage"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "shrewdness",
+        "base_wager_gold": 2.0,
+        "min_wealth_to_play_gold": 3.0,
+        "winner_contentment_gain": 35.0,
+        "winner_pride_gain": 30.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 10.0,
+        "spectator_stress_relief": -8.0
+      },
+      "game_clandestine_fealty_pact": {
+        "game_id": "game_clandestine_fealty_pact",
+        "name": "Clandestine Pact of Romantic Fealty",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "bedroom",
+          "manor",
+          "cellar"
+        ],
+        "primary_attribute": "shrewdness",
+        "secondary_attribute": "composure",
+        "base_wager_gold": 2.5,
+        "min_wealth_to_play_gold": 4.0,
+        "winner_contentment_gain": 38.0,
+        "winner_pride_gain": 32.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 8.0,
+        "spectator_stress_relief": -6.0
+      },
+      "game_courtly_serenade_seduction": {
+        "game_id": "game_courtly_serenade_seduction",
+        "name": "Moonlit Lute Serenade & Erotic Verse Seduction",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "tavern",
+          "square",
+          "bedroom"
+        ],
+        "primary_attribute": "dexterity",
+        "secondary_attribute": "composure",
+        "base_wager_gold": 1.5,
+        "min_wealth_to_play_gold": 2.2,
+        "winner_contentment_gain": 26.0,
+        "winner_pride_gain": 28.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 14.0,
+        "spectator_stress_relief": -10.0
+      },
+      "game_reconciliation_embrace": {
+        "game_id": "game_reconciliation_embrace",
+        "name": "Heartfelt Lovers' Reconciliation & Tearful Embrace",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "bedroom",
+          "cottage",
+          "tavern"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "shrewdness",
+        "base_wager_gold": 1.0,
+        "min_wealth_to_play_gold": 1.5,
+        "winner_contentment_gain": 40.0,
+        "winner_pride_gain": 20.0,
+        "loser_stress_gain": 5.0,
+        "spectator_contentment_boost": 12.0,
+        "spectator_stress_relief": -10.0
+      }
+    }
+  }
+}

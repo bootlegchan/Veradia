@@ -1,0 +1,150 @@
+{
+  "taxation": {
+    "income_tax_rate": 0.08,
+    "audit_vigilance": 0.12,
+    "evasion_penalty_multiplier": 1.5,
+    "audit_evasion_min_threshold_gold": 0.5,
+    "max_audit_probability": 0.4
+  },
+  "commercial_taxation": {
+    "sales_tax_rate": 0.08,
+    "daily_commercial_stall_fee_gold": 0.5
+  },
+  "treasury": {
+    "reserve_brake_gold": 20.0,
+    "daily_maintenance_cap_gold": 25.0,
+    "indigent_relief_wealth_ceiling_gold": 15.0,
+    "max_relief_recipients": 25,
+    "per_capita_indigent_relief_target_gold": 1.25
+  },
+  "legal_aid": {
+    "indigent_wealth_threshold_gold": 12.0,
+    "client_token_copay_max_gold": 0.5,
+    "municipal_retainer_case_subsidy_gold": 2.0
+  },
+  "cost_of_living": {
+    "enabled": true,
+    "daily_homestead_upkeep_gold": 0.35,
+    "daily_tool_maintenance_gold": 0.2,
+    "poverty_exemption_wealth_gold": 5.0
+  },
+  "tax_exemptions": {
+    "exempt_building_categories": [
+      "SACRED",
+      "CIVIC"
+    ],
+    "exempt_occupations": [
+      "priest",
+      "clergy",
+      "monk",
+      "curate"
+    ],
+    "exempt_from_homestead_upkeep": true,
+    "exempt_from_income_tax": true,
+    "exempt_from_commercial_fees": true,
+    "institution_levy_source_description": "Earnings for sacred and fraternal institutions derive from member levies, dues, and tithes rather than commercial trading."
+  },
+  "institutional_levies": {
+    "parish_tithes": {
+      "enabled": true,
+      "target_lodge_id": "aid_sacred_hearth_alms",
+      "pious_parishioner_tithe_gold": 0.12,
+      "clergy_stipend_per_shift_gold": 1.5
+    }
+  },
+  "real_estate": {
+    "enabled": true,
+    "daily_lodger_rent_gold": 0.25,
+    "public_housing_rent_gold": 0.1,
+    "property_tax_rate": 0.02
+  },
+  "action_defaults": {
+    "polish_luxury_ornament_fee": 2.0,
+    "repair_garments_fee": 1.5,
+    "repair_building_fee": 4.0,
+    "repair_furniture_fee": 2.5,
+    "intimate_companionship_fee": 5.0,
+    "municipal_public_works_payment": 4.0,
+    "private_artisan_craft_fee": 5.0,
+    "business_assistant_wage": 3.0,
+    "communal_feast_budget": 15.0,
+    "coercive_extortion_gold": 12.0,
+    "blackmail_extortion_gold": 15.0,
+    "default_crafting_skill": "crafting",
+    "default_coercive_demand": "DEMAND_GOLD_EXTORTION",
+    "default_meme_id": "MEME_MERCANTILE_CAPITALISM",
+    "default_attire_style": "PATRICIAN_VELVET_ROBES"
+  },
+  "subleasing_and_renovation": {
+    "enabled": true,
+    "sublease_weekly_rent_gold": 1.2,
+    "renovation_cost_gold": 15.0,
+    "renovated_rent_multiplier": 1.5,
+    "min_landlord_wealth_gold": 25.0
+  },
+  "aesthetic_estate_sinks": {
+    "enabled": true,
+    "feature_cost_gold": 25.0,
+    "artisan_craft_fee_gold": 20.0,
+    "municipal_permit_tax_gold": 5.0,
+    "status_satisfaction_boost": 30.0,
+    "pride_boost": 25.0,
+    "civic_authority_boost": 15.0
+  },
+  "sponsored_legacy_contests": {
+    "enabled": true,
+    "sponsorship_cost_gold": 20.0,
+    "winner_prize_gold": 10.0,
+    "performer_bounty_gold": 6.0,
+    "municipal_license_tax_gold": 4.0,
+    "legacy_prestige_boost": 25.0,
+    "council_voting_weight_boost": 10.0
+  },
+  "tax_farming_and_franchising": {
+    "enabled": true,
+    "tax_farm_auction_bid_gold": 30.0,
+    "tax_farm_duration_ticks": 10080,
+    "public_service_franchise_stipend_gold": 12.0,
+    "public_service_duration_ticks": 5760,
+    "bidding_enabled": true,
+    "advance_treasury_payout_ratio": 0.85
+  },
+  "elastic_treasury_spending": {
+    "spending_threshold_gold": 1000.0,
+    "auto_public_works_budget_ratio": 0.25,
+    "pageant_sponsorship_budget_ratio": 0.15,
+    "infrastructure_maintenance_ratio": 0.2
+  },
+  "municipal_operations": {
+    "daily_civic_building_maintenance_gold": 5.0,
+    "daily_watch_stipend_gold": 8.0,
+    "daily_administrative_supplies_gold": 2.0
+  },
+  "emergency_stockpiling": {
+    "enabled": true,
+    "stockpile_allocation_ratio": 0.15,
+    "essential_commodities": [
+      "raw_wheat",
+      "flour",
+      "food_bread",
+      "firewood",
+      "iron_tools"
+    ],
+    "target_stockpile_units": {
+      "raw_wheat": 50,
+      "flour": 40,
+      "food_bread": 40,
+      "firewood": 100,
+      "iron_tools": 15
+    }
+  },
+  "guard_reserve_training": {
+    "enabled": true,
+    "min_treasury_balance_gold": 200.0,
+    "training_stipend_gold": 8.0,
+    "trainee_max_wealth_gold": 10.0,
+    "brawling_skill_gain": 15.0,
+    "capability_granted": "SECURITY",
+    "status_tag_granted": "GUARD_RESERVE"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "item_default_reference",
+  "name": "Default Reference Item",
+  "category": "MISC",
+  "base_value": 5.0,
+  "weight_kg": 0.5,
+  "description": "Canonical reference template for item definitions.",
+  "utility_tags": [
+    "trade",
+    "general"
+  ],
+  "quality": 1.0,
+  "degradation_rate": 0.0,
+  "required_tool_strength": 0.0,
+  "nutritional_value": 0.0,
+  "is_perishable": false
+}

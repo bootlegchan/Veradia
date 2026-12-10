@@ -1,0 +1,107 @@
+{
+  "secluded_hayloft_bed": {
+    "object_id": "secluded_hayloft_bed",
+    "name": "Secluded Hayloft Bed",
+    "category": "FURNITURE",
+    "affordances": [
+      "REST",
+      "PRIVATE_INTIMACY",
+      "CLANDESTINE_TRYST"
+    ],
+    "privacy_rating": 0.85,
+    "comfort_rating": 0.6,
+    "description": "A hidden, straw-filled nook in the upper barn loft offering discrete privacy for clandestine rendezvous.",
+    "id": "obj_default_reference",
+    "type": "CONTAINER",
+    "location_id": "room_village_square",
+    "durability": 100.0,
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "id",
+      "type",
+      "location_id",
+      "durability",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "interaction_capabilities"
+    ]
+  },
+  "cellar_vice_couch": {
+    "object_id": "cellar_vice_couch",
+    "name": "Cellar Vice Couch",
+    "category": "FURNITURE",
+    "affordances": [
+      "RELAXATION",
+      "VICE_CONSUMPTION",
+      "PAID_VICE_SERVICE"
+    ],
+    "privacy_rating": 0.9,
+    "comfort_rating": 0.75,
+    "description": "A velvet-draped settee in a subterranean cellar vault used for commercial relaxation and private meetings.",
+    "id": "obj_default_reference",
+    "type": "CONTAINER",
+    "location_id": "room_village_square",
+    "durability": 100.0,
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "id",
+      "type",
+      "location_id",
+      "durability",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "interaction_capabilities"
+    ]
+  },
+  "private_boudoir_curtain": {
+    "object_id": "private_boudoir_curtain",
+    "name": "Private Boudoir Screen & Curtain",
+    "category": "FURNITURE",
+    "affordances": [
+      "PRIVACY_SCREEN",
+      "DRESSING",
+      "CLANDESTINE_MEETING"
+    ],
+    "privacy_rating": 0.95,
+    "comfort_rating": 0.5,
+    "description": "An ornate folding mahogany screen that provides visual isolation within shared bedchambers.",
+    "id": "obj_default_reference",
+    "type": "CONTAINER",
+    "location_id": "room_village_square",
+    "durability": 100.0,
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "id",
+      "type",
+      "location_id",
+      "durability",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "interaction_capabilities"
+    ]
+  }
+}

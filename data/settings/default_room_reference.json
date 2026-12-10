@@ -1,0 +1,13 @@
+{
+  "id": "room_default_reference",
+  "name": "Default Reference Room",
+  "building_id": "bld_default_reference",
+  "room_type": "BEDROOM",
+  "capacity": 4,
+  "comfort_level": 50.0,
+  "is_heated": true,
+  "connected_room_ids": [],
+  "contained_object_ids": [],
+  "occupant_ids": [],
+  "description": "Canonical reference template for spatial room nodes."
+}

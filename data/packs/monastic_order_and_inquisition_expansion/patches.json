@@ -1,0 +1,29 @@
+{
+  "decrees": {
+    "decrees": {
+      "ECCLESIASTICAL_HERESY_INTERDICT": {
+        "decree_id": "ECCLESIASTICAL_HERESY_INTERDICT",
+        "name": "Parish Ecclesiastical Interdict & Anti-Heresy Mandate",
+        "description": "Authorizes inquisitorial chapel investigations into secret vice societies and imposes public penance.",
+        "duration_ticks": 10080,
+        "minimum_council_vote": 0.5,
+        "effects": {
+          "inquisition_vigilance_bonus": 35.0,
+          "penance_fine_gold": 10.0
+        }
+      }
+    }
+  },
+  "dilemmas": {
+    "transgressions": {
+      "HERETICAL_VICE_PRACTICE": {
+        "transgression_id": "HERETICAL_VICE_PRACTICE",
+        "name": "Heretical Vice Practice & Oath Breaking",
+        "base_guilt": 45.0,
+        "base_stress": 40.0,
+        "moral_erosion_delta": 7.0,
+        "trustworthiness_penalty": 50.0
+      }
+    }
+  }
+}

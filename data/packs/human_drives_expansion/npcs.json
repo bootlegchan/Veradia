@@ -1,0 +1,861 @@
+{
+  "npc_valentin_sage": {
+    "id": "npc_valentin_sage",
+    "name": "Valentin the Stoic Scholar",
+    "occupation": "Scholar",
+    "home_location_id": "room_farmhouse_bedroom",
+    "work_location_id": "room_farmhouse",
+    "location_id": "room_farmhouse",
+    "wealth": 85.0,
+    "personality": {
+      "openness": 0.9,
+      "conscientiousness": 0.85,
+      "extraversion": 0.35,
+      "agreeableness": 0.85,
+      "neuroticism": 0.15
+    },
+    "mental_attributes": {
+      "composure": 85.0,
+      "ambition": 60.0,
+      "leadership": 40.0,
+      "adaptability": 50.0,
+      "loyalty": 60.0,
+      "shrewdness": 70.0
+    },
+    "social_profile": {
+      "moral_values": {
+        "loyalty": 0.85,
+        "honor": 0.9,
+        "ambition": 0.6,
+        "piety": 0.8
+      },
+      "reputation_facets": {
+        "trustworthiness": 90.0,
+        "temperament": 85.0
+      },
+      "social_class": "COMMONER",
+      "background": "Valentin the Stoic Scholar is an active scholar residing in Oakwood with established community ties."
+    },
+    "cognition": {
+      "thinking_profile": "ANALYTICAL_SCHOLAR",
+      "working_memory_capacity": 7,
+      "focus_depth": 1.5,
+      "assigned_life_goal": "SCHOLARLY_SAGE",
+      "distractibility": 0.2,
+      "deliberation_bandwidth": 1.1,
+      "emotional_reactivity": 0.8,
+      "intent_queue_policy": "PRIORITIZED_UNIQUE_DEDUPLICATED",
+      "supports_multi_part_chains": true,
+      "decision_quality": "Rational",
+      "laziness": 0.2
+    },
+    "physical_profile": {
+      "height_m": 1.68,
+      "shoulder_width_m": 0.44,
+      "weight_kg": 62.0,
+      "physical_strength": 42.0,
+      "eye_level_m": 1.56,
+      "body_temp_celsius": 37.0,
+      "grooming_level": 65.0,
+      "complexion": "PALEST_FAIR",
+      "hair_color": "GOLDEN_BLONDE",
+      "eye_color": "EMERALD_GREEN",
+      "attire_color_scheme": "INDIGO_SILK_AND_FINE_LINEN"
+    },
+    "affective_profile": {
+      "initial_pad_mood": [
+        0.32,
+        0.05,
+        0.335
+      ],
+      "baseline_pad_anchor": [
+        0.32,
+        0.05,
+        0.335
+      ],
+      "appraisal_sensitivity": {
+        "goal_incongruence_weight": 1.09,
+        "moral_praiseworthiness_weight": 1.34,
+        "emotional_reactivity": 0.82
+      }
+    },
+    "inventory": [
+      {
+        "item_def_id": "coarse_linen_pouch",
+        "durability": 100.0
+      }
+    ],
+    "gender": "MALE",
+    "age_ticks": 567809,
+    "economic_role": "UNSKILLED_LABOR",
+    "skill_tier": "JOURNEYMAN",
+    "origin_id": "AGRARIAN_CROFTER",
+    "ethical_framework": "EUDAMONIC_VIRTUE",
+    "phenotype_id": "STOCKY_BRAWNY",
+    "attire_style_id": "COARSE_PAUPER_RAGS",
+    "attire_cleanliness": 60.0,
+    "somatic_expression_id": "WEATHERED_STERN",
+    "olfactory_scent_id": "scent_damp_soil",
+    "physical_attributes": {
+      "constitution": 50.0,
+      "work_rate": 55.0,
+      "agility": 50.0,
+      "pain_tolerance": 45.0,
+      "recovery_rate": 50.0
+    },
+    "needs": {
+      "hunger": 20.0,
+      "energy": 90.0,
+      "social": 50.0
+    },
+    "decay_rates": {
+      "hunger": 0.05,
+      "energy": -0.07,
+      "social": -0.05
+    },
+    "feelings": {
+      "stress": 10.0,
+      "contentment": 60.0,
+      "passion": 15.0,
+      "tenderness": 25.0,
+      "loneliness": 0.0,
+      "guilt": 0.0,
+      "grief": 0.0,
+      "resentment": 0.0,
+      "fear": 0.0,
+      "joy": 50.0,
+      "anger": 0.0,
+      "shame": 0.0,
+      "affection": 20.0
+    },
+    "vices": {
+      "alcohol_dependence": 0.0,
+      "gambling_drive": 0.0,
+      "crime_propensity": 0.0,
+      "vice_indulgence": 0.0
+    },
+    "capabilities": [],
+    "skills": {
+      "crafting": 20.0,
+      "farming": 50.0,
+      "trading": 20.0
+    },
+    "npc_id": "npc_default_reference",
+    "moral_erosion": 10.0,
+    "faction_id": "faction_townsfolk",
+    "civic_role": "VOTING_CITIZEN",
+    "attributes": {
+      "strength": 10.0,
+      "intelligence": 10.0,
+      "stamina": 10.0
+    },
+    "work_stains": [],
+    "missing_template_fields": [
+      "npc_id",
+      "moral_erosion",
+      "faction_id",
+      "civic_role",
+      "attributes",
+      "skills.farming",
+      "skills.trading",
+      "feelings.fear",
+      "feelings.joy",
+      "feelings.anger",
+      "feelings.shame",
+      "feelings.affection",
+      "cognition.decision_quality",
+      "cognition.laziness",
+      "work_stains"
+    ]
+  },
+  "npc_garrick_hothead": {
+    "id": "npc_garrick_hothead",
+    "name": "Garrick the Impulsive Artisan",
+    "occupation": "Blacksmith",
+    "home_location_id": "room_farmhouse_bedroom",
+    "work_location_id": "room_farmhouse",
+    "location_id": "room_farmhouse",
+    "wealth": 40.0,
+    "personality": {
+      "openness": 0.4,
+      "conscientiousness": 0.3,
+      "extraversion": 0.85,
+      "agreeableness": 0.2,
+      "neuroticism": 0.8
+    },
+    "mental_attributes": {
+      "composure": 20.0,
+      "ambition": 80.0,
+      "leadership": 40.0,
+      "adaptability": 50.0,
+      "loyalty": 60.0,
+      "shrewdness": 35.0
+    },
+    "social_profile": {
+      "moral_values": {
+        "loyalty": 0.4,
+        "honor": 0.3,
+        "ambition": 0.8,
+        "piety": 0.2
+      },
+      "reputation_facets": {
+        "trustworthiness": 35.0,
+        "temperament": 15.0
+      },
+      "social_class": "ARTISAN_GUILD",
+      "background": "Garrick the Impulsive Artisan is an active blacksmith residing in Oakwood with established community ties."
+    },
+    "cognition": {
+      "thinking_profile": "IMPULSIVE_ACTOR",
+      "working_memory_capacity": 4,
+      "focus_depth": 0.8,
+      "assigned_life_goal": "PHILOSOPHER_POET",
+      "distractibility": 0.2,
+      "deliberation_bandwidth": 1.1,
+      "emotional_reactivity": 0.8,
+      "intent_queue_policy": "PRIORITIZED_UNIQUE_DEDUPLICATED",
+      "supports_multi_part_chains": true,
+      "decision_quality": "Rational",
+      "laziness": 0.2
+    },
+    "physical_profile": {
+      "height_m": 1.82,
+      "shoulder_width_m": 0.47,
+      "weight_kg": 86.0,
+      "physical_strength": 78.0,
+      "eye_level_m": 1.7,
+      "body_temp_celsius": 37.0,
+      "grooming_level": 65.0,
+      "complexion": "SUN_BRONZE",
+      "hair_color": "RAVEN_BLACK",
+      "eye_color": "STEEL_BLUE",
+      "attire_color_scheme": "CHARCOAL_LEATHER_AND_HEAVY_WOOL"
+    },
+    "affective_profile": {
+      "initial_pad_mood": [
+        0.0,
+        0.605,
+        0.11
+      ],
+      "baseline_pad_anchor": [
+        0.0,
+        0.605,
+        0.11
+      ],
+      "appraisal_sensitivity": {
+        "goal_incongruence_weight": 1.48,
+        "moral_praiseworthiness_weight": 1.08,
+        "emotional_reactivity": 1.31
+      }
+    },
+    "inventory": [
+      {
+        "item_def_id": "fine_artisan_toolkit",
+        "durability": 100.0
+      },
+      {
+        "item_def_id": "coarse_linen_pouch",
+        "durability": 100.0
+      }
+    ],
+    "gender": "MALE",
+    "age_ticks": 716521,
+    "economic_role": "WHOLESALE_PROCESSOR",
+    "skill_tier": "JOURNEYMAN",
+    "origin_id": "AGRARIAN_CROFTER",
+    "ethical_framework": "UTILITARIAN_PRAGMATIST",
+    "phenotype_id": "STOCKY_BRAWNY",
+    "attire_style_id": "PRACTICAL_ARTISAN_LEATHER",
+    "attire_cleanliness": 60.0,
+    "somatic_expression_id": "WEATHERED_STERN",
+    "olfactory_scent_id": "scent_iron_forge",
+    "physical_attributes": {
+      "constitution": 50.0,
+      "work_rate": 55.0,
+      "agility": 50.0,
+      "pain_tolerance": 45.0,
+      "recovery_rate": 50.0
+    },
+    "needs": {
+      "hunger": 20.0,
+      "energy": 90.0,
+      "social": 50.0
+    },
+    "decay_rates": {
+      "hunger": 0.05,
+      "energy": -0.07,
+      "social": -0.05
+    },
+    "feelings": {
+      "stress": 10.0,
+      "contentment": 60.0,
+      "passion": 15.0,
+      "tenderness": 25.0,
+      "loneliness": 0.0,
+      "guilt": 0.0,
+      "grief": 0.0,
+      "resentment": 0.0,
+      "fear": 0.0,
+      "joy": 50.0,
+      "anger": 0.0,
+      "shame": 0.0,
+      "affection": 20.0
+    },
+    "vices": {
+      "alcohol_dependence": 0.0,
+      "gambling_drive": 0.0,
+      "crime_propensity": 0.0,
+      "vice_indulgence": 0.0
+    },
+    "capabilities": [
+      "SMITHING"
+    ],
+    "skills": {
+      "smithing": 55.0,
+      "crafting": 20.0,
+      "farming": 50.0,
+      "trading": 20.0
+    },
+    "npc_id": "npc_default_reference",
+    "moral_erosion": 10.0,
+    "faction_id": "faction_townsfolk",
+    "civic_role": "VOTING_CITIZEN",
+    "attributes": {
+      "strength": 10.0,
+      "intelligence": 10.0,
+      "stamina": 10.0
+    },
+    "work_stains": [],
+    "missing_template_fields": [
+      "npc_id",
+      "moral_erosion",
+      "faction_id",
+      "civic_role",
+      "attributes",
+      "skills.farming",
+      "skills.trading",
+      "feelings.fear",
+      "feelings.joy",
+      "feelings.anger",
+      "feelings.shame",
+      "feelings.affection",
+      "cognition.decision_quality",
+      "cognition.laziness",
+      "work_stains"
+    ]
+  },
+  "npc_victor_machiavellian": {
+    "id": "npc_victor_machiavellian",
+    "name": "Victor the Machiavellian Strategist",
+    "occupation": "Merchant",
+    "home_location_id": "room_farmhouse_bedroom",
+    "work_location_id": "room_village_square",
+    "location_id": "room_village_square",
+    "wealth": 180.0,
+    "personality": {
+      "openness": 0.75,
+      "conscientiousness": 0.85,
+      "extraversion": 0.65,
+      "agreeableness": 0.2,
+      "neuroticism": 0.2
+    },
+    "mental_attributes": {
+      "composure": 85.0,
+      "ambition": 0.9,
+      "leadership": 40.0,
+      "adaptability": 50.0,
+      "loyalty": 60.0,
+      "shrewdness": 0.9
+    },
+    "social_profile": {
+      "moral_values": {
+        "loyalty": 0.3,
+        "honor": 0.15,
+        "ambition": 0.9,
+        "piety": 0.15
+      },
+      "reputation_facets": {
+        "trustworthiness": 50.0,
+        "temperament": 80.0
+      },
+      "social_class": "COMMONER",
+      "background": "Victor the Machiavellian Strategist is an active merchant residing in Oakwood with established community ties."
+    },
+    "cognition": {
+      "thinking_profile": "CALCULATING_STRATEGIST",
+      "working_memory_capacity": 7,
+      "focus_depth": 1.6,
+      "assigned_life_goal": "DYNASTIC_MERCHANT",
+      "distractibility": 0.2,
+      "deliberation_bandwidth": 1.1,
+      "emotional_reactivity": 0.8,
+      "intent_queue_policy": "PRIORITIZED_UNIQUE_DEDUPLICATED",
+      "supports_multi_part_chains": true,
+      "decision_quality": "Rational",
+      "laziness": 0.2
+    },
+    "physical_profile": {
+      "height_m": 1.74,
+      "shoulder_width_m": 0.45,
+      "weight_kg": 78.0,
+      "physical_strength": 52.0,
+      "eye_level_m": 1.62,
+      "body_temp_celsius": 37.0,
+      "grooming_level": 65.0,
+      "complexion": "GROOMED_FAIR",
+      "hair_color": "AUBURN_BROWN",
+      "eye_color": "WARM_BROWN",
+      "attire_color_scheme": "FINE_CRIMSON_AND_EMERALD_VELVET"
+    },
+    "affective_profile": {
+      "initial_pad_mood": [
+        0.22,
+        0.215,
+        0.435
+      ],
+      "baseline_pad_anchor": [
+        0.22,
+        0.215,
+        0.435
+      ],
+      "appraisal_sensitivity": {
+        "goal_incongruence_weight": 1.12,
+        "moral_praiseworthiness_weight": 1.08,
+        "emotional_reactivity": 0.85
+      }
+    },
+    "inventory": [
+      {
+        "item_def_id": "coarse_linen_pouch",
+        "durability": 100.0
+      }
+    ],
+    "gender": "MALE",
+    "age_ticks": 759344,
+    "economic_role": "RETAIL_VENDOR",
+    "skill_tier": "JOURNEYMAN",
+    "origin_id": "AGRARIAN_CROFTER",
+    "ethical_framework": "UTILITARIAN_PRAGMATIST",
+    "phenotype_id": "STOCKY_BRAWNY",
+    "attire_style_id": "CIVIC_SILK_VESTMENTS",
+    "attire_cleanliness": 75.0,
+    "somatic_expression_id": "WEATHERED_STERN",
+    "olfactory_scent_id": "scent_damp_soil",
+    "physical_attributes": {
+      "constitution": 50.0,
+      "work_rate": 55.0,
+      "agility": 50.0,
+      "pain_tolerance": 45.0,
+      "recovery_rate": 50.0
+    },
+    "needs": {
+      "hunger": 20.0,
+      "energy": 90.0,
+      "social": 50.0
+    },
+    "decay_rates": {
+      "hunger": 0.05,
+      "energy": -0.07,
+      "social": -0.05
+    },
+    "feelings": {
+      "stress": 10.0,
+      "contentment": 60.0,
+      "passion": 15.0,
+      "tenderness": 25.0,
+      "loneliness": 0.0,
+      "guilt": 0.0,
+      "grief": 0.0,
+      "resentment": 0.0,
+      "fear": 0.0,
+      "joy": 50.0,
+      "anger": 0.0,
+      "shame": 0.0,
+      "affection": 20.0
+    },
+    "vices": {
+      "alcohol_dependence": 0.0,
+      "gambling_drive": 0.0,
+      "crime_propensity": 0.0,
+      "vice_indulgence": 0.0
+    },
+    "capabilities": [],
+    "skills": {
+      "bargaining": 55.0,
+      "accounting": 50.0,
+      "crafting": 20.0,
+      "farming": 50.0,
+      "trading": 20.0
+    },
+    "npc_id": "npc_default_reference",
+    "moral_erosion": 10.0,
+    "faction_id": "faction_townsfolk",
+    "civic_role": "VOTING_CITIZEN",
+    "attributes": {
+      "strength": 10.0,
+      "intelligence": 10.0,
+      "stamina": 10.0
+    },
+    "work_stains": [],
+    "missing_template_fields": [
+      "npc_id",
+      "moral_erosion",
+      "faction_id",
+      "civic_role",
+      "attributes",
+      "skills.farming",
+      "skills.trading",
+      "feelings.fear",
+      "feelings.joy",
+      "feelings.anger",
+      "feelings.shame",
+      "feelings.affection",
+      "cognition.decision_quality",
+      "cognition.laziness",
+      "work_stains"
+    ]
+  },
+  "npc_julian_narcissist": {
+    "id": "npc_julian_narcissist",
+    "name": "Julian the Narcissistic Patrician",
+    "occupation": "Mayor",
+    "civic_role": "Town Magistrate",
+    "home_location_id": "room_town_hall",
+    "work_location_id": "room_town_hall",
+    "location_id": "room_town_hall",
+    "wealth": 150.0,
+    "personality": {
+      "openness": 0.65,
+      "conscientiousness": 0.6,
+      "extraversion": 0.92,
+      "agreeableness": 0.25,
+      "neuroticism": 0.65
+    },
+    "mental_attributes": {
+      "composure": 35.0,
+      "ambition": 0.9,
+      "leadership": 40.0,
+      "adaptability": 50.0,
+      "loyalty": 60.0,
+      "shrewdness": 0.6
+    },
+    "social_profile": {
+      "moral_values": {
+        "loyalty": 0.4,
+        "honor": 0.3,
+        "ambition": 0.95,
+        "piety": 0.3
+      },
+      "reputation_facets": {
+        "trustworthiness": 45.0,
+        "temperament": 40.0
+      },
+      "social_class": "GENTRY_PATRICIAN",
+      "background": "Julian the Narcissistic Patrician is an active mayor residing in Oakwood with established community ties."
+    },
+    "cognition": {
+      "thinking_profile": "GRANDIOSE_PATRICIAN",
+      "working_memory_capacity": 6,
+      "focus_depth": 1.1,
+      "assigned_life_goal": "CIVIC_PATRICIAN",
+      "distractibility": 0.2,
+      "deliberation_bandwidth": 1.1,
+      "emotional_reactivity": 0.8,
+      "intent_queue_policy": "PRIORITIZED_UNIQUE_DEDUPLICATED",
+      "supports_multi_part_chains": true,
+      "decision_quality": "Rational",
+      "laziness": 0.2
+    },
+    "physical_profile": {
+      "height_m": 1.74,
+      "shoulder_width_m": 0.45,
+      "weight_kg": 78.0,
+      "physical_strength": 52.0,
+      "eye_level_m": 1.62,
+      "body_temp_celsius": 37.0,
+      "grooming_level": 65.0,
+      "complexion": "GROOMED_FAIR",
+      "hair_color": "AUBURN_BROWN",
+      "eye_color": "WARM_BROWN",
+      "attire_color_scheme": "FINE_CRIMSON_AND_EMERALD_VELVET"
+    },
+    "affective_profile": {
+      "initial_pad_mood": [
+        0.118,
+        0.535,
+        0.288
+      ],
+      "baseline_pad_anchor": [
+        0.118,
+        0.535,
+        0.288
+      ],
+      "appraisal_sensitivity": {
+        "goal_incongruence_weight": 1.39,
+        "moral_praiseworthiness_weight": 1.1,
+        "emotional_reactivity": 1.15
+      }
+    },
+    "inventory": [
+      {
+        "item_def_id": "official_civic_seal",
+        "durability": 100.0
+      },
+      {
+        "item_def_id": "coarse_linen_pouch",
+        "durability": 100.0
+      }
+    ],
+    "gender": "MALE",
+    "age_ticks": 684680,
+    "economic_role": "CIVIC_SERVICE",
+    "skill_tier": "MASTER_SPECIALIST",
+    "origin_id": "AGRARIAN_CROFTER",
+    "ethical_framework": "UTILITARIAN_PRAGMATIST",
+    "phenotype_id": "STOCKY_BRAWNY",
+    "attire_style_id": "CIVIC_SILK_VESTMENTS",
+    "attire_cleanliness": 75.0,
+    "somatic_expression_id": "WEATHERED_STERN",
+    "olfactory_scent_id": "scent_damp_soil",
+    "physical_attributes": {
+      "constitution": 50.0,
+      "work_rate": 55.0,
+      "agility": 50.0,
+      "pain_tolerance": 45.0,
+      "recovery_rate": 50.0
+    },
+    "needs": {
+      "hunger": 20.0,
+      "energy": 90.0,
+      "social": 50.0
+    },
+    "decay_rates": {
+      "hunger": 0.05,
+      "energy": -0.07,
+      "social": -0.05
+    },
+    "feelings": {
+      "stress": 10.0,
+      "contentment": 60.0,
+      "passion": 15.0,
+      "tenderness": 25.0,
+      "loneliness": 0.0,
+      "guilt": 0.0,
+      "grief": 0.0,
+      "resentment": 0.0,
+      "fear": 0.0,
+      "joy": 50.0,
+      "anger": 0.0,
+      "shame": 0.0,
+      "affection": 20.0
+    },
+    "vices": {
+      "alcohol_dependence": 0.0,
+      "gambling_drive": 0.0,
+      "crime_propensity": 0.0,
+      "vice_indulgence": 0.0
+    },
+    "capabilities": [
+      "CIVIC"
+    ],
+    "skills": {
+      "crafting": 20.0,
+      "farming": 50.0,
+      "trading": 20.0
+    },
+    "npc_id": "npc_default_reference",
+    "moral_erosion": 10.0,
+    "faction_id": "faction_townsfolk",
+    "attributes": {
+      "strength": 10.0,
+      "intelligence": 10.0,
+      "stamina": 10.0
+    },
+    "work_stains": [],
+    "missing_template_fields": [
+      "npc_id",
+      "moral_erosion",
+      "faction_id",
+      "attributes",
+      "skills.farming",
+      "skills.trading",
+      "feelings.fear",
+      "feelings.joy",
+      "feelings.anger",
+      "feelings.shame",
+      "feelings.affection",
+      "cognition.decision_quality",
+      "cognition.laziness",
+      "work_stains"
+    ]
+  },
+  "npc_cassian_psychopath": {
+    "id": "npc_cassian_psychopath",
+    "name": "Cassian the Psychopathic Opportunist",
+    "occupation": "Commoner",
+    "home_location_id": "room_tavern_bedroom",
+    "work_location_id": "room_village_square",
+    "location_id": "room_tavern_bedroom",
+    "wealth": 30.0,
+    "personality": {
+      "openness": 0.5,
+      "conscientiousness": 0.1,
+      "extraversion": 0.8,
+      "agreeableness": 0.05,
+      "neuroticism": 0.05
+    },
+    "mental_attributes": {
+      "composure": 80.0,
+      "ambition": 0.8,
+      "leadership": 40.0,
+      "adaptability": 50.0,
+      "loyalty": 60.0,
+      "shrewdness": 0.7
+    },
+    "social_profile": {
+      "moral_values": {
+        "loyalty": 0.05,
+        "honor": 0.0,
+        "ambition": 0.85,
+        "piety": 0.0
+      },
+      "reputation_facets": {
+        "trustworthiness": 10.0,
+        "temperament": 35.0
+      },
+      "social_class": "COMMONER",
+      "background": "Cassian the Psychopathic Opportunist is an active commoner residing in Oakwood with established community ties."
+    },
+    "cognition": {
+      "thinking_profile": "THRILL_SEEKING_PREDATOR",
+      "working_memory_capacity": 5,
+      "focus_depth": 0.9,
+      "assigned_life_goal": "OUTLAW_KINGPIN",
+      "distractibility": 0.2,
+      "deliberation_bandwidth": 1.1,
+      "emotional_reactivity": 0.8,
+      "intent_queue_policy": "PRIORITIZED_UNIQUE_DEDUPLICATED",
+      "supports_multi_part_chains": true,
+      "decision_quality": "Rational",
+      "laziness": 0.2
+    },
+    "physical_profile": {
+      "height_m": 1.75,
+      "shoulder_width_m": 0.46,
+      "weight_kg": 75.0,
+      "physical_strength": 55.0,
+      "eye_level_m": 1.63,
+      "body_temp_celsius": 37.0,
+      "grooming_level": 65.0,
+      "complexion": "WEATHERED_FAIR",
+      "hair_color": "CHESTNUT_BROWN",
+      "eye_color": "HAZEL",
+      "attire_color_scheme": "EARTHEN_BROWN_LINEN_AND_WOOL"
+    },
+    "affective_profile": {
+      "initial_pad_mood": [
+        0.31,
+        0.395,
+        0.33
+      ],
+      "baseline_pad_anchor": [
+        0.31,
+        0.395,
+        0.33
+      ],
+      "appraisal_sensitivity": {
+        "goal_incongruence_weight": 1.03,
+        "moral_praiseworthiness_weight": 1.02,
+        "emotional_reactivity": 0.99
+      }
+    },
+    "inventory": [
+      {
+        "item_def_id": "coarse_linen_pouch",
+        "durability": 100.0
+      }
+    ],
+    "gender": "MALE",
+    "age_ticks": 535908,
+    "economic_role": "UNSKILLED_LABOR",
+    "skill_tier": "UNSKILLED_ENTRY",
+    "origin_id": "AGRARIAN_CROFTER",
+    "ethical_framework": "UTILITARIAN_PRAGMATIST",
+    "phenotype_id": "STOCKY_BRAWNY",
+    "attire_style_id": "COARSE_PAUPER_RAGS",
+    "attire_cleanliness": 60.0,
+    "somatic_expression_id": "WEATHERED_STERN",
+    "olfactory_scent_id": "scent_damp_soil",
+    "physical_attributes": {
+      "constitution": 50.0,
+      "work_rate": 55.0,
+      "agility": 50.0,
+      "pain_tolerance": 45.0,
+      "recovery_rate": 50.0
+    },
+    "needs": {
+      "hunger": 20.0,
+      "energy": 90.0,
+      "social": 50.0
+    },
+    "decay_rates": {
+      "hunger": 0.05,
+      "energy": -0.07,
+      "social": -0.05
+    },
+    "feelings": {
+      "stress": 10.0,
+      "contentment": 60.0,
+      "passion": 15.0,
+      "tenderness": 25.0,
+      "loneliness": 0.0,
+      "guilt": 0.0,
+      "grief": 0.0,
+      "resentment": 0.0,
+      "fear": 0.0,
+      "joy": 50.0,
+      "anger": 0.0,
+      "shame": 0.0,
+      "affection": 20.0
+    },
+    "vices": {
+      "alcohol_dependence": 0.0,
+      "gambling_drive": 0.0,
+      "crime_propensity": 0.0,
+      "vice_indulgence": 0.0
+    },
+    "capabilities": [],
+    "skills": {
+      "crafting": 20.0,
+      "farming": 50.0,
+      "trading": 20.0
+    },
+    "npc_id": "npc_default_reference",
+    "moral_erosion": 10.0,
+    "faction_id": "faction_townsfolk",
+    "civic_role": "VOTING_CITIZEN",
+    "attributes": {
+      "strength": 10.0,
+      "intelligence": 10.0,
+      "stamina": 10.0
+    },
+    "work_stains": [],
+    "missing_template_fields": [
+      "npc_id",
+      "moral_erosion",
+      "faction_id",
+      "civic_role",
+      "attributes",
+      "skills.farming",
+      "skills.trading",
+      "feelings.fear",
+      "feelings.joy",
+      "feelings.anger",
+      "feelings.shame",
+      "feelings.affection",
+      "cognition.decision_quality",
+      "cognition.laziness",
+      "work_stains"
+    ]
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "obj_masquerade_divan": {
+    "id": "obj_masquerade_divan",
+    "name": "Crimson Velvet Masquerade Seclusion Divan",
+    "capabilities": [
+      "intimate_sanctuary",
+      "masquerade_tryst",
+      "private_rest",
+      "extreme_devotion_lounge"
+    ],
+    "location_id": "room_tavern_bedroom",
+    "durability": 95.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_velvet_salon_basin": {
+    "id": "obj_velvet_salon_basin",
+    "name": "Clandestine Aphrodisiac Cleansing Basin",
+    "capabilities": [
+      "public_water_source",
+      "hydration_fountain",
+      "sacred_cleansing",
+      "exotic_refreshment"
+    ],
+    "location_id": "room_tavern_bedroom",
+    "durability": 90.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_canopy_feather_couch": {
+    "id": "obj_canopy_feather_couch",
+    "name": "Silk Canopy Daybed & Velvet Bolsters",
+    "capabilities": [
+      "intimate_sanctuary",
+      "sensory_deprivation_lounge",
+      "sleep_comfort",
+      "private_rest"
+    ],
+    "location_id": "room_farmhouse_bedroom",
+    "durability": 98.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_anointing_oil_pedestal": {
+    "id": "obj_anointing_oil_pedestal",
+    "name": "Carved Marble Anointing Pedestal & Oil Vials",
+    "capabilities": [
+      "body_anointing_station",
+      "exotic_refreshment",
+      "sensory_sanctuary"
+    ],
+    "location_id": "room_vance_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_clandestine_mirror_screen": {
+    "id": "obj_clandestine_mirror_screen",
+    "name": "Filigree Dressing Screen & Looking Glass",
+    "capabilities": [
+      "exhibitionist_sanctuary",
+      "voyeuristic_viewing",
+      "seduction_dressing"
+    ],
+    "location_id": "room_bakery_bedroom",
+    "durability": 92.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_chapel_vow_alcove": {
+    "id": "obj_chapel_vow_alcove",
+    "name": "Sacred Lovers' Vow Alcove & Candle Hearth",
+    "capabilities": [
+      "vow_exchange_sanctuary",
+      "sacred_cleansing",
+      "devotional_shrine"
+    ],
+    "location_id": "room_chapel",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_serenade_balcony_bench": {
+    "id": "obj_serenade_balcony_bench",
+    "name": "Moonlit Balcony Seduction Bench",
+    "capabilities": [
+      "serenade_station",
+      "leisure_seating",
+      "courtly_flirtation"
+    ],
+    "location_id": "room_tavern",
+    "durability": 94.0,
+    "physical_spec": {
+      "length_m": 1.5,
+      "width_m": 1.0,
+      "height_m": 0.9,
+      "mass_kg": 45.0,
+      "max_surface_load_kg": 120.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_WALNUT_BROWN",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  }
+}

@@ -1,0 +1,656 @@
+{
+  "item_velvet_blindfold_binding": {
+    "id": "item_velvet_blindfold_binding",
+    "name": "Silk & Velvet Binding Harness",
+    "category": "LUXURY",
+    "base_value": 18.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 30.0,
+      "intimacy_enhancement_tier": "EXTREME_BINDING",
+      "sensory_profile": "Plush crimson velvet with burnished brass clasps and soft leather straps",
+      "tactile_texture": "Silky smooth & firmly restrictive",
+      "odor_profile": "Sweet rosewater, beeswax, & oiled bridle leather",
+      "lore_provenance": "Handcrafted in a clandestine urban atelier for private sensory deprivation salons",
+      "social_taboo_rating": 45.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_exotic_aphrodisiac_elixir": {
+    "id": "item_exotic_aphrodisiac_elixir",
+    "name": "Exotic Floral Aphrodisiac Elixir",
+    "category": "NARCOTIC",
+    "base_value": 12.5,
+    "stackable": true,
+    "max_stack": 10,
+    "metadata": {
+      "prestige_value": 20.0,
+      "passion_boost": 45.0,
+      "stress_relief": -25.0,
+      "sensory_profile": "Viscous ruby liquid gleaming in candlelight with a spicy floral aftertaste",
+      "tactile_texture": "Warm, velvet-thick, & skin-tingling",
+      "odor_profile": "Intense night-blooming jasmine, dragon's blood, & clove spice",
+      "lore_provenance": "Distilled from rare nocturnal botanical blossoms in underground apothecary stills",
+      "social_taboo_rating": 50.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 10.0,
+      "width_cm": 8.0,
+      "height_cm": 15.0,
+      "mass_kg": 0.35,
+      "volume_cm3": 400.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "DISTILLED_HERBAL_EXTRACT",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "DEEP_EMERALD_GREEN",
+      "visual_finish": "GLASS_APOTHECARY_VIAL"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_silk_corset_bodice": {
+    "id": "item_silk_corset_bodice",
+    "name": "Fine Silk & Bone Court Corset",
+    "category": "CLOTHING",
+    "base_value": 22.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 40.0,
+      "sensory_profile": "Form-fitting black silk laced with silver thread and whalebone ribbing",
+      "tactile_texture": "Firm bone structure with soft satin inner lining",
+      "odor_profile": "Musk, iris root, & ambergris",
+      "lore_provenance": "Custom courtly garment designed for high-society masquerade galas and intimate seduction",
+      "social_taboo_rating": 25.0,
+      "secrecy_tier": "MEDIUM"
+    },
+    "physical_spec": {
+      "length_cm": 50.0,
+      "width_cm": 40.0,
+      "height_cm": 6.0,
+      "mass_kg": 1.8,
+      "volume_cm3": 3000.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "TAILORED_VELVET_AND_LINEN",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "CRIMSON_AND_PIOUS_GREY",
+      "visual_finish": "FINE_WOVEN_FABRIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_obsidian_devotion_pendant": {
+    "id": "item_obsidian_devotion_pendant",
+    "name": "Obsidian Intimate Devotion Pendant",
+    "category": "JEWELRY",
+    "base_value": 35.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 50.0,
+      "sensory_profile": "Carved volcanic obsidian catching dark glass reflections on a silver chain",
+      "tactile_texture": "Ice-cold stone warming rapidly against bare skin",
+      "odor_profile": "Subtle myrrh & frankincense",
+      "lore_provenance": "Sacred heirloom symbol pledged during private vows of absolute devotion and fealty",
+      "social_taboo_rating": 35.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_aromatic_jasmine_body_oil": {
+    "id": "item_aromatic_jasmine_body_oil",
+    "name": "Aromatic Jasmine & Ambergris Body Oil",
+    "category": "LUXURY",
+    "base_value": 15.0,
+    "stackable": true,
+    "max_stack": 5,
+    "metadata": {
+      "prestige_value": 25.0,
+      "passion_boost": 35.0,
+      "sensory_profile": "Golden aromatic oil infused with crushed jasmine petals and warm ambergris",
+      "tactile_texture": "Satin smooth, warming, & low-friction glide",
+      "odor_profile": "Heady floral blooms, warm vanilla, & musk",
+      "lore_provenance": "Imported by coastal perfume merchants for ritual body massage and romantic sanctuaries",
+      "social_taboo_rating": 20.0,
+      "secrecy_tier": "MEDIUM"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_crimson_satin_rope": {
+    "id": "item_crimson_satin_rope",
+    "name": "Crimson Satin Restraint Cords",
+    "category": "LUXURY",
+    "base_value": 14.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 25.0,
+      "sensory_profile": "Woven crimson satin cords with tassel ends",
+      "tactile_texture": "Ultra-soft silk weave without friction burn",
+      "odor_profile": "Clean cotton & sandalwood",
+      "lore_provenance": "Designed for aesthetic restraint sessions in private boudoirs",
+      "social_taboo_rating": 50.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_silver_chastity_lock": {
+    "id": "item_silver_chastity_lock",
+    "name": "Engraved Silver Devotion Lock & Key",
+    "category": "JEWELRY",
+    "base_value": 40.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 60.0,
+      "sensory_profile": "Engraved sterling silver miniature padlock with twin skeleton keys",
+      "tactile_texture": "Chilled metallic weight with filigree relief",
+      "odor_profile": "Polished silver & sweet lavender",
+      "lore_provenance": "Symbol of complete romantic fidelity and submission entrusted to a partner",
+      "social_taboo_rating": 40.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_erotic_illustrated_manuscript": {
+    "id": "item_erotic_illustrated_manuscript",
+    "name": "Illuminated Courtly Erotic Manuscript",
+    "category": "BOOK",
+    "base_value": 28.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 35.0,
+      "sensory_profile": "Vellum manuscript illuminated in gold leaf and cinnabar inks depicting romantic arts",
+      "tactile_texture": "Crisp parchment with embossed leather binding",
+      "odor_profile": "Aged parchment, oak gall ink, & dry leather",
+      "lore_provenance": "Smuggled court manuscript detailing exotic positions, courtly seduction, & erotic verse",
+      "social_taboo_rating": 30.0,
+      "secrecy_tier": "MEDIUM"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_engraved_silver_locket": {
+    "id": "item_engraved_silver_locket",
+    "name": "Engraved Silver Portrait Locket",
+    "category": "JEWELRY",
+    "base_value": 30.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 45.0,
+      "sensory_profile": "Engraved sterling silver oval locket holding a miniature portrait and lock of hair",
+      "tactile_texture": "Smooth metallic latch with delicate hinge click",
+      "odor_profile": "Rosewater & polished silver",
+      "lore_provenance": "Intimate keepsake exchanged between devoted partners as an unyielding pledge of love",
+      "social_taboo_rating": 10.0,
+      "secrecy_tier": "LOW"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_scented_courtly_love_letter": {
+    "id": "item_scented_courtly_love_letter",
+    "name": "Wax-Sealed Scented Love Letter",
+    "category": "LUXURY",
+    "base_value": 8.0,
+    "stackable": true,
+    "max_stack": 10,
+    "metadata": {
+      "prestige_value": 15.0,
+      "affection_boost": 25.0,
+      "sensory_profile": "Heavy laid cotton parchment sealed in crimson wax with a rose crest",
+      "tactile_texture": "Crisp paper with raised wax seal",
+      "odor_profile": "Sweet jasmine perfume & melting beeswax",
+      "lore_provenance": "Penned in secret using calligraphic ink to declare passionate affection to a courted partner",
+      "social_taboo_rating": 15.0,
+      "secrecy_tier": "MEDIUM"
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_pressed_forget_me_not_ribbon": {
+    "id": "item_pressed_forget_me_not_ribbon",
+    "name": "Pressed Forget-Me-Not Token Ribbon",
+    "category": "LUXURY",
+    "base_value": 5.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 10.0,
+      "fidelity_boost": 20.0,
+      "sensory_profile": "Blue silk ribbon binding dried azure forget-me-not petals",
+      "tactile_texture": "Delicate silk braid with dried botanical texture",
+      "odor_profile": "Dry meadow flora & sweet linen",
+      "lore_provenance": "Traditional village keepsake presented before long journeys or military watches to pledge fidelity",
+      "social_taboo_rating": 5.0,
+      "secrecy_tier": "LOW"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_embroidered_fealty_sash": {
+    "id": "item_embroidered_fealty_sash",
+    "name": "Embroidered Silk Fealty Sash",
+    "category": "CLOTHING",
+    "base_value": 20.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 35.0,
+      "sensory_profile": "Crimson silk sash embroidered with silver knotwork declaring romantic submission",
+      "tactile_texture": "Heavy satin drape with metallic thread relief",
+      "odor_profile": "Cedar wood & lavender powder",
+      "lore_provenance": "Worn during formal rites of devotion to signify romantic fealty to one's chosen master or mistress",
+      "social_taboo_rating": 30.0,
+      "secrecy_tier": "MEDIUM"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

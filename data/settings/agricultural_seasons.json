@@ -1,0 +1,38 @@
+{
+  "agricultural_seasons": {
+    "crops": {
+      "wheat": {
+        "crop_id": "wheat",
+        "name": "Winter Grain Wheat",
+        "planting_months": [
+          "SEPTEMBER",
+          "OCTOBER"
+        ],
+        "harvest_months": [
+          "JULY",
+          "AUGUST"
+        ],
+        "growth_duration_ticks": 129600,
+        "optimal_temperature_min": 10.0,
+        "optimal_temperature_max": 26.0,
+        "soil_fertility_depletion_per_harvest": 12.0,
+        "base_yield_units": 8.0
+      },
+      "barley": {
+        "crop_id": "barley",
+        "name": "Spring Ale Barley",
+        "planting_months": [
+          "MARCH",
+          "APRIL"
+        ],
+        "harvest_months": [
+          "AUGUST",
+          "SEPTEMBER"
+        ],
+        "growth_duration_ticks": 86400,
+        "soil_fertility_depletion_per_harvest": 8.0,
+        "base_yield_units": 10.0
+      }
+    }
+  }
+}

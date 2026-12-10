@@ -1,0 +1,85 @@
+{
+  "compile_blackmail_dossier": {
+    "recipe_id": "compile_blackmail_dossier",
+    "name": "Compile Blackmail Dossier",
+    "craft_station_category": "DESK",
+    "required_skill": "subterfuge",
+    "min_skill_level": 15.0,
+    "inputs": {
+      "incriminating_tryst_ledger": 1
+    },
+    "outputs": {
+      "coercive_blackmail_dossier": 1
+    },
+    "duration_ticks": 120,
+    "chain_id": "GENERAL_CRAFTING",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "kitchen",
+      "hearth"
+    ],
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 20.0,
+        "max_stress": 85.0
+      }
+    },
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "chain_id",
+      "worker_skill",
+      "required_capabilities",
+      "labor_ticks",
+      "weather_sensitive",
+      "base_yield_multiplier",
+      "multi_stage_chain",
+      "description"
+    ]
+  },
+  "brew_scented_boudoir_elixir": {
+    "recipe_id": "brew_scented_boudoir_elixir",
+    "name": "Brew Scented Boudoir Elixir",
+    "craft_station_category": "ALMBEMIC",
+    "required_skill": "apothecary",
+    "min_skill_level": 10.0,
+    "inputs": {
+      "dried_elderberry_pack": 1,
+      "fresh_cider": 1
+    },
+    "outputs": {
+      "scented_boudoir_elixir": 2
+    },
+    "duration_ticks": 180,
+    "chain_id": "GENERAL_CRAFTING",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "kitchen",
+      "hearth"
+    ],
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 20.0,
+        "max_stress": 85.0
+      }
+    },
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "chain_id",
+      "worker_skill",
+      "required_capabilities",
+      "labor_ticks",
+      "weather_sensitive",
+      "base_yield_multiplier",
+      "multi_stage_chain",
+      "description"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "extreme_intimacy_expansion",
+  "name": "Expressive Romance, Fealty & Intimacy Expansion Pack",
+  "version": "3.0.0",
+  "author": "Dynamic Content System",
+  "description": "Comprehensive declarative expansion introducing romantic vow exchanges, fealty pledges, courtly serenades, ritual body anointing, sensory binding salons, secret vice societies, scented love letters, and keepsake locket tokens. Unassigned to any NPC at initialization.",
+  "dependencies": [],
+  "features_supported": [
+    "MULTI_PART_TASK_CHAINS",
+    "PRIORITIZED_INTENT_QUEUE",
+    "ALLOSTATIC_ADAPTATION",
+    "SPONTANEOUS_SOCIAL_CIRCLES",
+    "MULTI_PATH_COERCION_RESOLUTIONS"
+  ],
+  "pack_id": "pack_default_reference",
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  },
+  "missing_template_fields": [
+    "pack_id",
+    "entities"
+  ]
+}

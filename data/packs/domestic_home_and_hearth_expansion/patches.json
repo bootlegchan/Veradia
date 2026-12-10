@@ -1,0 +1,87 @@
+{
+  "recreation_games": {
+    "games": {
+      "game_domestic_hearthside_family_supper": {
+        "game_id": "game_domestic_hearthside_family_supper",
+        "name": "Domestic Hearthside Family Supper & Gathering",
+        "category": "FAMILY_GATHERING",
+        "preferred_rooms": [
+          "room_farmhouse",
+          "room_farmhouse_bedroom",
+          "room_vance_bedroom"
+        ],
+        "primary_attribute": "agreeableness",
+        "secondary_attribute": "conscientiousness",
+        "base_wager_gold": 0.5,
+        "min_wealth_to_play_gold": 1.0,
+        "winner_contentment_gain": 20.0,
+        "winner_pride_gain": 15.0,
+        "loser_stress_gain": -10.0,
+        "spectator_contentment_boost": 12.0,
+        "spectator_stress_relief": -8.0
+      }
+    }
+  },
+  "social_clubs": {
+    "social_clubs": {
+      "club_domestic_hearthside_circle": {
+        "club_id": "club_domestic_hearthside_circle",
+        "name": "The Domestic Hearth & Home Circle",
+        "description": "An intimate family and household sodality focused on home maintenance, hearthside meals, and domestic privacy.",
+        "category": "FAMILY_GUILD",
+        "membership_policy": "INVITATION_ONLY",
+        "is_secret": false,
+        "secrecy_oath": false,
+        "guest_policy": "INVITATION_ONLY",
+        "required_trial_sessions": 1,
+        "meeting_room_keywords": [
+          "farmhouse",
+          "bedroom",
+          "cottage",
+          "home"
+        ],
+        "preferred_meeting_start_hour": 18.0,
+        "preferred_meeting_end_hour": 22.0,
+        "eligible_occupations": [
+          "farmer",
+          "housekeeper",
+          "artisan",
+          "baker",
+          "weaver"
+        ],
+        "min_extraversion": 0.2,
+        "peer_bonding_multiplier": 1.6,
+        "morale_contentment_boost": 25.0,
+        "stress_relief_bonus": -20.0,
+        "reputation_focus": "integrity",
+        "state_requirements": {
+          "min_energy": 10.0,
+          "max_stress": 90.0,
+          "min_taste_alignment": 0.0
+        },
+        "member_ids": []
+      }
+    }
+  },
+  "action_reactions": {
+    "action_reactions": {
+      "HOME_HEIRLOOM_UNVEILED": {
+        "rules": [
+          {
+            "rule_id": "heirloom_family_admiration",
+            "condition": "is_spouse or observer.moral_honor >= 0.50",
+            "reaction_type": "VOYEURISTIC_AMUSEMENT",
+            "feelings_delta": {
+              "contentment": 15.0,
+              "pride": 10.0
+            },
+            "memory_tags": [
+              "FAMILY_HEIRLOOM_HONORED"
+            ],
+            "biographical_summary_template": "Admired family heirloom chest unveiled by {actor_name} inside their home at {location_id}."
+          }
+        ]
+      }
+    }
+  }
+}

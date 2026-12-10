@@ -1,0 +1,15 @@
+{
+  "occupation_id": "occ_default_reference",
+  "title": "Default Reference Occupation",
+  "category": "COMMONER",
+  "shift_window": {
+    "start_hour": 8,
+    "end_hour": 17,
+    "shift_name": "DAY_SHIFT"
+  },
+  "base_wage": 5.0,
+  "default_skills": {
+    "crafting": 30.0
+  },
+  "description": "Canonical reference template for occupations."
+}

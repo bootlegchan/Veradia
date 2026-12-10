@@ -1,0 +1,79 @@
+{
+  "craft_herbal_elixir": {
+    "recipe_id": "craft_herbal_elixir",
+    "name": "Brew Restorative Herbal Elixir",
+    "inputs": {
+      "dried_elderberry": 2.0
+    },
+    "outputs": {
+      "herbal_elixir": 1.0
+    },
+    "duration_ticks": 60,
+    "required_workstation_type": "APOTHECARY_BENCH",
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 25.0,
+        "max_stress": 85.0
+      }
+    },
+    "chain_id": "GENERAL_CRAFTING",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "kitchen",
+      "hearth"
+    ],
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "chain_id",
+      "worker_skill",
+      "required_capabilities",
+      "labor_ticks",
+      "weather_sensitive",
+      "base_yield_multiplier",
+      "description"
+    ]
+  },
+  "craft_healing_salve": {
+    "recipe_id": "craft_healing_salve",
+    "name": "Prepare Soothe-Bark Salve",
+    "inputs": {
+      "dried_elderberry": 1.0,
+      "honeycomb": 1.0
+    },
+    "outputs": {
+      "healing_salve": 1.0
+    },
+    "duration_ticks": 90,
+    "required_workstation_type": "APOTHECARY_BENCH",
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 25.0,
+        "max_stress": 85.0
+      }
+    },
+    "chain_id": "GENERAL_CRAFTING",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "kitchen",
+      "hearth"
+    ],
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "chain_id",
+      "worker_skill",
+      "required_capabilities",
+      "labor_ticks",
+      "weather_sensitive",
+      "base_yield_multiplier",
+      "description"
+    ]
+  }
+}

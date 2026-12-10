@@ -1,0 +1,27 @@
+{
+  "id": "fashion_and_attire_expansion",
+  "name": "Fashion, Provocative & Modest Attire Expansion Pack",
+  "version": "1.0.0",
+  "author": "Dynamic Content System",
+  "description": "Declarative expansion introducing fashion garments, provocative attire, pious modest gowns, hidden undergarment layers, boudoir armoires, and fashion society clubs. Unassigned to any NPC at initialization.",
+  "dependencies": [],
+  "features_supported": [
+    "MULTI_PART_TASK_CHAINS",
+    "PRIORITIZED_INTENT_QUEUE",
+    "ALLOSTATIC_ADAPTATION",
+    "SPONTANEOUS_SOCIAL_CIRCLES",
+    "MULTI_PATH_COERCION_RESOLUTIONS"
+  ],
+  "pack_id": "pack_default_reference",
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  },
+  "missing_template_fields": [
+    "pack_id",
+    "entities"
+  ]
+}

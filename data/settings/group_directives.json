@@ -1,0 +1,43 @@
+{
+  "group_directives": {
+    "directives": {
+      "DIRECTIVE_WORK_GANG": {
+        "directive_id": "DIRECTIVE_WORK_GANG",
+        "name": "Coordinated Work Gang Task",
+        "description": "Leader coordinates subordinate workers to execute a joint labor task at a target work site.",
+        "cohesion_radius_hops": 1,
+        "synchronized_execution_bonus": 1.25,
+        "required_leader_capability": "CIVIC"
+      },
+      "DIRECTIVE_PATROL_FORMATION": {
+        "directive_id": "DIRECTIVE_PATROL_FORMATION",
+        "name": "Synchronized Security Patrol Formation",
+        "description": "Squad leader conducts room-by-room security inspection with subordinate officers in tight formation.",
+        "cohesion_radius_hops": 1,
+        "synchronized_execution_bonus": 1.40,
+        "required_leader_capability": "SECURITY"
+      },
+      "DIRECTIVE_TRANSIT_TOGETHER": {
+        "directive_id": "DIRECTIVE_TRANSIT_TOGETHER",
+        "name": "Group Conveyance Escort / Transit",
+        "description": "Leader guides group along SpatialGraph routes or inside nested conveyances.",
+        "cohesion_radius_hops": 0,
+        "synchronized_execution_bonus": 1.10,
+        "required_leader_capability": "NONE"
+      },
+      "DIRECTIVE_ASSEMBLY": {
+        "directive_id": "DIRECTIVE_ASSEMBLY",
+        "name": "Civic / Guild Public Assembly",
+        "description": "Leader summons delegates or squad members to assemble at a central meeting room.",
+        "cohesion_radius_hops": 0,
+        "synchronized_execution_bonus": 1.15,
+        "required_leader_capability": "CIVIC"
+      }
+    },
+    "squad_dynamics": {
+      "max_squad_size": 8,
+      "disband_on_leader_demise": true,
+      "subordinate_compliance_weight": 0.85
+    }
+  }
+}

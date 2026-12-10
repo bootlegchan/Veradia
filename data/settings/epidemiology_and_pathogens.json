@@ -1,0 +1,33 @@
+{
+  "epidemiology_and_pathogens": {
+    "seasonal_influenza": {
+      "pathogen_id": "seasonal_influenza",
+      "name": "Seasonal Chest Influenza",
+      "contagion_radius_m": 2.5,
+      "transmission_probability_per_tick": 0.08,
+      "incubation_period_ticks": 2880,
+      "active_fever_duration_ticks": 8640,
+      "somatic_symptoms": [
+        "FEVERISH_CHILLS",
+        "COUGHING_FITS",
+        "FATIGUE_EXHAUSTION"
+      ],
+      "energy_drain_per_tick": 0.04,
+      "effective_treatments": [
+        "healing_salve",
+        "herbal_elixir"
+      ]
+    },
+    "marsh_fever_ague": {
+      "pathogen_id": "marsh_fever_ague",
+      "name": "River Marsh Ague",
+      "transmission_vector": "STAGNANT_WATER_EXPOSURE",
+      "incubation_period_ticks": 4320,
+      "effective_treatments": [
+        "dried_elderberry",
+        "herbal_elixir"
+      ]
+    },
+    "integral_decay_step_matching": true
+  }
+}

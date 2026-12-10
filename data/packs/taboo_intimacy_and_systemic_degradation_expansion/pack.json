@@ -1,0 +1,27 @@
+{
+  "id": "taboo_intimacy_and_systemic_degradation_expansion",
+  "name": "Taboo Intimacy, Systemic Corruption & Social Degradation Expansion",
+  "version": "1.0.0",
+  "author": "Dynamic Content System",
+  "description": "Declarative content expansion introducing illicit vice commodities, blackmail records, coercive leverage items, secluded spatial objects, and RFC 7396 merge patches for systemic corruption and taboo intimacy.",
+  "dependencies": [],
+  "features_supported": [
+    "MULTI_PART_TASK_CHAINS",
+    "PRIORITIZED_INTENT_QUEUE",
+    "ALLOSTATIC_ADAPTATION",
+    "SPONTANEOUS_SOCIAL_CIRCLES",
+    "MULTI_PATH_COERCION_RESOLUTIONS"
+  ],
+  "pack_id": "pack_default_reference",
+  "entities": {
+    "npcs": [],
+    "items": [],
+    "objects": [],
+    "recipes": [],
+    "patches": []
+  },
+  "missing_template_fields": [
+    "pack_id",
+    "entities"
+  ]
+}

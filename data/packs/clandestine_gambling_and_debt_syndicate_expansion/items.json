@@ -1,0 +1,114 @@
+{
+  "item_loaded_ivory_dice_pair": {
+    "id": "item_loaded_ivory_dice_pair",
+    "name": "Pair of Loaded Carved Ivory Dice",
+    "category": "LUXURY",
+    "base_value": 25.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 20.0,
+      "is_gambling_item": true,
+      "wager_advantage_multiplier": 1.35,
+      "sensory_profile": "Heavy carved ivory dice weighted subtly with mercury lead inserts",
+      "tactile_texture": "Smooth polished ivory",
+      "odor_profile": "Faint bone dust & tobacco",
+      "lore_provenance": "Crafted for clandestine hazard dens to tilt high-stakes dice wagers in favor of the house",
+      "social_taboo_rating": 30.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_clandestine_promissory_note": {
+    "id": "item_clandestine_promissory_note",
+    "name": "Sealed Gambling Debt Promissory Note",
+    "category": "BOOK",
+    "base_value": 30.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 15.0,
+      "is_debt_note": true,
+      "extortion_leverage_value": 45.0,
+      "sensory_profile": "Parchment promissory note signed in red wax acknowledging an unpaid hazard gambling debt",
+      "tactile_texture": "Crisp folded vellum",
+      "odor_profile": "Sealing wax & stale ale",
+      "lore_provenance": "Held by hazard syndicate bosses as collateral against defaulting gamblers",
+      "social_taboo_rating": 25.0,
+      "secrecy_tier": "HIGH"
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

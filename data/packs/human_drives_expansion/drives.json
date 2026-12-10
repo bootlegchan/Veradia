@@ -1,0 +1,37 @@
+{
+  "decision_temperature": 2.0,
+  "active_goal_inertia_bonus": 12.0,
+  "drives": {
+    "satisfy_thirst": {
+      "linear_weight": 0.35,
+      "scale_divisor": 20.0,
+      "power_exponent": 2.5,
+      "power_multiplier": 8.0
+    },
+    "thermoregulation": {
+      "cold_sensitivity": 1.5,
+      "heat_sensitivity": 1.2,
+      "optimal_temp_celsius": 20.0
+    },
+    "epistemic_curiosity": {
+      "openness_weight": 20.0,
+      "novelty_deficit_weight": 0.25,
+      "base_potential": 10.0
+    },
+    "succorance_comfort": {
+      "stress_surge_weight": 0.85,
+      "grief_surge_weight": 1.1,
+      "base_potential": 8.0
+    },
+    "prestige_standing": {
+      "pride_weight": 0.3,
+      "conscientiousness_weight": 15.0,
+      "base_potential": 10.0
+    },
+    "ludic_play": {
+      "extraversion_weight": 18.0,
+      "stress_relief_weight": 0.4,
+      "base_potential": 12.0
+    }
+  }
+}

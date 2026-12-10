@@ -1,0 +1,3110 @@
+{
+  "food_bread": {
+    "id": "food_bread",
+    "name": "Hearth Bread Loaf",
+    "base_value": 1.2,
+    "category": "FOOD",
+    "metadata": {
+      "sensory_profile": "Rich organic aroma with rustic visual finish",
+      "tactile_texture": "Coarse or Liquid",
+      "odor_profile": "Fresh grain, baked yeast, or aged oak cask spirits",
+      "lore_provenance": "Harvested and processed across Oakwood agricultural fields",
+      "social_taboo_rating": 0.0
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_wheat": {
+    "id": "raw_wheat",
+    "name": "Raw Wheat Sheaf",
+    "base_value": 0.3,
+    "category": "RAW_MATERIAL",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "flour": {
+    "id": "flour",
+    "name": "Milled White Flour",
+    "base_value": 0.6,
+    "category": "PROCESSED",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "oakwood_ale": {
+    "id": "oakwood_ale",
+    "name": "Spiced Amber Ale",
+    "base_value": 2.5,
+    "category": "FOOD",
+    "metadata": {
+      "sensory_profile": "Rich organic aroma with rustic visual finish",
+      "tactile_texture": "Coarse or Liquid",
+      "odor_profile": "Fresh grain, baked yeast, or aged oak cask spirits",
+      "lore_provenance": "Harvested and processed across Oakwood agricultural fields",
+      "social_taboo_rating": 0.0
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_timber": {
+    "id": "raw_timber",
+    "name": "Rough Oak Timber",
+    "base_value": 0.8,
+    "category": "RAW_MATERIAL",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 120.0,
+      "width_cm": 25.0,
+      "height_cm": 20.0,
+      "mass_kg": 8.5,
+      "volume_cm3": 15000.0,
+      "required_tool_strength": 35.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "FOREST_OAK_BROWN",
+      "visual_finish": "ROUGH_SAWN_WOOD"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "firewood": {
+    "id": "firewood",
+    "name": "Split Firewood Bundle",
+    "base_value": 0.4,
+    "category": "RAW_MATERIAL",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 120.0,
+      "width_cm": 25.0,
+      "height_cm": 20.0,
+      "mass_kg": 8.5,
+      "volume_cm3": 15000.0,
+      "required_tool_strength": 35.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "FOREST_OAK_BROWN",
+      "visual_finish": "ROUGH_SAWN_WOOD"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "furniture": {
+    "id": "furniture",
+    "name": "Handcrafted Oak Furniture",
+    "base_value": 12.0,
+    "category": "PROCESSED",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 120.0,
+      "width_cm": 25.0,
+      "height_cm": 20.0,
+      "mass_kg": 8.5,
+      "volume_cm3": 15000.0,
+      "required_tool_strength": 35.0
+    },
+    "material_composition": {
+      "primary_material": "SOLID_OAK_WOOD",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "FOREST_OAK_BROWN",
+      "visual_finish": "ROUGH_SAWN_WOOD"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_iron_ore": {
+    "id": "raw_iron_ore",
+    "name": "Bog Iron Ore",
+    "base_value": 1.0,
+    "category": "RAW_MATERIAL",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "iron_ingot": {
+    "id": "iron_ingot",
+    "name": "Smelted Iron Ingot",
+    "base_value": 3.0,
+    "category": "PROCESSED",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "iron_tools": {
+    "id": "iron_tools",
+    "name": "Forged Artisan Iron Tools",
+    "base_value": 8.0,
+    "category": "PROCESSED",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "repair_recipe_id": "forge_tools",
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "book_metallurgy_manual": {
+    "id": "book_metallurgy_manual",
+    "name": "Treatise on Smelting & Fine Iron Forging",
+    "base_value": 15.0,
+    "category": "INSCRIBED_CARRIER",
+    "metadata": {
+      "carrier_type": "BOOK",
+      "teaches_skill": "smithing"
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "town_tax_ledger": {
+    "id": "town_tax_ledger",
+    "name": "Oakwood Municipal Revenue & Tax Rolls",
+    "base_value": 25.0,
+    "category": "INSCRIBED_CARRIER",
+    "metadata": {
+      "carrier_type": "LEDGER",
+      "is_confidential": true
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "parchment_letter": {
+    "id": "parchment_letter",
+    "name": "Wax-Sealed Private Parchment Letter",
+    "base_value": 2.0,
+    "category": "INSCRIBED_CARRIER",
+    "metadata": {
+      "carrier_type": "LETTER"
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "smuggler_cipher_note": {
+    "id": "smuggler_cipher_note",
+    "name": "Clandestine River Smuggler Cipher Note",
+    "base_value": 5.0,
+    "category": "INSCRIBED_CARRIER",
+    "metadata": {
+      "carrier_type": "NOTE",
+      "is_secret": true
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "physical_clue_evidence": {
+    "id": "physical_clue_evidence",
+    "name": "Investigative Physical Clue Evidence",
+    "base_value": 0.5,
+    "category": "CLUE",
+    "metadata": {
+      "carrier_type": "PHYSICAL_CLUE"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "dungeon_ancient_relic": {
+    "id": "dungeon_ancient_relic",
+    "name": "Ancient Runed Relic Artifact",
+    "base_value": 35.0,
+    "category": "ARTIFACT",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "dungeon_enchanted_gem": {
+    "id": "dungeon_enchanted_gem",
+    "name": "Catacomb Crystal Gemstone",
+    "base_value": 22.0,
+    "category": "ARTIFACT",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "rare_mithril_ore": {
+    "id": "rare_mithril_ore",
+    "name": "Deep Mountain Mithril Ore",
+    "base_value": 18.0,
+    "category": "RAW_MATERIAL",
+    "metadata": {},
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "fresh_river_fish": {
+    "id": "fresh_river_fish",
+    "name": "Fresh River Trout & Salmon",
+    "base_value": 1.1,
+    "category": "FOOD",
+    "metadata": {
+      "sensory_profile": "Rich organic aroma with rustic visual finish",
+      "tactile_texture": "Coarse or Liquid",
+      "odor_profile": "Fresh grain, baked yeast, or aged oak cask spirits",
+      "lore_provenance": "Harvested and processed across Oakwood agricultural fields",
+      "social_taboo_rating": 0.0
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "heretical_scripture": {
+    "id": "heretical_scripture",
+    "name": "Forbidden Eclipse Sect Codex",
+    "base_value": 20.0,
+    "category": "INSCRIBED_CARRIER",
+    "metadata": {
+      "carrier_type": "BOOK",
+      "is_secret": true
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "heavy_iron_wheelbarrow": {
+    "id": "heavy_iron_wheelbarrow",
+    "name": "Heavy Iron-Rimmed Hauling Wheelbarrow",
+    "base_value": 18.0,
+    "category": "UPGRADED_EQUIPMENT",
+    "durability_decay_rate": 0.15,
+    "metadata": {
+      "equipment_type": "WHEELBARROW",
+      "haul_capacity_multiplier": 1.6,
+      "fatigue_reduction": 0.35,
+      "prestige_value": 10.0
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "reinforced_iron_plow": {
+    "id": "reinforced_iron_plow",
+    "name": "Reinforced Iron Ox Plow",
+    "base_value": 24.0,
+    "category": "UPGRADED_EQUIPMENT",
+    "durability_decay_rate": 0.18,
+    "metadata": {
+      "equipment_type": "PLOW",
+      "harvest_yield_multiplier": 1.75,
+      "fatigue_reduction": 0.4,
+      "prestige_value": 15.0
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "master_craftsman_toolkit": {
+    "id": "master_craftsman_toolkit",
+    "name": "Master Artisan Toolset & Precision Calipers",
+    "base_value": 28.0,
+    "category": "UPGRADED_EQUIPMENT",
+    "durability_decay_rate": 0.12,
+    "metadata": {
+      "equipment_type": "TOOLKIT",
+      "craft_quality_bonus": 0.35,
+      "production_speed_multiplier": 1.4,
+      "prestige_value": 20.0
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "fine_velvet_doublet": {
+    "id": "fine_velvet_doublet",
+    "name": "Fine Tailored Velvet Doublet",
+    "base_value": 35.0,
+    "category": "LUXURY_GARMENT",
+    "durability_decay_rate": 0.1,
+    "metadata": {
+      "equipment_type": "GARMENT",
+      "prestige_value": 35.0,
+      "pride_boost": 15.0,
+      "courtship_appeal_boost": 25.0,
+      "peer_respect_boost": 20.0
+    },
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 15.0,
+      "height_cm": 12.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 45.0
+    },
+    "material_composition": {
+      "primary_material": "SMELTED_IRON_AND_STEEL",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "METALLIC_CHARCOAL",
+      "visual_finish": "FORGED_METALLIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "embroidered_silk_gown": {
+    "id": "embroidered_silk_gown",
+    "name": "Embroidered Silk Court Gown",
+    "base_value": 42.0,
+    "category": "LUXURY_GARMENT",
+    "durability_decay_rate": 0.1,
+    "metadata": {
+      "equipment_type": "GARMENT",
+      "prestige_value": 40.0,
+      "pride_boost": 18.0,
+      "courtship_appeal_boost": 30.0,
+      "peer_respect_boost": 25.0
+    },
+    "physical_spec": {
+      "length_cm": 50.0,
+      "width_cm": 40.0,
+      "height_cm": 6.0,
+      "mass_kg": 1.8,
+      "volume_cm3": 3000.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "TAILORED_VELVET_AND_LINEN",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "CRIMSON_AND_PIOUS_GREY",
+      "visual_finish": "FINE_WOVEN_FABRIC"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "silver_pocket_watch": {
+    "id": "silver_pocket_watch",
+    "name": "Engraved Silver Pocket Chronometer",
+    "base_value": 50.0,
+    "category": "STATUS_SYMBOL",
+    "durability_decay_rate": 0.05,
+    "metadata": {
+      "equipment_type": "STATUS_SYMBOL",
+      "prestige_value": 45.0,
+      "pride_boost": 20.0,
+      "peer_respect_boost": 25.0,
+      "rival_envy_boost": 20.0
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "ornate_gold_signet_ring": {
+    "id": "ornate_gold_signet_ring",
+    "name": "Ornate Gold Family Signet Ring",
+    "base_value": 65.0,
+    "category": "STATUS_SYMBOL",
+    "durability_decay_rate": 0.03,
+    "metadata": {
+      "equipment_type": "STATUS_SYMBOL",
+      "prestige_value": 60.0,
+      "pride_boost": 25.0,
+      "peer_respect_boost": 35.0,
+      "rival_envy_boost": 30.0
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "woolen_cloak": {
+    "id": "woolen_cloak",
+    "name": "Woven Woolen Cloak",
+    "category": "CLOTHING",
+    "base_value": 8.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 10.0,
+      "visibility_layer": "OUTERWEAR",
+      "sensory_profile": "Warm heavy woolen cloak",
+      "tactile_texture": "Coarse woven wool",
+      "odor_profile": "Lanolin & dye",
+      "lore_provenance": "Tailored by local weavers for winter weather protection"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "inscribed_tome": {
+    "id": "inscribed_tome",
+    "name": "Bound Inscribed Tome",
+    "category": "BOOK",
+    "base_value": 15.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 18.0,
+      "sensory_profile": "Hand-bound leather tome with iron clasp",
+      "tactile_texture": "Tanned leather cover",
+      "odor_profile": "Oak gall ink & calfskin",
+      "lore_provenance": "Bound by artisan scribes containing municipal or chapel records"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "whittled_toy": {
+    "id": "whittled_toy",
+    "name": "Whittled Wooden Toy",
+    "category": "LUXURY",
+    "base_value": 4.0,
+    "stackable": false,
+    "max_stack": 1,
+    "metadata": {
+      "prestige_value": 5.0,
+      "sensory_profile": "Hand-carved wooden toy figure",
+      "tactile_texture": "Smooth whittled pine",
+      "odor_profile": "Fresh pine resin",
+      "lore_provenance": "Carved by village woodcutters for children"
+    },
+    "physical_spec": {
+      "length_cm": 20.0,
+      "width_cm": 12.0,
+      "height_cm": 8.0,
+      "mass_kg": 0.5,
+      "volume_cm3": 800.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "NATURAL_COMPOSITE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_NATURAL",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "fresh_cider": {
+    "id": "fresh_cider",
+    "name": "Pressed Fresh Apple Cider",
+    "category": "FOOD",
+    "base_value": 3.0,
+    "stackable": true,
+    "max_stack": 10,
+    "metadata": {
+      "prestige_value": 5.0,
+      "sensory_profile": "Sweet pressed apple cider jug",
+      "tactile_texture": "Earthenware jug",
+      "odor_profile": "Crisp apples & cinnamon",
+      "lore_provenance": "Pressed in autumn from village orchard harvests"
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "sweet_honey_pastry": {
+    "id": "sweet_honey_pastry",
+    "name": "Baked Sweet Honey Pastry",
+    "category": "FOOD",
+    "base_value": 5.0,
+    "stackable": true,
+    "max_stack": 10,
+    "metadata": {
+      "prestige_value": 8.0,
+      "sensory_profile": "Golden baked pastry glazed with apiary honey",
+      "tactile_texture": "Flaky warm crust",
+      "odor_profile": "Baked butter & floral honey",
+      "lore_provenance": "Baked in village ovens using apiary honey"
+    },
+    "physical_spec": {
+      "length_cm": 22.0,
+      "width_cm": 14.0,
+      "height_cm": 10.0,
+      "mass_kg": 0.65,
+      "volume_cm3": 1200.0,
+      "required_tool_strength": 10.0
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE",
+      "tactile_texture": "RUSTIC_TEXTURED"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_AMBER",
+      "visual_finish": "BAKED_CRUST_OR_LIQUID"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "fine_artisan_toolkit": {
+    "id": "fine_artisan_toolkit",
+    "name": "Master Artisan Toolset & Precision Calipers",
+    "description": "A heavy leather roll containing precision iron calipers, chisels, hammers, and polishing files.",
+    "item_type": "TOOL",
+    "base_value_gold": 18.0,
+    "durability": 100.0,
+    "physical_spec": {
+      "length_cm": 35.0,
+      "width_cm": 20.0,
+      "height_cm": 10.0,
+      "mass_kg": 3.5,
+      "volume_cm3": 7000.0,
+      "required_tool_strength": 15.0
+    },
+    "material_composition": {
+      "primary_material": "TEMPERED_STEEL",
+      "tactile_texture": "METALLIC_RIGID"
+    },
+    "visual_appearance": {
+      "primary_color": "STEEL_GREY",
+      "visual_finish": "POLISHED_METALLIC"
+    },
+    "category": "MISC",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "category",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "master_baker_apron": {
+    "id": "master_baker_apron",
+    "name": "Heavily Stitched Master Baker Apron",
+    "description": "A durable, thick linen apron dusted with wheat flour, protecting garments from hearth embers.",
+    "item_type": "GARMENT",
+    "base_value_gold": 6.0,
+    "durability": 100.0,
+    "physical_spec": {
+      "length_cm": 90.0,
+      "width_cm": 60.0,
+      "height_cm": 0.5,
+      "mass_kg": 0.8,
+      "volume_cm3": 2700.0,
+      "required_tool_strength": 5.0
+    },
+    "material_composition": {
+      "primary_material": "HEAVY_LINEN",
+      "tactile_texture": "WOVEN_SOFT"
+    },
+    "visual_appearance": {
+      "primary_color": "UNBLEACHED_WHITE",
+      "visual_finish": "FLOUR_DUSTED_MATTE"
+    },
+    "category": "MISC",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "category",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "iron_scythe_and_basket": {
+    "id": "iron_scythe_and_basket",
+    "name": "Reinforced Harvest Scythe & Wicker Basket",
+    "description": "A sharp iron scythe with a curved wooden handle, paired with a large woven wicker basket for grain.",
+    "item_type": "TOOL",
+    "base_value_gold": 12.0,
+    "durability": 100.0,
+    "physical_spec": {
+      "length_cm": 120.0,
+      "width_cm": 40.0,
+      "height_cm": 30.0,
+      "mass_kg": 4.2,
+      "volume_cm3": 14400.0,
+      "required_tool_strength": 20.0
+    },
+    "material_composition": {
+      "primary_material": "FORGED_IRON",
+      "tactile_texture": "RUSTIC_RIGID"
+    },
+    "visual_appearance": {
+      "primary_color": "ASH_WOOD_AND_IRON",
+      "visual_finish": "FORGED_MATTE"
+    },
+    "category": "MISC",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "category",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "silver_parish_rosary": {
+    "id": "silver_parish_rosary",
+    "name": "Silver Parish Rosary & Liturgical Script",
+    "description": "A polished silver rosary chain with a carved wooden cross and handwritten parchment prayer verses.",
+    "item_type": "RELIC",
+    "base_value_gold": 15.0,
+    "durability": 100.0,
+    "physical_spec": {
+      "length_cm": 45.0,
+      "width_cm": 5.0,
+      "height_cm": 1.0,
+      "mass_kg": 0.3,
+      "volume_cm3": 225.0,
+      "required_tool_strength": 2.0
+    },
+    "material_composition": {
+      "primary_material": "STERLING_SILVER",
+      "tactile_texture": "SMOOTH_POLISHED"
+    },
+    "visual_appearance": {
+      "primary_color": "BRIGHT_SILVER",
+      "visual_finish": "METALLIC_GLEAM"
+    },
+    "category": "MISC",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "category",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "official_civic_seal": {
+    "id": "official_civic_seal",
+    "name": "Official Municipal Civic Seal & Registry Ledger",
+    "description": "An engraved bronze wax seal stamp bearing the Oakwood crest, accompanied by a leather municipal ledger.",
+    "item_type": "CIVIC_INSIGNIA",
+    "base_value_gold": 25.0,
+    "durability": 100.0,
+    "physical_spec": {
+      "length_cm": 25.0,
+      "width_cm": 20.0,
+      "height_cm": 5.0,
+      "mass_kg": 2.1,
+      "volume_cm3": 2500.0,
+      "required_tool_strength": 5.0
+    },
+    "material_composition": {
+      "primary_material": "CAST_BRONZE",
+      "tactile_texture": "HEAVY_ENGRAVED"
+    },
+    "visual_appearance": {
+      "primary_color": "ANTIQUE_BRONZE",
+      "visual_finish": "ENGRAVED_POLISHED"
+    },
+    "category": "MISC",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "category",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "coarse_linen_pouch": {
+    "id": "coarse_linen_pouch",
+    "name": "Coarse Linen Coin Pouch & Utensils",
+    "description": "A simple drawstring linen pouch for carrying silver pennies and small personal utensils.",
+    "item_type": "CONTAINER",
+    "base_value_gold": 1.5,
+    "durability": 100.0,
+    "physical_spec": {
+      "length_cm": 15.0,
+      "width_cm": 10.0,
+      "height_cm": 5.0,
+      "mass_kg": 0.2,
+      "volume_cm3": 750.0,
+      "required_tool_strength": 1.0
+    },
+    "material_composition": {
+      "primary_material": "COARSE_LINEN",
+      "tactile_texture": "WOVEN_ROUGH"
+    },
+    "visual_appearance": {
+      "primary_color": "EARTHEN_BROWN",
+      "visual_finish": "RUSTIC_MATTE"
+    },
+    "category": "MISC",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "category",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "coarse_barley_bread": {
+    "id": "coarse_barley_bread",
+    "name": "Coarse Barley Bread",
+    "base_value": 0.35,
+    "category": "FOOD",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "sensory_profile": "Dense barley grain loaf with rustic crust",
+      "nutrition_value": 30.0
+    },
+    "physical_spec": {
+      "mass_kg": 0.5
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE"
+    },
+    "visual_appearance": {
+      "primary_color": "RUSTIC_BROWN"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "rustic_pottage": {
+    "id": "rustic_pottage",
+    "name": "Rustic Vegetable Pottage",
+    "base_value": 0.25,
+    "category": "FOOD",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "sensory_profile": "Warm root vegetable and grain broth",
+      "nutrition_value": 25.0
+    },
+    "physical_spec": {
+      "mass_kg": 0.4
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE"
+    },
+    "visual_appearance": {
+      "primary_color": "EARTHY_GREEN"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "small_table_beer": {
+    "id": "small_table_beer",
+    "name": "Small Table Beer",
+    "base_value": 0.2,
+    "category": "FOOD",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "sensory_profile": "Light low-alcohol table brew",
+      "nutrition_value": 15.0
+    },
+    "physical_spec": {
+      "mass_kg": 0.5
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE"
+    },
+    "visual_appearance": {
+      "primary_color": "PALE_GOLD"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "garden_vegetables": {
+    "id": "garden_vegetables",
+    "name": "Fresh Garden Vegetables",
+    "base_value": 0.2,
+    "category": "FOOD",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "sensory_profile": "Crisp homegrown garden roots and greens",
+      "nutrition_value": 20.0
+    },
+    "physical_spec": {
+      "mass_kg": 0.4
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE"
+    },
+    "visual_appearance": {
+      "primary_color": "VIBRANT_GREEN"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "fine_pastry_loaf": {
+    "id": "fine_pastry_loaf",
+    "name": "Fine White Pastry Loaf",
+    "base_value": 3.5,
+    "category": "FOOD",
+    "quality_tier": "TIER_3_LUXURY",
+    "metadata": {
+      "sensory_profile": "Sifted wheat flour pastry with butter and honey",
+      "nutrition_value": 60.0
+    },
+    "physical_spec": {
+      "mass_kg": 0.6
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE"
+    },
+    "visual_appearance": {
+      "primary_color": "GOLDEN_WHITE"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "spiced_mead_cask": {
+    "id": "spiced_mead_cask",
+    "name": "Spiced Honey Mead",
+    "base_value": 4.5,
+    "category": "FOOD",
+    "quality_tier": "TIER_3_LUXURY",
+    "metadata": {
+      "sensory_profile": "Aged honey mead spiced with rare herbs",
+      "nutrition_value": 35.0
+    },
+    "physical_spec": {
+      "mass_kg": 0.8
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE"
+    },
+    "visual_appearance": {
+      "primary_color": "DEEP_AMBER"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "royal_roast_feast": {
+    "id": "royal_roast_feast",
+    "name": "Royal Venison Roast Feast",
+    "base_value": 5.5,
+    "category": "FOOD",
+    "quality_tier": "TIER_3_LUXURY",
+    "metadata": {
+      "sensory_profile": "Succulent spiced roast venison with fine gravy",
+      "nutrition_value": 85.0
+    },
+    "physical_spec": {
+      "mass_kg": 1.2
+    },
+    "material_composition": {
+      "primary_material": "ORGANIC_SUSTENANCE"
+    },
+    "visual_appearance": {
+      "primary_color": "RICH_ROAST"
+    },
+    "decay_modifier_cellar": 0.25,
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "coarse_linen_tunic": {
+    "id": "coarse_linen_tunic",
+    "name": "Coarse Worker Tunic",
+    "base_value": 0.5,
+    "category": "CLOTHING",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "prestige_value": 2.0
+    },
+    "physical_spec": {
+      "mass_kg": 0.8
+    },
+    "material_composition": {
+      "primary_material": "LINEN"
+    },
+    "visual_appearance": {
+      "primary_color": "UNDYED_GRAY"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "cobbled_scrap_tools": {
+    "id": "cobbled_scrap_tools",
+    "name": "Cobbled Scrap Work Tools",
+    "base_value": 1.5,
+    "category": "EQUIPMENT",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "durability_decay_rate": 0.15
+    },
+    "physical_spec": {
+      "mass_kg": 2.0
+    },
+    "material_composition": {
+      "primary_material": "RECYCLED_IRON"
+    },
+    "visual_appearance": {
+      "primary_color": "DARK_IRON"
+    },
+    "repair_recipe_id": "forge_tools",
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_courtesan_satin_bodice": {
+    "id": "item_courtesan_satin_bodice",
+    "name": "Low-Cut Satin Bodice & Sheer Skirt",
+    "base_value": 4.5,
+    "category": "CLOTHING",
+    "quality_tier": "TIER_3_LUXURY",
+    "metadata": {
+      "prestige_value": 15.0,
+      "vice_rating": 45.0,
+      "style_id": "COURTESAN_SCANDALOUS_BODICE"
+    },
+    "physical_spec": {
+      "mass_kg": 0.6
+    },
+    "material_composition": {
+      "primary_material": "SATIN_SILK"
+    },
+    "visual_appearance": {
+      "primary_color": "SCARLET_CRIMSON"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_hooded_smuggler_cloak": {
+    "id": "item_hooded_smuggler_cloak",
+    "name": "Dark Hooded Smuggler Cloak",
+    "base_value": 2.8,
+    "category": "CLOTHING",
+    "quality_tier": "TIER_2_STANDARD",
+    "metadata": {
+      "prestige_value": 5.0,
+      "disguise_bonus": 35.0,
+      "style_id": "SMUGGLER_HOODED_CLOAK"
+    },
+    "physical_spec": {
+      "mass_kg": 1.4
+    },
+    "material_composition": {
+      "primary_material": "OILCLOTH_WOOL"
+    },
+    "visual_appearance": {
+      "primary_color": "SHADOW_BLACK"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_blood_spattered_apron": {
+    "id": "item_blood_spattered_apron",
+    "name": "Blood-Spattered Heavy Canvas Apron",
+    "base_value": 0.8,
+    "category": "CLOTHING",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "prestige_value": 3.0,
+      "intimidation_rating": 25.0,
+      "style_id": "BLOOD_SPATTERED_BUTCHER_GARB"
+    },
+    "physical_spec": {
+      "mass_kg": 1.0
+    },
+    "material_composition": {
+      "primary_material": "HEAVY_CANVAS"
+    },
+    "visual_appearance": {
+      "primary_color": "CRIMSON_STAINED"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_tattered_pauper_rags": {
+    "id": "item_tattered_pauper_rags",
+    "name": "Tattered Patchwork Pauper Rags",
+    "base_value": 0.2,
+    "category": "CLOTHING",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "prestige_value": 1.0,
+      "poverty_rating": 50.0,
+      "style_id": "COARSE_PAUPER_RAGS"
+    },
+    "physical_spec": {
+      "mass_kg": 0.7
+    },
+    "material_composition": {
+      "primary_material": "FRAYED_BURLAP"
+    },
+    "visual_appearance": {
+      "primary_color": "DIRTY_BROWN"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "item_gaudy_fake_gold_chain": {
+    "id": "item_gaudy_fake_gold_chain",
+    "name": "Gaudy Brass Counterfeit Gold Chain",
+    "base_value": 1.2,
+    "category": "JEWELRY",
+    "quality_tier": "TIER_1_BASIC",
+    "metadata": {
+      "prestige_value": 5.0,
+      "vice_rating": 20.0,
+      "fake_gold": true
+    },
+    "physical_spec": {
+      "mass_kg": 0.2
+    },
+    "material_composition": {
+      "primary_material": "BRASS"
+    },
+    "visual_appearance": {
+      "primary_color": "BRIGHT_YELLOW"
+    },
+    "weight_kg": 0.5,
+    "description": "Canonical reference template for item definitions.",
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "weight_kg",
+      "description",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "iron_nails": {
+    "item_def_id": "iron_nails",
+    "name": "Iron Construction Nails",
+    "category": "PROCESSED",
+    "base_value_gold": 0.25,
+    "weight_kg": 0.1,
+    "description": "Forged iron fasteners for building framing and timber joinery.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_animal_hide": {
+    "item_def_id": "raw_animal_hide",
+    "name": "Untanned Animal Pelt & Hide",
+    "category": "RAW_MATERIAL",
+    "base_value_gold": 1.5,
+    "weight_kg": 2.0,
+    "description": "Raw pelt harvested from livestock or wilderness game.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "cured_leather": {
+    "item_def_id": "cured_leather",
+    "name": "Cured Tanner Leather Hide",
+    "category": "PROCESSED",
+    "base_value_gold": 4.0,
+    "weight_kg": 1.5,
+    "description": "Durable tanned leather for boots, aprons, and horse harness.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_flax_fiber": {
+    "item_def_id": "raw_flax_fiber",
+    "name": "Raw Harvested Flax Fiber",
+    "category": "RAW_MATERIAL",
+    "base_value_gold": 0.8,
+    "weight_kg": 0.5,
+    "description": "Cultivated flax stems ready for retting and loom weaving.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "linen_cloth_bolt": {
+    "item_def_id": "linen_cloth_bolt",
+    "name": "Woven Linen Cloth Bolt",
+    "category": "PROCESSED",
+    "base_value_gold": 5.0,
+    "weight_kg": 1.0,
+    "description": "Fine woven cloth for garbs, tunics, and bedsheets.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_meat_cut": {
+    "item_def_id": "raw_meat_cut",
+    "name": "Raw Harvested Game Meat Cut",
+    "category": "FOOD",
+    "base_value_gold": 1.0,
+    "weight_kg": 0.5,
+    "freshness_baseline": 100.0,
+    "decay_modifier_cellar": 0.25,
+    "description": "Raw venison or fowl meat harvested from wilderness game.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_wool_fleece": {
+    "item_def_id": "raw_wool_fleece",
+    "name": "Raw Sheared Wool Fleece",
+    "category": "RAW_MATERIAL",
+    "base_value_gold": 0.9,
+    "weight_kg": 0.8,
+    "description": "Unprocessed livestock wool ready for carding and yarn spinning.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "wool_yarn_spool": {
+    "item_def_id": "wool_yarn_spool",
+    "name": "Spun Woolen Yarn Spool",
+    "category": "PROCESSED",
+    "base_value_gold": 2.5,
+    "weight_kg": 0.4,
+    "description": "Spun yarn spool for knitting cloaks, tunics, and tapestries.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "masonry_building_stone": {
+    "item_def_id": "masonry_building_stone",
+    "name": "Quarried Building Stone Block",
+    "category": "RAW_MATERIAL",
+    "base_value_gold": 1.2,
+    "weight_kg": 3.0,
+    "description": "Dressed granite and limestone blocks for civic masonry construction.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "raw_river_clay": {
+    "item_def_id": "raw_river_clay",
+    "name": "Raw Riverbank Clay",
+    "category": "RAW_MATERIAL",
+    "base_value_gold": 0.5,
+    "weight_kg": 1.0,
+    "description": "Dense river clay for brick firing, pottery, and oven linings.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "contraband_poison_tincture": {
+    "item_def_id": "contraband_poison_tincture",
+    "name": "Contraband Poison Draught",
+    "category": "INSCRIBED_CARRIER",
+    "base_value_gold": 8.0,
+    "weight_kg": 0.2,
+    "description": "Clandestine narcotic draught or poison phial sold on the black market.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "dried_elderberry_pack": {
+    "item_def_id": "dried_elderberry_pack",
+    "name": "Dried Elderberry Medicinal Pack",
+    "category": "FOOD",
+    "base_value_gold": 0.6,
+    "weight_kg": 0.2,
+    "freshness_baseline": 100.0,
+    "decay_modifier_cellar": 0.25,
+    "description": "Dried elderberries and herbal tea leaves for fever relief.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "illicit_debt_contract": {
+    "item_def_id": "illicit_debt_contract",
+    "name": "Clandestine Debt Note & IOU",
+    "category": "INSCRIBED_CARRIER",
+    "base_value_gold": 12.0,
+    "weight_kg": 0.1,
+    "description": "High-interest unrecorded promissory note backed by loan shark muscle.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "pawned_asset_ticket": {
+    "item_def_id": "pawned_asset_ticket",
+    "name": "Pawned Asset Claim Ticket",
+    "category": "INSCRIBED_CARRIER",
+    "base_value_gold": 1.5,
+    "weight_kg": 0.1,
+    "description": "Claim ticket for pawned tools or household goods.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "commercial_credit_note": {
+    "item_def_id": "commercial_credit_note",
+    "name": "Chartered Commercial Letter of Credit",
+    "category": "INSCRIBED_CARRIER",
+    "base_value_gold": 5.0,
+    "weight_kg": 0.1,
+    "description": "Certified bank deposit receipt or commercial credit note.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "smuggled_silk_bolt": {
+    "item_def_id": "smuggled_silk_bolt",
+    "name": "Smuggled Royal Silk Bolt",
+    "category": "PROCESSED",
+    "base_value_gold": 10.0,
+    "weight_kg": 1.2,
+    "description": "Untaxed luxury silk bolt fence under the counter.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "luxury_salon_token": {
+    "item_def_id": "luxury_salon_token",
+    "name": "Luxury Courtesan Salon Voucher",
+    "category": "STATUS_SYMBOL",
+    "base_value_gold": 35.0,
+    "weight_kg": 0.1,
+    "description": "Voucher for luxury courtesan chambers, fine wine cellars, and private intimate relaxation.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "masterpiece_canvas_art": {
+    "item_def_id": "masterpiece_canvas_art",
+    "name": "Masterpiece Canvas Oil Painting",
+    "category": "STATUS_SYMBOL",
+    "base_value_gold": 50.0,
+    "weight_kg": 2.5,
+    "description": "High-value framed oil canvas for estate decoration and social status displays.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "high_stakes_vip_ticket": {
+    "item_def_id": "high_stakes_vip_ticket",
+    "name": "High-Stakes VIP Gaming Voucher",
+    "category": "STATUS_SYMBOL",
+    "base_value_gold": 40.0,
+    "weight_kg": 0.1,
+    "description": "VIP pass for private high-stakes dice salons and cellared vintage brandy.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "cathedral_endowment_certificate": {
+    "item_def_id": "cathedral_endowment_certificate",
+    "name": "Cathedral Endowment & Sumptuary Exemption Certificate",
+    "category": "INSCRIBED_CARRIER",
+    "base_value_gold": 45.0,
+    "weight_kg": 0.2,
+    "description": "Official cathedral memorial plaque and sumptuary wealth exemption voucher.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "bootleg_flour_sack": {
+    "item_def_id": "bootleg_flour_sack",
+    "name": "Bootleg Untaxed Flour Sack",
+    "category": "FOOD",
+    "base_value_gold": 0.2,
+    "weight_kg": 1.0,
+    "freshness_baseline": 100.0,
+    "decay_modifier_cellar": 0.25,
+    "description": "Stolen or untaxed flour sack sold at 66% discount for poor home baking.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "cheap_cellar_massage": {
+    "item_def_id": "cheap_cellar_massage",
+    "name": "Cellar Bathhouse Massage Voucher",
+    "category": "STATUS_SYMBOL",
+    "base_value_gold": 0.4,
+    "weight_kg": 0.1,
+    "description": "Voucher for unlicensed cellar muscle rubdowns and bathhouse fatigue recovery.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "bootleg_hooch_jug": {
+    "item_def_id": "bootleg_hooch_jug",
+    "name": "Bootleg Hooch Corn Whiskey Jug",
+    "category": "FOOD",
+    "base_value_gold": 0.3,
+    "weight_kg": 0.8,
+    "freshness_baseline": 100.0,
+    "decay_modifier_cellar": 0.25,
+    "description": "Cheap high-proof corn whiskey jug providing rapid stress/fatigue relief.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "poached_venison_cut": {
+    "item_def_id": "poached_venison_cut",
+    "name": "Poached Forest Venison Cut",
+    "category": "FOOD",
+    "base_value_gold": 0.35,
+    "weight_kg": 0.6,
+    "freshness_baseline": 100.0,
+    "decay_modifier_cellar": 0.25,
+    "description": "Poached venison meat cut sold untaxed in back alleys for poor households.",
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

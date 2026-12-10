@@ -1,0 +1,79 @@
+{
+  "brew_spiced_mead": {
+    "recipe_id": "brew_spiced_mead",
+    "name": "Ferment Oak-Aged Spiced Mead",
+    "inputs": {
+      "honeycomb": 2.0,
+      "malted_barley": 1.0
+    },
+    "outputs": {
+      "spiced_honey_mead": 1.0
+    },
+    "duration_ticks": 120,
+    "required_workstation_type": "BREWERY_VAT",
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 25.0,
+        "max_stress": 85.0
+      }
+    },
+    "chain_id": "GENERAL_CRAFTING",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "kitchen",
+      "hearth"
+    ],
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "chain_id",
+      "worker_skill",
+      "required_capabilities",
+      "labor_ticks",
+      "weather_sensitive",
+      "base_yield_multiplier",
+      "description"
+    ]
+  },
+  "distill_spirits": {
+    "recipe_id": "distill_spirits",
+    "name": "Distill Cask-Strength Spirits",
+    "inputs": {
+      "malted_barley": 3.0
+    },
+    "outputs": {
+      "distilled_spirits": 1.0
+    },
+    "duration_ticks": 180,
+    "required_workstation_type": "BREWERY_VAT",
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 25.0,
+        "max_stress": 85.0
+      }
+    },
+    "chain_id": "GENERAL_CRAFTING",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "kitchen",
+      "hearth"
+    ],
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "chain_id",
+      "worker_skill",
+      "required_capabilities",
+      "labor_ticks",
+      "weather_sensitive",
+      "base_yield_multiplier",
+      "description"
+    ]
+  }
+}

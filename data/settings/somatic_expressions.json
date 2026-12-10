@@ -1,0 +1,63 @@
+{
+  "somatic_expressions": {
+    "PRISTINE_SERENE": {
+      "expression_id": "PRISTINE_SERENE",
+      "name": "Serene & Composed Posture",
+      "category": "NORMAL",
+      "visual_cue": "Steady gaze, relaxed shoulders, calm measured breathing",
+      "moral_purity_bonus": 10.0
+    },
+    "SHIVERING_FREEZING": {
+      "expression_id": "SHIVERING_FREEZING",
+      "name": "Hypothermic Shivering & Teeth-Chattering",
+      "category": "SOMATIC_HAZARD",
+      "visual_cue": "Uncontrollable shivering, blue-tinged lips, arms tightly crossed",
+      "sympathy_pull": 20.0
+    },
+    "FLUSHED_INTOXICATED": {
+      "expression_id": "FLUSHED_INTOXICATED",
+      "name": "Flushed Intoxication & Staggering Gait",
+      "category": "VICE_TRANSGRESSIVE",
+      "visual_cue": "Bloodshot glassy eyes, flushed cheeks, unsteady swaying posture",
+      "vice_association_spike": 35.0,
+      "disgust_friction": 15.0
+    },
+    "FRANTIC_WITHDRAWAL_TREMORS": {
+      "expression_id": "FRANTIC_WITHDRAWAL_TREMORS",
+      "name": "Frantic Narcotic Withdrawal Tremors",
+      "category": "VICE_TRANSGRESSIVE",
+      "visual_cue": "Trembling hands, twitching eyelids, restless darting gaze, cold sweat",
+      "vice_association_spike": 50.0,
+      "untrustworthy_friction": 30.0
+    },
+    "NERVOUS_GUILTY_EYEDART": {
+      "expression_id": "NERVOUS_GUILTY_EYEDART",
+      "name": "Nervous Eye-Darting & Sweat Glance",
+      "category": "GUILT_CLUES",
+      "visual_cue": "Restless backward glances, quick throat swallowing, fidgeting fingers",
+      "suspicion_arousal_spike": 25.0
+    },
+    "DISHEVELED_POST_TRYST": {
+      "expression_id": "DISHEVELED_POST_TRYST",
+      "name": "Disheveled Post-Tryst Appearance",
+      "category": "SCANDALOUS_INTIMACY",
+      "visual_cue": "Tousled hair, unlaced collar, flushed neck, lingering perfume",
+      "scandal_intensity_spike": 30.0
+    },
+    "PREDATORY_LEER": {
+      "expression_id": "PREDATORY_LEER",
+      "name": "Clandestine Predatory Leer",
+      "category": "CRIMINAL_ILLICIT",
+      "visual_cue": "Narrowed calculating eyes, subtle smirk, hand resting on concealed blade",
+      "threat_intimidation_spike": 35.0
+    }
+  },
+  "olfactory_scents": {
+    "scent_fresh_bread": {"name": "Fresh Wheat & Oven Crust", "attractor": "bakery_aroma"},
+    "scent_soot_charcoal": {"name": "Pungent Forge Soot & Coal", "attractor": "blacksmith_hearth"},
+    "scent_cheap_perfume": {"name": "Cheap Musk & Rosewater", "attractor": "vice_den"},
+    "scent_stale_ale_vomit": {"name": "Stale Ale & Sour Vomit", "attractor": "tavern_gutter"},
+    "scent_narcotic_smoke": {"name": "Sweet Pungent Herb Smoke", "attractor": "clandestine_den"},
+    "scent_damp_soil": {"name": "Fresh Turn-Soil & Meadow Herbs", "attractor": "garden_plot"}
+  }
+}

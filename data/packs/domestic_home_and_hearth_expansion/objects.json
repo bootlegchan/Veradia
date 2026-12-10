@@ -1,0 +1,92 @@
+{
+  "obj_farmhouse_hearth_cooking_stove": {
+    "id": "obj_farmhouse_hearth_cooking_stove",
+    "name": "Domestic Farmhouse Cooking Hearth & Mantel",
+    "capabilities": [
+      "hearthside_cooking",
+      "family_gathering",
+      "somatic_warming"
+    ],
+    "location_id": "room_farmhouse",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.0,
+      "width_m": 1.5,
+      "height_m": 1.8,
+      "mass_kg": 480.0,
+      "max_surface_load_kg": 500.0,
+      "heat_emission_celsius": 180.0,
+      "heat_radius_m": 4.0
+    },
+    "material_composition": {
+      "primary_material": "MORTARED_CUT_GRANITE_STONE"
+    },
+    "visual_appearance": {
+      "color_palette": "CHARCOAL_GREY_AND_EMBER_ORANGE",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  },
+  "obj_bedroom_oak_heirloom_wardrobe": {
+    "id": "obj_bedroom_oak_heirloom_wardrobe",
+    "name": "Bedchamber Carved Oak Wardrobe & Chest",
+    "capabilities": [
+      "attire_storage",
+      "bedchamber_privacy",
+      "domestic_sanctuary"
+    ],
+    "location_id": "room_farmhouse_bedroom",
+    "durability": 100.0,
+    "physical_spec": {
+      "length_m": 2.2,
+      "width_m": 1.6,
+      "height_m": 0.9,
+      "mass_kg": 85.0,
+      "max_surface_load_kg": 250.0,
+      "heat_emission_celsius": 0.0,
+      "heat_radius_m": 0.0
+    },
+    "material_composition": {
+      "primary_material": "CARVED_OAK_AND_FEATHER_MATTRESS"
+    },
+    "visual_appearance": {
+      "color_palette": "DEEP_AMBER_WOOD_AND_CRIMSON_VELVET",
+      "aesthetic_style": "MEDIEVAL_RUSTIC"
+    },
+    "type": "CONTAINER",
+    "capacity": 50.0,
+    "contained_items": [],
+    "is_locked": false,
+    "description": "Canonical reference template for world objects.",
+    "interaction_capabilities": [
+      "INSPECT",
+      "OPEN",
+      "STORE"
+    ],
+    "missing_template_fields": [
+      "type",
+      "capacity",
+      "contained_items",
+      "is_locked",
+      "description",
+      "interaction_capabilities"
+    ]
+  }
+}

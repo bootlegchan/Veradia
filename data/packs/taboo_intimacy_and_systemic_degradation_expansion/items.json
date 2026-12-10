@@ -1,0 +1,215 @@
+{
+  "incriminating_tryst_ledger": {
+    "item_def_id": "incriminating_tryst_ledger",
+    "name": "Incriminating Tryst Ledger",
+    "category": "DOCUMENT",
+    "base_value_gold": 25.0,
+    "description": "A clandestine ledger recording unmasked dates, secret meeting locations, and participants of taboo intimate trysts.",
+    "is_tradable": false,
+    "metadata": {
+      "leverage_tier": "HARD_SINISTER",
+      "leverage_boost": 40.0,
+      "scandal_potency": 75.0
+    },
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "coercive_blackmail_dossier": {
+    "item_def_id": "coercive_blackmail_dossier",
+    "name": "Coercive Blackmail Dossier",
+    "category": "DOCUMENT",
+    "base_value_gold": 35.0,
+    "description": "A sealed folder containing written letters and forensic clue atoms used to compel non-consensual compliance.",
+    "is_tradable": false,
+    "metadata": {
+      "leverage_tier": "HARD_SINISTER",
+      "leverage_boost": 50.0,
+      "extortion_multiplier": 1.5
+    },
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "scented_boudoir_elixir": {
+    "item_def_id": "scented_boudoir_elixir",
+    "name": "Scented Boudoir Elixir",
+    "category": "CONSUMABLE",
+    "base_value_gold": 8.0,
+    "description": "An aromatic herbal infusion designed to lower social inhibition, reduce stress, and heighten physical attraction.",
+    "is_tradable": true,
+    "metadata": {
+      "passion_boost": 25.0,
+      "stress_relief": -30.0,
+      "inhibition_reduction": 0.4
+    },
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "clandestine_vice_token": {
+    "item_def_id": "clandestine_vice_token",
+    "name": "Clandestine Vice Token",
+    "category": "CURRENCY_TOKEN",
+    "base_value_gold": 5.0,
+    "description": "An unmarked pewter token granting discrete access to secluded cellar lounges and private vice services.",
+    "is_tradable": true,
+    "metadata": {
+      "vice_access": true,
+      "discreet_anonymity": true
+    },
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "hush_money_pouch": {
+    "item_def_id": "hush_money_pouch",
+    "name": "Hush Money Pouch",
+    "category": "VALUABLE",
+    "base_value_gold": 15.0,
+    "description": "A discrete leather pouch of coins transferred off-the-record to silence witnesses of scandalous transgressions.",
+    "is_tradable": true,
+    "metadata": {
+      "bribe_value_gold": 15.0,
+      "silence_duration_ticks": 2880
+    },
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  },
+  "trauma_soothing_salve": {
+    "item_def_id": "trauma_soothing_salve",
+    "name": "Trauma-Soothing Herbal Salve",
+    "category": "CONSUMABLE",
+    "base_value_gold": 6.5,
+    "description": "A soothing botanical ointment crafted by apothecaries to calm acute anxiety, grief, and coercive stress.",
+    "is_tradable": true,
+    "metadata": {
+      "coercive_stress_relief": -25.0,
+      "grief_relief": -20.0
+    },
+    "id": "item_default_reference",
+    "base_value": 5.0,
+    "weight_kg": 0.5,
+    "utility_tags": [
+      "trade",
+      "general"
+    ],
+    "quality": 1.0,
+    "degradation_rate": 0.0,
+    "required_tool_strength": 0.0,
+    "nutritional_value": 0.0,
+    "is_perishable": false,
+    "missing_template_fields": [
+      "id",
+      "base_value",
+      "weight_kg",
+      "utility_tags",
+      "quality",
+      "degradation_rate",
+      "required_tool_strength",
+      "nutritional_value",
+      "is_perishable"
+    ]
+  }
+}

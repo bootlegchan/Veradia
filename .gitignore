@@ -1,0 +1,14 @@
+# Godot 4 ignores
+.godot/
+*.import
+*.translation
+export_presets.cfg
+
+# macOS junk
+.DS_Store
+
+# Python cache & untouched reference folder (keeps GitHub clean)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+_python_source/

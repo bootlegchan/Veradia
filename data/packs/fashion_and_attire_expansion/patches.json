@@ -1,0 +1,79 @@
+{
+  "social_clubs": {
+    "social_clubs": {
+      "club_fashion_and_attire_guild": {
+        "club_id": "club_fashion_and_attire_guild",
+        "name": "The Clandestine Society of Fine Attire & Fashion",
+        "description": "Clandestine secret society devoted to haute couture, provocative tailoring, hidden undergarment aesthetics, and exclusive boudoir unveils.",
+        "category": "FASHION_SOCIETY",
+        "membership_policy": "SECRET",
+        "is_secret": true,
+        "secrecy_oath": true,
+        "guest_policy": "INVITE_ONLY",
+        "required_trial_sessions": 1,
+        "meeting_room_keywords": [
+          "shop",
+          "bedroom",
+          "cellar",
+          "tavern"
+        ],
+        "preferred_meeting_start_hour": 20.0,
+        "preferred_meeting_end_hour": 3.0,
+        "eligible_occupations": [],
+        "min_extraversion": 0.0,
+        "peer_bonding_multiplier": 1.4,
+        "morale_contentment_boost": 15.0,
+        "stress_relief_bonus": -10.0,
+        "reputation_focus": "subterfuge",
+        "state_requirements": {
+          "min_energy": 10.0,
+          "max_stress": 90.0,
+          "min_taste_alignment": 0.0
+        },
+        "member_ids": []
+      }
+    }
+  },
+  "recreation_games": {
+    "games": {
+      "game_fashion_attire_contest": {
+        "game_id": "game_fashion_attire_contest",
+        "name": "Fashion & Elegance Promenade Contest",
+        "category": "FASHION_SHOWCASE",
+        "preferred_rooms": [
+          "shop",
+          "tavern",
+          "square"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "shrewdness",
+        "base_wager_gold": 1.0,
+        "min_wealth_to_play_gold": 1.5,
+        "winner_contentment_gain": 20.0,
+        "winner_pride_gain": 25.0,
+        "loser_stress_gain": -5.0,
+        "spectator_contentment_boost": 8.0,
+        "spectator_stress_relief": -6.0
+      },
+      "game_private_boudoir_unveiling": {
+        "game_id": "game_private_boudoir_unveiling",
+        "name": "Private Boudoir Undergarment Unveiling",
+        "category": "EXPRESSIVE_INTIMACY",
+        "preferred_rooms": [
+          "bedroom",
+          "cottage",
+          "tavern"
+        ],
+        "primary_attribute": "composure",
+        "secondary_attribute": "dexterity",
+        "base_wager_gold": 2.0,
+        "min_wealth_to_play_gold": 3.0,
+        "winner_contentment_gain": 30.0,
+        "winner_pride_gain": 22.0,
+        "loser_stress_gain": -20.0,
+        "spectator_contentment_boost": 10.0,
+        "spectator_stress_relief": -8.0
+      }
+    }
+  }
+}

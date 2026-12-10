@@ -1,0 +1,62 @@
+{
+  "distill_brandy": {
+    "recipe_id": "distill_brandy",
+    "name": "Distill Aged Fruit Brandy",
+    "chain_id": "BREWING_AND_DISTILLATION",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "distillery",
+      "innkeeper"
+    ],
+    "inputs": {
+      "fresh_cider": 2
+    },
+    "outputs": {
+      "aged_brandy": 1
+    },
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 25.0,
+        "max_stress": 85.0
+      }
+    },
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "description"
+    ]
+  },
+  "forge_iron_lantern": {
+    "recipe_id": "forge_iron_lantern",
+    "name": "Forge Iron Glazed Lantern",
+    "chain_id": "METALLURGY_AND_BLACKSMITHING",
+    "worker_skill": "crafting",
+    "required_capabilities": [
+      "forge",
+      "smith"
+    ],
+    "inputs": {
+      "iron_ingot": 1
+    },
+    "outputs": {
+      "iron_lantern": 1
+    },
+    "labor_ticks": 60,
+    "weather_sensitive": false,
+    "base_yield_multiplier": 1.0,
+    "multi_stage_chain": {
+      "supports_deferred_execution": true,
+      "condition_gate": {
+        "min_energy": 25.0,
+        "max_stress": 85.0
+      }
+    },
+    "description": "Canonical reference template for economic recipes.",
+    "missing_template_fields": [
+      "description"
+    ]
+  }
+}
