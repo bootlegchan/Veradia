@@ -48,3 +48,10 @@ This document provides a machine-readable, comprehensive guide for AI coding age
 - `src/society/`: Epistemic memory (`EpistemicEngine`), directional opinions (`DirectionalOpinionEngine`), romance & courtship (`RomanceEngine`), municipal decrees (`MunicipalDecreeEngine`), lawsuits (`CourtroomLawsuitEngine`), micro-credit (`MicroCreditEngine`), political factions (`FactionPoliticalEngine`), civic elections (`CivicElectionEngine`).
 - `src/subsystems/`: Pipeline manager (`SubsystemPipelineManager`), subsystem interfaces (`ISimulationSubsystem`).
 - `src/world/`: Microclimate (`MicroClimateEngine`), spatial kinematics (`SpatialKinematicsEngine`), thermodynamics (`ThermodynamicsEngine`), ecosystem (`EcosystemEngine`).
+
+---
+
+## 🎮 Godot 4.7.2 GDScript Port Notes (`res://src/`)
+
+- **Configuration (`res://src/configuration/settings_registry.gd`)**: `SettingsRegistry` is ported as a thread-safe `RefCounted` singleton. Use `get_setting(name)` instead of `get(name)` to avoid colliding with Godot's native `Object.get(property: StringName)`. `hydrate_entity_dict()` returns a typed `SettingsRegistry.HydrationResult` and performs full recursive hydration across arbitrarily nested schema dictionaries (fixing the legacy Python 2-level recursion limit).
+- **Deterministic PRNG (`res://src/core/seeded_random.gd`, `master_seed_record.gd`, `prng_desync_watchdog.gd`)**: Ported as pure `RefCounted` classes with SHA-256 + full 64-bit SplitMix64 scrambling and progression, fixing legacy Python defects (`splitmix64_scramble` 63-bit truncation, `gauss()` missing `draw_count` increment, incomplete `from_dict()` state restoration, and non-deterministic `MasterSeedRecord` timestamps on explicit seeds). `PRNGDesyncWatchdog.audit_stream_draws()` returns a typed `PRNGDesyncWatchdog.StreamAuditReport`.

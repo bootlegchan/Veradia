@@ -1,0 +1,143 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/debug_runner.gd" id="1_debug_runner"]
+
+[node name="DebugRunner" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_debug_runner")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.08, 0.1, 0.14, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 18
+
+[node name="RootVBox" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderBar" type="HBoxContainer" parent="MarginContainer/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/RootVBox/HeaderBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 20
+text = "VicusVerisimilis — Layer 1 Microkernel Debug Runner"
+
+[node name="StatusBadge" type="Label" parent="MarginContainer/RootVBox/HeaderBar"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "STATUS: PENDING"
+
+[node name="RerollButton" type="Button" parent="MarginContainer/RootVBox/HeaderBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Re-Roll Entropy Seed"
+
+[node name="RerunButton" type="Button" parent="MarginContainer/RootVBox/HeaderBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Re-Run Layer 1 Checks"
+
+[node name="HeaderSeparator" type="HSeparator" parent="MarginContainer/RootVBox"]
+layout_mode = 2
+
+[node name="MainSplit" type="HSplitContainer" parent="MarginContainer/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+split_offset = 440
+
+[node name="SeedPanel" type="PanelContainer" parent="MarginContainer/RootVBox/MainSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SeedMargin" type="MarginContainer" parent="MarginContainer/RootVBox/MainSplit/SeedPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="SeedVBox" type="VBoxContainer" parent="MarginContainer/RootVBox/MainSplit/SeedPanel/SeedMargin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="SeedRecordTitle" type="Label" parent="MarginContainer/RootVBox/MainSplit/SeedPanel/SeedMargin/SeedVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Live MasterSeedRecord (SHA-256 + SplitMix64)"
+
+[node name="SeedRecordLabel" type="RichTextLabel" parent="MarginContainer/RootVBox/MainSplit/SeedPanel/SeedMargin/SeedVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+bbcode_enabled = true
+fit_content = true
+selection_enabled = true
+
+[node name="PanelSeparator" type="HSeparator" parent="MarginContainer/RootVBox/MainSplit/SeedPanel/SeedMargin/SeedVBox"]
+layout_mode = 2
+
+[node name="SampleRollsTitle" type="Label" parent="MarginContainer/RootVBox/MainSplit/SeedPanel/SeedMargin/SeedVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Sample Deterministic Rolls & Sub-Streams"
+
+[node name="SampleRollsLabel" type="RichTextLabel" parent="MarginContainer/RootVBox/MainSplit/SeedPanel/SeedMargin/SeedVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+selection_enabled = true
+
+[node name="LogsPanel" type="PanelContainer" parent="MarginContainer/RootVBox/MainSplit"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="LogsMargin" type="MarginContainer" parent="MarginContainer/RootVBox/MainSplit/LogsPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 12
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 12
+
+[node name="LogsVBox" type="VBoxContainer" parent="MarginContainer/RootVBox/MainSplit/LogsPanel/LogsMargin"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="LogsTitle" type="Label" parent="MarginContainer/RootVBox/MainSplit/LogsPanel/LogsMargin/LogsVBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "Layer 1 Verification Logs"
+
+[node name="LogOutput" type="RichTextLabel" parent="MarginContainer/RootVBox/MainSplit/LogsPanel/LogsMargin/LogsVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+bbcode_enabled = true
+scroll_following = true
+selection_enabled = true
